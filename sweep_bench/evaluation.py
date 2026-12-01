@@ -85,6 +85,9 @@ def make_env(
     record_contact: bool = False,
 ) -> gym.Env[Obs, torch.Tensor]:
     extra_kwargs: dict = {} if fruits is None else {"fruits": fruits}
+    # The cluster entry point verifies this device's PCI address against Slurm's CUDA GPU.
+    if os.environ.get("SWEEP_RENDER_DEVICE"):
+        extra_kwargs["render_backend"] = os.environ["SWEEP_RENDER_DEVICE"]
     if objects is not None:
         extra_kwargs["objects"] = objects
     if background_pool is not None:

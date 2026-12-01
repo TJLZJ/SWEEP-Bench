@@ -1,0 +1,6721 @@
+{
+  "upstream": "e88094597d32fc8ff3714fc74b84c5e9d84d34ef",
+  "dataset": {
+    "revision": "15c180a50effe97f6a538da3e64197f936c64bab",
+    "files": 16008,
+    "bytes": 145361866607,
+    "missing": [],
+    "wrong_size": [],
+    "complete": true,
+    "episodes": 16000,
+    "frames": 1259153,
+    "task_episodes": {
+      "ConveyorAppleGrasp-v0": 200,
+      "ConveyorAxleSeat-v0": 200,
+      "ConveyorBeltCorner-v0": 200,
+      "ConveyorBeltSwap-v0": 200,
+      "ConveyorCakeTop-v0": 200,
+      "ConveyorCapPress-v0": 200,
+      "ConveyorCapSwipe-v0": 200,
+      "ConveyorCartCouple-v0": 200,
+      "ConveyorClearArch-v0": 200,
+      "ConveyorClipCard-v0": 200,
+      "ConveyorClockHand-v0": 200,
+      "ConveyorColorPress-v0": 200,
+      "ConveyorCrushLimitPick-v0": 200,
+      "ConveyorCullFlawed-v0": 200,
+      "ConveyorDecant-v0": 200,
+      "ConveyorDepthBand-v0": 200,
+      "ConveyorDivertPick-v0": 200,
+      "ConveyorDoorClose-v0": 200,
+      "ConveyorDrawerClose-v0": 200,
+      "ConveyorDrawerOpen-v0": 200,
+      "ConveyorDualPin-v0": 200,
+      "ConveyorEdgeFlush-v0": 200,
+      "ConveyorEdgeRecenter-v0": 200,
+      "ConveyorEvenLoad-v0": 200,
+      "ConveyorFaceUp-v0": 200,
+      "ConveyorFlapPost-v0": 200,
+      "ConveyorFlipLid-v0": 200,
+      "ConveyorFlushFit-v0": 200,
+      "ConveyorFruitDrop-v0": 200,
+      "ConveyorGapThread-v0": 200,
+      "ConveyorHandleGrasp-v0": 200,
+      "ConveyorHeapPick-v0": 200,
+      "ConveyorHexSocket-v0": 200,
+      "ConveyorHookRail-v0": 200,
+      "ConveyorKeySlot-v0": 200,
+      "ConveyorKitFill-v0": 200,
+      "ConveyorMatchAngle-v0": 200,
+      "ConveyorMeterInsert-v0": 200,
+      "ConveyorNamedPick-v0": 200,
+      "ConveyorNutRunDown-v0": 200,
+      "ConveyorOrderPick-v0": 200,
+      "ConveyorOrientPlace-v0": 200,
+      "ConveyorPatchCover-v0": 200,
+      "ConveyorPegPull-v0": 200,
+      "ConveyorPickPlace-v0": 200,
+      "ConveyorPinRelease-v0": 200,
+      "ConveyorPourFill-v0": 200,
+      "ConveyorPressButton-v0": 200,
+      "ConveyorPullCord-v0": 200,
+      "ConveyorRailBalance-v0": 200,
+      "ConveyorRampRoll-v0": 200,
+      "ConveyorReach-v0": 200,
+      "ConveyorReadPresent-v0": 200,
+      "ConveyorRelPlace-v0": 200,
+      "ConveyorRingHang-v0": 200,
+      "ConveyorRingHangTilt-v0": 200,
+      "ConveyorRockerToggle-v0": 200,
+      "ConveyorScanAim-v0": 200,
+      "ConveyorScoopBall-v0": 200,
+      "ConveyorSelectorSet-v0": 200,
+      "ConveyorSeqPress-v0": 200,
+      "ConveyorSheetEdgePick-v0": 200,
+      "ConveyorShoeMat-v0": 200,
+      "ConveyorShroudBore-v0": 200,
+      "ConveyorSideInsert-v0": 200,
+      "ConveyorSideLabel-v0": 200,
+      "ConveyorSoftSet-v0": 200,
+      "ConveyorSpringHold-v0": 200,
+      "ConveyorStampSeal-v0": 200,
+      "ConveyorSwingLoad-v0": 200,
+      "ConveyorTareLoad-v0": 200,
+      "ConveyorThreadLoop-v0": 200,
+      "ConveyorTopple-v0": 200,
+      "ConveyorToteUnload-v0": 200,
+      "ConveyorTrayLift-v0": 200,
+      "ConveyorTrayToBin-v0": 200,
+      "ConveyorTurntablePick-v0": 200,
+      "ConveyorUncover-v0": 200,
+      "ConveyorUprightBottle-v0": 200,
+      "ConveyorWipeBoard-v0": 200
+    }
+  },
+  "room_assets": {
+    "ycb": {
+      "asset": "ycb",
+      "repo": "haosulab/ManiSkill2",
+      "revision": "a1988e0918a9a1f2a9cb46ad7984efc3d422ac63",
+      "filename": "data/mani_skill2_ycb.zip",
+      "source_cache": "/shared/cache/huggingface/hub/datasets--haosulab--ManiSkill2/snapshots/a1988e0918a9a1f2a9cb46ad7984efc3d422ac63/data/mani_skill2_ycb.zip",
+      "target": "/shared/public/jianzhongchen/SWEEP-Bench/assets/maniskill/data/assets/mani_skill2_ycb",
+      "files": 470,
+      "complete": true,
+      "archive_sha256": "1551724fd1ac7bad9807ebcf46dd4a788caed5c9499c1225b9bfa080ffbefcb3",
+      "sha256_verified": true
+    },
+    "ReplicaCAD": {
+      "asset": "ReplicaCAD",
+      "repo": "haosulab/ReplicaCAD",
+      "revision": "88bdca74dd4ec1f8c994904f7985392fc3f2b4c4",
+      "filename": null,
+      "source_cache": "/shared/cache/huggingface/hub/datasets--haosulab--ReplicaCAD/snapshots/88bdca74dd4ec1f8c994904f7985392fc3f2b4c4",
+      "target": "/shared/public/jianzhongchen/SWEEP-Bench/assets/maniskill/data/scene_datasets/replica_cad_dataset",
+      "files": 872,
+      "complete": true
+    },
+    "AI2THOR": {
+      "asset": "AI2THOR",
+      "repo": "haosulab/AI2THOR",
+      "revision": "1a173d5de042aaad8f1af09d4d2bc2ce4004b28a",
+      "filename": "ai2thor.zip",
+      "source_cache": "/shared/cache/huggingface/hub/datasets--haosulab--AI2THOR/snapshots/1a173d5de042aaad8f1af09d4d2bc2ce4004b28a/ai2thor.zip",
+      "target": "/shared/public/jianzhongchen/SWEEP-Bench/assets/maniskill/data/scene_datasets/ai2thor",
+      "files": 58247,
+      "complete": true,
+      "archive_sha256": "af97ee255a1a279b33b2bb67f0199f0011a7dab26b3cda1d59dc5dc37ce7db88",
+      "sha256_verified": true
+    },
+    "RoboCasa": {
+      "asset": "RoboCasa",
+      "repo": "haosulab/RoboCasa",
+      "revision": "8765d4ada3eb7a95a1544044dbdd572a050fefb8",
+      "filename": "robocasa_dataset.zip",
+      "source_cache": "/shared/cache/huggingface/hub/datasets--haosulab--RoboCasa/snapshots/8765d4ada3eb7a95a1544044dbdd572a050fefb8/robocasa_dataset.zip",
+      "target": "/shared/public/jianzhongchen/SWEEP-Bench/assets/maniskill/data/scene_datasets/robocasa_dataset",
+      "files": 70205,
+      "complete": true,
+      "archive_sha256": "96a0f9d7c3ee0b0cfc7b69794915094dad87845518d134baf2d580df6bca3835",
+      "sha256_verified": true
+    }
+  },
+  "gso_prefetch": {
+    "total": 1033,
+    "successful": 1033,
+    "errors": [],
+    "source": "https://fuel.gazebosim.org/1.0/GoogleResearch",
+    "workers": 4
+  },
+  "polyhaven": {
+    "models": 144,
+    "files": 749,
+    "bytes": 279732311,
+    "md5_and_size_verified": true,
+    "bad": []
+  },
+  "mesh_catalog": {
+    "entries": 2048,
+    "published_pass": 1618,
+    "pending_revet": 0,
+    "coverage": "catalog coverage: 1618 committed pass ids -> 1618 buildable here (0 missing)",
+    "published_pass_set_unchanged": true
+  },
+  "table_material_check": "39 materials, 0 problems in /shared/public/jianzhongchen/SWEEP-Bench/assets/cache/sweep_bench/table_materials",
+  "environment_smoke": {
+    "kind": "installation smoke test, not policy evaluation",
+    "required_camera_spatial_std_gt": 2.0,
+    "asset_maintenance": false,
+    "allow_partial_catalog": false,
+    "total": 83,
+    "attempted": 83,
+    "passed": 83,
+    "results": [
+      {
+        "ok": true,
+        "task": "ConveyorAxleSeat-v0",
+        "style": "table",
+        "index": 0,
+        "render_pci": "0000:b8:00.0",
+        "images": {
+          "head_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_plus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_minus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "wrist_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "hand_camera": [
+            1,
+            128,
+            128,
+            3
+          ]
+        },
+        "rgb_statistics": {
+          "head_camera": {
+            "min": 24,
+            "max": 255,
+            "std": 31.018484115600586,
+            "spatial_std": 29.947540283203125
+          },
+          "side_camera_plus_y": {
+            "min": 24,
+            "max": 195,
+            "std": 27.68985939025879,
+            "spatial_std": 26.805654525756836
+          },
+          "side_camera_minus_y": {
+            "min": 24,
+            "max": 220,
+            "std": 28.758668899536133,
+            "spatial_std": 27.919157028198242
+          },
+          "wrist_camera": {
+            "min": 24,
+            "max": 194,
+            "std": 32.044334411621094,
+            "spatial_std": 30.012792587280273
+          },
+          "hand_camera": {
+            "min": 22,
+            "max": 194,
+            "std": 33.0570182800293,
+            "spatial_std": 31.950706481933594
+          }
+        },
+        "saved_images": {
+          "head_camera": "/shared/public/jianzhongchen/SWEEP-Bench/environment/cases/ConveyorAxleSeat-v0-table-0-images/head_camera.png",
+          "side_camera_plus_y": "/shared/public/jianzhongchen/SWEEP-Bench/environment/cases/ConveyorAxleSeat-v0-table-0-images/side_camera_plus_y.png",
+          "side_camera_minus_y": "/shared/public/jianzhongchen/SWEEP-Bench/environment/cases/ConveyorAxleSeat-v0-table-0-images/side_camera_minus_y.png",
+          "wrist_camera": "/shared/public/jianzhongchen/SWEEP-Bench/environment/cases/ConveyorAxleSeat-v0-table-0-images/wrist_camera.png"
+        },
+        "success_at_one_step": false,
+        "seconds": 9.544855106039904
+      },
+      {
+        "ok": true,
+        "task": "ConveyorAxleSeat-v0",
+        "style": "replicacad",
+        "index": 0,
+        "render_pci": "0000:b8:00.0",
+        "images": {
+          "head_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_plus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_minus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "wrist_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "hand_camera": [
+            1,
+            128,
+            128,
+            3
+          ]
+        },
+        "rgb_statistics": {
+          "head_camera": {
+            "min": 13,
+            "max": 255,
+            "std": 40.24479293823242,
+            "spatial_std": 35.61457443237305
+          },
+          "side_camera_plus_y": {
+            "min": 1,
+            "max": 250,
+            "std": 36.9448127746582,
+            "spatial_std": 33.52389907836914
+          },
+          "side_camera_minus_y": {
+            "min": 1,
+            "max": 255,
+            "std": 39.09584045410156,
+            "spatial_std": 36.50374984741211
+          },
+          "wrist_camera": {
+            "min": 26,
+            "max": 196,
+            "std": 35.17033386230469,
+            "spatial_std": 31.2347469329834
+          },
+          "hand_camera": {
+            "min": 25,
+            "max": 194,
+            "std": 35.127197265625,
+            "spatial_std": 33.31419372558594
+          }
+        },
+        "saved_images": {
+          "head_camera": "/shared/public/jianzhongchen/SWEEP-Bench/environment/cases/ConveyorAxleSeat-v0-replicacad-0-images/head_camera.png",
+          "side_camera_plus_y": "/shared/public/jianzhongchen/SWEEP-Bench/environment/cases/ConveyorAxleSeat-v0-replicacad-0-images/side_camera_plus_y.png",
+          "side_camera_minus_y": "/shared/public/jianzhongchen/SWEEP-Bench/environment/cases/ConveyorAxleSeat-v0-replicacad-0-images/side_camera_minus_y.png",
+          "wrist_camera": "/shared/public/jianzhongchen/SWEEP-Bench/environment/cases/ConveyorAxleSeat-v0-replicacad-0-images/wrist_camera.png"
+        },
+        "success_at_one_step": false,
+        "seconds": 12.11024730000645
+      },
+      {
+        "ok": true,
+        "task": "ConveyorAxleSeat-v0",
+        "style": "ai2thor",
+        "index": 0,
+        "render_pci": "0000:b8:00.0",
+        "images": {
+          "head_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_plus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_minus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "wrist_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "hand_camera": [
+            1,
+            128,
+            128,
+            3
+          ]
+        },
+        "rgb_statistics": {
+          "head_camera": {
+            "min": 0,
+            "max": 203,
+            "std": 34.87552261352539,
+            "spatial_std": 33.17227554321289
+          },
+          "side_camera_plus_y": {
+            "min": 6,
+            "max": 255,
+            "std": 34.195465087890625,
+            "spatial_std": 32.879432678222656
+          },
+          "side_camera_minus_y": {
+            "min": 6,
+            "max": 202,
+            "std": 35.557029724121094,
+            "spatial_std": 34.11069107055664
+          },
+          "wrist_camera": {
+            "min": 24,
+            "max": 194,
+            "std": 32.80818176269531,
+            "spatial_std": 31.467742919921875
+          },
+          "hand_camera": {
+            "min": 22,
+            "max": 194,
+            "std": 32.25852966308594,
+            "spatial_std": 31.25644874572754
+          }
+        },
+        "saved_images": {
+          "head_camera": "/shared/public/jianzhongchen/SWEEP-Bench/environment/cases/ConveyorAxleSeat-v0-ai2thor-0-images/head_camera.png",
+          "side_camera_plus_y": "/shared/public/jianzhongchen/SWEEP-Bench/environment/cases/ConveyorAxleSeat-v0-ai2thor-0-images/side_camera_plus_y.png",
+          "side_camera_minus_y": "/shared/public/jianzhongchen/SWEEP-Bench/environment/cases/ConveyorAxleSeat-v0-ai2thor-0-images/side_camera_minus_y.png",
+          "wrist_camera": "/shared/public/jianzhongchen/SWEEP-Bench/environment/cases/ConveyorAxleSeat-v0-ai2thor-0-images/wrist_camera.png"
+        },
+        "success_at_one_step": false,
+        "seconds": 12.961892925028224
+      },
+      {
+        "ok": true,
+        "task": "ConveyorAxleSeat-v0",
+        "style": "robocasa",
+        "index": 0,
+        "render_pci": "0000:b8:00.0",
+        "images": {
+          "head_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_plus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_minus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "wrist_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "hand_camera": [
+            1,
+            128,
+            128,
+            3
+          ]
+        },
+        "rgb_statistics": {
+          "head_camera": {
+            "min": 23,
+            "max": 194,
+            "std": 30.005361557006836,
+            "spatial_std": 27.708818435668945
+          },
+          "side_camera_plus_y": {
+            "min": 24,
+            "max": 255,
+            "std": 32.50324630737305,
+            "spatial_std": 31.08510398864746
+          },
+          "side_camera_minus_y": {
+            "min": 24,
+            "max": 194,
+            "std": 33.2413215637207,
+            "spatial_std": 31.87127113342285
+          },
+          "wrist_camera": {
+            "min": 24,
+            "max": 194,
+            "std": 32.8083610534668,
+            "spatial_std": 31.468935012817383
+          },
+          "hand_camera": {
+            "min": 22,
+            "max": 194,
+            "std": 32.258514404296875,
+            "spatial_std": 31.25642967224121
+          }
+        },
+        "saved_images": {
+          "head_camera": "/shared/public/jianzhongchen/SWEEP-Bench/environment/cases/ConveyorAxleSeat-v0-robocasa-0-images/head_camera.png",
+          "side_camera_plus_y": "/shared/public/jianzhongchen/SWEEP-Bench/environment/cases/ConveyorAxleSeat-v0-robocasa-0-images/side_camera_plus_y.png",
+          "side_camera_minus_y": "/shared/public/jianzhongchen/SWEEP-Bench/environment/cases/ConveyorAxleSeat-v0-robocasa-0-images/side_camera_minus_y.png",
+          "wrist_camera": "/shared/public/jianzhongchen/SWEEP-Bench/environment/cases/ConveyorAxleSeat-v0-robocasa-0-images/wrist_camera.png"
+        },
+        "success_at_one_step": false,
+        "seconds": 13.559813125990331
+      },
+      {
+        "ok": true,
+        "task": "ConveyorAppleGrasp-v0",
+        "style": "table",
+        "index": 0,
+        "render_pci": "0000:b8:00.0",
+        "images": {
+          "head_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_plus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_minus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "wrist_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "hand_camera": [
+            1,
+            128,
+            128,
+            3
+          ]
+        },
+        "rgb_statistics": {
+          "head_camera": {
+            "min": 24,
+            "max": 255,
+            "std": 31.031700134277344,
+            "spatial_std": 29.9599609375
+          },
+          "side_camera_plus_y": {
+            "min": 24,
+            "max": 195,
+            "std": 27.668338775634766,
+            "spatial_std": 26.784744262695312
+          },
+          "side_camera_minus_y": {
+            "min": 24,
+            "max": 220,
+            "std": 28.755727767944336,
+            "spatial_std": 27.916748046875
+          },
+          "wrist_camera": {
+            "min": 24,
+            "max": 198,
+            "std": 31.580867767333984,
+            "spatial_std": 28.852144241333008
+          },
+          "hand_camera": {
+            "min": 22,
+            "max": 198,
+            "std": 31.71324348449707,
+            "spatial_std": 30.32611656188965
+          }
+        },
+        "saved_images": {},
+        "success_at_one_step": false,
+        "seconds": 9.245521094999276
+      },
+      {
+        "ok": true,
+        "task": "ConveyorBeltCorner-v0",
+        "style": "table",
+        "index": 0,
+        "render_pci": "0000:b8:00.0",
+        "images": {
+          "head_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_plus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_minus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "wrist_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "hand_camera": [
+            1,
+            128,
+            128,
+            3
+          ]
+        },
+        "rgb_statistics": {
+          "head_camera": {
+            "min": 28,
+            "max": 255,
+            "std": 36.390533447265625,
+            "spatial_std": 34.49079513549805
+          },
+          "side_camera_plus_y": {
+            "min": 28,
+            "max": 221,
+            "std": 32.22776794433594,
+            "spatial_std": 30.194381713867188
+          },
+          "side_camera_minus_y": {
+            "min": 27,
+            "max": 255,
+            "std": 34.75481414794922,
+            "spatial_std": 32.5880241394043
+          },
+          "wrist_camera": {
+            "min": 33,
+            "max": 255,
+            "std": 39.452335357666016,
+            "spatial_std": 36.74930953979492
+          },
+          "hand_camera": {
+            "min": 25,
+            "max": 255,
+            "std": 42.27393341064453,
+            "spatial_std": 40.75547409057617
+          }
+        },
+        "saved_images": {},
+        "success_at_one_step": false,
+        "seconds": 8.99059383297572
+      },
+      {
+        "ok": true,
+        "task": "ConveyorBeltSwap-v0",
+        "style": "table",
+        "index": 0,
+        "render_pci": "0000:b8:00.0",
+        "images": {
+          "head_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_plus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_minus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "wrist_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "hand_camera": [
+            1,
+            128,
+            128,
+            3
+          ]
+        },
+        "rgb_statistics": {
+          "head_camera": {
+            "min": 24,
+            "max": 255,
+            "std": 34.59942626953125,
+            "spatial_std": 34.40555953979492
+          },
+          "side_camera_plus_y": {
+            "min": 24,
+            "max": 195,
+            "std": 27.919126510620117,
+            "spatial_std": 27.48982810974121
+          },
+          "side_camera_minus_y": {
+            "min": 24,
+            "max": 220,
+            "std": 29.570695877075195,
+            "spatial_std": 29.16257667541504
+          },
+          "wrist_camera": {
+            "min": 24,
+            "max": 201,
+            "std": 34.252784729003906,
+            "spatial_std": 33.975215911865234
+          },
+          "hand_camera": {
+            "min": 22,
+            "max": 202,
+            "std": 36.964759826660156,
+            "spatial_std": 36.850337982177734
+          }
+        },
+        "saved_images": {},
+        "success_at_one_step": false,
+        "seconds": 9.295511639036704
+      },
+      {
+        "ok": true,
+        "task": "ConveyorCakeTop-v0",
+        "style": "table",
+        "index": 0,
+        "render_pci": "0000:b8:00.0",
+        "images": {
+          "head_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_plus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_minus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "wrist_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "hand_camera": [
+            1,
+            128,
+            128,
+            3
+          ]
+        },
+        "rgb_statistics": {
+          "head_camera": {
+            "min": 16,
+            "max": 255,
+            "std": 38.63120651245117,
+            "spatial_std": 33.9166145324707
+          },
+          "side_camera_plus_y": {
+            "min": 34,
+            "max": 255,
+            "std": 34.73909378051758,
+            "spatial_std": 30.559274673461914
+          },
+          "side_camera_minus_y": {
+            "min": 32,
+            "max": 255,
+            "std": 36.896453857421875,
+            "spatial_std": 32.92974853515625
+          },
+          "wrist_camera": {
+            "min": 33,
+            "max": 227,
+            "std": 41.09949493408203,
+            "spatial_std": 32.47505569458008
+          },
+          "hand_camera": {
+            "min": 26,
+            "max": 228,
+            "std": 39.33995056152344,
+            "spatial_std": 34.21800231933594
+          }
+        },
+        "saved_images": {},
+        "success_at_one_step": false,
+        "seconds": 8.841007801005617
+      },
+      {
+        "ok": true,
+        "task": "ConveyorCapPress-v0",
+        "style": "table",
+        "index": 0,
+        "render_pci": "0000:b8:00.0",
+        "images": {
+          "head_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_plus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_minus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "wrist_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "hand_camera": [
+            1,
+            128,
+            128,
+            3
+          ]
+        },
+        "rgb_statistics": {
+          "head_camera": {
+            "min": 17,
+            "max": 255,
+            "std": 32.91377258300781,
+            "spatial_std": 31.18793296813965
+          },
+          "side_camera_plus_y": {
+            "min": 32,
+            "max": 197,
+            "std": 29.15497398376465,
+            "spatial_std": 27.413368225097656
+          },
+          "side_camera_minus_y": {
+            "min": 28,
+            "max": 255,
+            "std": 30.578432083129883,
+            "spatial_std": 29.121469497680664
+          },
+          "wrist_camera": {
+            "min": 32,
+            "max": 194,
+            "std": 33.356689453125,
+            "spatial_std": 30.0354061126709
+          },
+          "hand_camera": {
+            "min": 24,
+            "max": 194,
+            "std": 35.325477600097656,
+            "spatial_std": 33.60717010498047
+          }
+        },
+        "saved_images": {},
+        "success_at_one_step": false,
+        "seconds": 9.293452517013066
+      },
+      {
+        "ok": true,
+        "task": "ConveyorCapSwipe-v0",
+        "style": "table",
+        "index": 0,
+        "render_pci": "0000:b8:00.0",
+        "images": {
+          "head_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_plus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_minus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "wrist_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "hand_camera": [
+            1,
+            128,
+            128,
+            3
+          ]
+        },
+        "rgb_statistics": {
+          "head_camera": {
+            "min": 24,
+            "max": 255,
+            "std": 31.031700134277344,
+            "spatial_std": 29.9599609375
+          },
+          "side_camera_plus_y": {
+            "min": 24,
+            "max": 195,
+            "std": 27.668338775634766,
+            "spatial_std": 26.784744262695312
+          },
+          "side_camera_minus_y": {
+            "min": 24,
+            "max": 220,
+            "std": 28.74217987060547,
+            "spatial_std": 27.90313720703125
+          },
+          "wrist_camera": {
+            "min": 24,
+            "max": 198,
+            "std": 31.580867767333984,
+            "spatial_std": 28.852144241333008
+          },
+          "hand_camera": {
+            "min": 22,
+            "max": 198,
+            "std": 31.71324348449707,
+            "spatial_std": 30.32611656188965
+          }
+        },
+        "saved_images": {},
+        "success_at_one_step": false,
+        "seconds": 8.844283031998202
+      },
+      {
+        "ok": true,
+        "task": "ConveyorCartCouple-v0",
+        "style": "table",
+        "index": 0,
+        "render_pci": "0000:b8:00.0",
+        "images": {
+          "head_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_plus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_minus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "wrist_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "hand_camera": [
+            1,
+            128,
+            128,
+            3
+          ]
+        },
+        "rgb_statistics": {
+          "head_camera": {
+            "min": 16,
+            "max": 255,
+            "std": 38.68446731567383,
+            "spatial_std": 34.04888153076172
+          },
+          "side_camera_plus_y": {
+            "min": 28,
+            "max": 255,
+            "std": 34.72748947143555,
+            "spatial_std": 30.570663452148438
+          },
+          "side_camera_minus_y": {
+            "min": 27,
+            "max": 255,
+            "std": 36.61212921142578,
+            "spatial_std": 32.68704605102539
+          },
+          "wrist_camera": {
+            "min": 33,
+            "max": 231,
+            "std": 40.97519302368164,
+            "spatial_std": 33.20930480957031
+          },
+          "hand_camera": {
+            "min": 26,
+            "max": 229,
+            "std": 39.558414459228516,
+            "spatial_std": 35.32421875
+          }
+        },
+        "saved_images": {},
+        "success_at_one_step": false,
+        "seconds": 9.096856548043434
+      },
+      {
+        "ok": true,
+        "task": "ConveyorClearArch-v0",
+        "style": "table",
+        "index": 0,
+        "render_pci": "0000:b8:00.0",
+        "images": {
+          "head_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_plus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_minus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "wrist_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "hand_camera": [
+            1,
+            128,
+            128,
+            3
+          ]
+        },
+        "rgb_statistics": {
+          "head_camera": {
+            "min": 24,
+            "max": 255,
+            "std": 30.746986389160156,
+            "spatial_std": 29.672836303710938
+          },
+          "side_camera_plus_y": {
+            "min": 24,
+            "max": 195,
+            "std": 27.655597686767578,
+            "spatial_std": 26.75261116027832
+          },
+          "side_camera_minus_y": {
+            "min": 24,
+            "max": 220,
+            "std": 28.632902145385742,
+            "spatial_std": 27.78550148010254
+          },
+          "wrist_camera": {
+            "min": 24,
+            "max": 178,
+            "std": 31.866031646728516,
+            "spatial_std": 28.50890350341797
+          },
+          "hand_camera": {
+            "min": 22,
+            "max": 178,
+            "std": 31.250885009765625,
+            "spatial_std": 29.20587730407715
+          }
+        },
+        "saved_images": {},
+        "success_at_one_step": false,
+        "seconds": 9.548331186000723
+      },
+      {
+        "ok": true,
+        "task": "ConveyorClipCard-v0",
+        "style": "table",
+        "index": 0,
+        "render_pci": "0000:b8:00.0",
+        "images": {
+          "head_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_plus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_minus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "wrist_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "hand_camera": [
+            1,
+            128,
+            128,
+            3
+          ]
+        },
+        "rgb_statistics": {
+          "head_camera": {
+            "min": 24,
+            "max": 255,
+            "std": 31.171741485595703,
+            "spatial_std": 30.12550163269043
+          },
+          "side_camera_plus_y": {
+            "min": 24,
+            "max": 195,
+            "std": 27.6879825592041,
+            "spatial_std": 26.808273315429688
+          },
+          "side_camera_minus_y": {
+            "min": 24,
+            "max": 220,
+            "std": 28.99150848388672,
+            "spatial_std": 28.144376754760742
+          },
+          "wrist_camera": {
+            "min": 24,
+            "max": 194,
+            "std": 33.21094512939453,
+            "spatial_std": 32.21080017089844
+          },
+          "hand_camera": {
+            "min": 22,
+            "max": 194,
+            "std": 35.502986907958984,
+            "spatial_std": 34.65230178833008
+          }
+        },
+        "saved_images": {},
+        "success_at_one_step": false,
+        "seconds": 9.355481477978174
+      },
+      {
+        "ok": true,
+        "task": "ConveyorClockHand-v0",
+        "style": "table",
+        "index": 0,
+        "render_pci": "0000:b8:00.0",
+        "images": {
+          "head_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_plus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_minus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "wrist_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "hand_camera": [
+            1,
+            128,
+            128,
+            3
+          ]
+        },
+        "rgb_statistics": {
+          "head_camera": {
+            "min": 24,
+            "max": 255,
+            "std": 31.031700134277344,
+            "spatial_std": 29.9599609375
+          },
+          "side_camera_plus_y": {
+            "min": 24,
+            "max": 195,
+            "std": 27.668338775634766,
+            "spatial_std": 26.784744262695312
+          },
+          "side_camera_minus_y": {
+            "min": 24,
+            "max": 220,
+            "std": 28.77373504638672,
+            "spatial_std": 27.933700561523438
+          },
+          "wrist_camera": {
+            "min": 24,
+            "max": 198,
+            "std": 31.580867767333984,
+            "spatial_std": 28.852144241333008
+          },
+          "hand_camera": {
+            "min": 22,
+            "max": 198,
+            "std": 31.71324348449707,
+            "spatial_std": 30.32611656188965
+          }
+        },
+        "saved_images": {},
+        "success_at_one_step": false,
+        "seconds": 9.604841711989138
+      },
+      {
+        "ok": true,
+        "task": "ConveyorColorPress-v0",
+        "style": "table",
+        "index": 0,
+        "render_pci": "0000:b8:00.0",
+        "images": {
+          "head_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_plus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_minus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "wrist_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "hand_camera": [
+            1,
+            128,
+            128,
+            3
+          ]
+        },
+        "rgb_statistics": {
+          "head_camera": {
+            "min": 24,
+            "max": 255,
+            "std": 31.95238494873047,
+            "spatial_std": 28.8470516204834
+          },
+          "side_camera_plus_y": {
+            "min": 24,
+            "max": 255,
+            "std": 28.830167770385742,
+            "spatial_std": 25.93427276611328
+          },
+          "side_camera_minus_y": {
+            "min": 24,
+            "max": 255,
+            "std": 31.819934844970703,
+            "spatial_std": 29.164642333984375
+          },
+          "wrist_camera": {
+            "min": 24,
+            "max": 192,
+            "std": 34.373817443847656,
+            "spatial_std": 28.91004753112793
+          },
+          "hand_camera": {
+            "min": 22,
+            "max": 190,
+            "std": 33.399681091308594,
+            "spatial_std": 30.48285675048828
+          }
+        },
+        "saved_images": {},
+        "success_at_one_step": false,
+        "seconds": 9.093997039017268
+      },
+      {
+        "ok": true,
+        "task": "ConveyorCrushLimitPick-v0",
+        "style": "table",
+        "index": 0,
+        "render_pci": "0000:b8:00.0",
+        "images": {
+          "head_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_plus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_minus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "wrist_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "hand_camera": [
+            1,
+            128,
+            128,
+            3
+          ]
+        },
+        "rgb_statistics": {
+          "head_camera": {
+            "min": 24,
+            "max": 255,
+            "std": 31.031700134277344,
+            "spatial_std": 29.9599609375
+          },
+          "side_camera_plus_y": {
+            "min": 24,
+            "max": 195,
+            "std": 27.668338775634766,
+            "spatial_std": 26.784744262695312
+          },
+          "side_camera_minus_y": {
+            "min": 24,
+            "max": 220,
+            "std": 28.755727767944336,
+            "spatial_std": 27.916748046875
+          },
+          "wrist_camera": {
+            "min": 24,
+            "max": 198,
+            "std": 31.580867767333984,
+            "spatial_std": 28.852144241333008
+          },
+          "hand_camera": {
+            "min": 22,
+            "max": 198,
+            "std": 31.71324348449707,
+            "spatial_std": 30.32611656188965
+          }
+        },
+        "saved_images": {},
+        "success_at_one_step": false,
+        "seconds": 9.346921830030624
+      },
+      {
+        "ok": true,
+        "task": "ConveyorCullFlawed-v0",
+        "style": "table",
+        "index": 0,
+        "render_pci": "0000:b8:00.0",
+        "images": {
+          "head_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_plus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_minus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "wrist_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "hand_camera": [
+            1,
+            128,
+            128,
+            3
+          ]
+        },
+        "rgb_statistics": {
+          "head_camera": {
+            "min": 17,
+            "max": 255,
+            "std": 33.05202102661133,
+            "spatial_std": 31.32366943359375
+          },
+          "side_camera_plus_y": {
+            "min": 32,
+            "max": 197,
+            "std": 29.22682762145996,
+            "spatial_std": 27.463010787963867
+          },
+          "side_camera_minus_y": {
+            "min": 28,
+            "max": 255,
+            "std": 30.74772834777832,
+            "spatial_std": 29.274553298950195
+          },
+          "wrist_camera": {
+            "min": 31,
+            "max": 255,
+            "std": 33.178226470947266,
+            "spatial_std": 29.414133071899414
+          },
+          "hand_camera": {
+            "min": 24,
+            "max": 197,
+            "std": 33.565670013427734,
+            "spatial_std": 31.501184463500977
+          }
+        },
+        "saved_images": {},
+        "success_at_one_step": false,
+        "seconds": 8.893515900999773
+      },
+      {
+        "ok": true,
+        "task": "ConveyorDecant-v0",
+        "style": "table",
+        "index": 0,
+        "render_pci": "0000:b8:00.0",
+        "images": {
+          "head_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_plus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_minus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "wrist_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "hand_camera": [
+            1,
+            128,
+            128,
+            3
+          ]
+        },
+        "rgb_statistics": {
+          "head_camera": {
+            "min": 24,
+            "max": 255,
+            "std": 30.88770866394043,
+            "spatial_std": 30.1229305267334
+          },
+          "side_camera_plus_y": {
+            "min": 24,
+            "max": 195,
+            "std": 27.52571678161621,
+            "spatial_std": 26.79770851135254
+          },
+          "side_camera_minus_y": {
+            "min": 24,
+            "max": 220,
+            "std": 28.61015510559082,
+            "spatial_std": 27.9189395904541
+          },
+          "wrist_camera": {
+            "min": 24,
+            "max": 198,
+            "std": 30.941301345825195,
+            "spatial_std": 29.142637252807617
+          },
+          "hand_camera": {
+            "min": 22,
+            "max": 198,
+            "std": 31.779621124267578,
+            "spatial_std": 30.832509994506836
+          }
+        },
+        "saved_images": {},
+        "success_at_one_step": false,
+        "seconds": 8.839242924994323
+      },
+      {
+        "ok": true,
+        "task": "ConveyorDepthBand-v0",
+        "style": "table",
+        "index": 0,
+        "render_pci": "0000:b8:00.0",
+        "images": {
+          "head_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_plus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_minus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "wrist_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "hand_camera": [
+            1,
+            128,
+            128,
+            3
+          ]
+        },
+        "rgb_statistics": {
+          "head_camera": {
+            "min": 15,
+            "max": 255,
+            "std": 37.7548942565918,
+            "spatial_std": 33.855255126953125
+          },
+          "side_camera_plus_y": {
+            "min": 33,
+            "max": 255,
+            "std": 32.95293045043945,
+            "spatial_std": 29.62273597717285
+          },
+          "side_camera_minus_y": {
+            "min": 32,
+            "max": 255,
+            "std": 35.19362258911133,
+            "spatial_std": 31.774871826171875
+          },
+          "wrist_camera": {
+            "min": 33,
+            "max": 236,
+            "std": 39.29661560058594,
+            "spatial_std": 32.29648208618164
+          },
+          "hand_camera": {
+            "min": 25,
+            "max": 223,
+            "std": 38.13493728637695,
+            "spatial_std": 34.4003791809082
+          }
+        },
+        "saved_images": {},
+        "success_at_one_step": false,
+        "seconds": 9.192264879005961
+      },
+      {
+        "ok": true,
+        "task": "ConveyorDivertPick-v0",
+        "style": "table",
+        "index": 0,
+        "render_pci": "0000:b8:00.0",
+        "images": {
+          "head_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_plus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_minus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "wrist_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "hand_camera": [
+            1,
+            128,
+            128,
+            3
+          ]
+        },
+        "rgb_statistics": {
+          "head_camera": {
+            "min": 24,
+            "max": 255,
+            "std": 31.345300674438477,
+            "spatial_std": 30.70317840576172
+          },
+          "side_camera_plus_y": {
+            "min": 24,
+            "max": 202,
+            "std": 28.432228088378906,
+            "spatial_std": 27.9622802734375
+          },
+          "side_camera_minus_y": {
+            "min": 24,
+            "max": 229,
+            "std": 29.869949340820312,
+            "spatial_std": 29.4173583984375
+          },
+          "wrist_camera": {
+            "min": 24,
+            "max": 198,
+            "std": 32.89189910888672,
+            "spatial_std": 30.40924072265625
+          },
+          "hand_camera": {
+            "min": 22,
+            "max": 198,
+            "std": 33.1539306640625,
+            "spatial_std": 31.944807052612305
+          }
+        },
+        "saved_images": {},
+        "success_at_one_step": false,
+        "seconds": 9.439277881989256
+      },
+      {
+        "ok": true,
+        "task": "ConveyorDoorClose-v0",
+        "style": "table",
+        "index": 0,
+        "render_pci": "0000:b8:00.0",
+        "images": {
+          "head_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_plus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_minus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "wrist_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "hand_camera": [
+            1,
+            128,
+            128,
+            3
+          ]
+        },
+        "rgb_statistics": {
+          "head_camera": {
+            "min": 24,
+            "max": 255,
+            "std": 31.031700134277344,
+            "spatial_std": 29.9599609375
+          },
+          "side_camera_plus_y": {
+            "min": 24,
+            "max": 195,
+            "std": 27.668338775634766,
+            "spatial_std": 26.784744262695312
+          },
+          "side_camera_minus_y": {
+            "min": 24,
+            "max": 220,
+            "std": 28.860855102539062,
+            "spatial_std": 28.020498275756836
+          },
+          "wrist_camera": {
+            "min": 24,
+            "max": 198,
+            "std": 31.580867767333984,
+            "spatial_std": 28.852144241333008
+          },
+          "hand_camera": {
+            "min": 22,
+            "max": 198,
+            "std": 31.71324348449707,
+            "spatial_std": 30.32611656188965
+          }
+        },
+        "saved_images": {},
+        "success_at_one_step": false,
+        "seconds": 9.240775509970263
+      },
+      {
+        "ok": true,
+        "task": "ConveyorDrawerClose-v0",
+        "style": "table",
+        "index": 0,
+        "render_pci": "0000:b8:00.0",
+        "images": {
+          "head_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_plus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_minus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "wrist_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "hand_camera": [
+            1,
+            128,
+            128,
+            3
+          ]
+        },
+        "rgb_statistics": {
+          "head_camera": {
+            "min": 24,
+            "max": 255,
+            "std": 31.031700134277344,
+            "spatial_std": 29.9599609375
+          },
+          "side_camera_plus_y": {
+            "min": 24,
+            "max": 195,
+            "std": 27.668338775634766,
+            "spatial_std": 26.784744262695312
+          },
+          "side_camera_minus_y": {
+            "min": 24,
+            "max": 220,
+            "std": 28.7567081451416,
+            "spatial_std": 27.91802406311035
+          },
+          "wrist_camera": {
+            "min": 24,
+            "max": 198,
+            "std": 31.580867767333984,
+            "spatial_std": 28.852144241333008
+          },
+          "hand_camera": {
+            "min": 22,
+            "max": 198,
+            "std": 31.71324348449707,
+            "spatial_std": 30.32611656188965
+          }
+        },
+        "saved_images": {},
+        "success_at_one_step": false,
+        "seconds": 8.788507522025611
+      },
+      {
+        "ok": true,
+        "task": "ConveyorDrawerOpen-v0",
+        "style": "table",
+        "index": 0,
+        "render_pci": "0000:b8:00.0",
+        "images": {
+          "head_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_plus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_minus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "wrist_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "hand_camera": [
+            1,
+            128,
+            128,
+            3
+          ]
+        },
+        "rgb_statistics": {
+          "head_camera": {
+            "min": 24,
+            "max": 255,
+            "std": 31.031700134277344,
+            "spatial_std": 29.9599609375
+          },
+          "side_camera_plus_y": {
+            "min": 24,
+            "max": 195,
+            "std": 27.668338775634766,
+            "spatial_std": 26.784744262695312
+          },
+          "side_camera_minus_y": {
+            "min": 24,
+            "max": 220,
+            "std": 28.745370864868164,
+            "spatial_std": 27.90592384338379
+          },
+          "wrist_camera": {
+            "min": 24,
+            "max": 198,
+            "std": 31.580867767333984,
+            "spatial_std": 28.852144241333008
+          },
+          "hand_camera": {
+            "min": 22,
+            "max": 198,
+            "std": 31.71324348449707,
+            "spatial_std": 30.32611656188965
+          }
+        },
+        "saved_images": {},
+        "success_at_one_step": false,
+        "seconds": 10.24238377797883
+      },
+      {
+        "ok": true,
+        "task": "ConveyorDualPin-v0",
+        "style": "table",
+        "index": 0,
+        "render_pci": "0000:b8:00.0",
+        "images": {
+          "head_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_plus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_minus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "wrist_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "hand_camera": [
+            1,
+            128,
+            128,
+            3
+          ]
+        },
+        "rgb_statistics": {
+          "head_camera": {
+            "min": 24,
+            "max": 255,
+            "std": 30.98713493347168,
+            "spatial_std": 29.91652488708496
+          },
+          "side_camera_plus_y": {
+            "min": 24,
+            "max": 195,
+            "std": 27.710205078125,
+            "spatial_std": 26.827795028686523
+          },
+          "side_camera_minus_y": {
+            "min": 24,
+            "max": 220,
+            "std": 28.780893325805664,
+            "spatial_std": 27.94280433654785
+          },
+          "wrist_camera": {
+            "min": 24,
+            "max": 178,
+            "std": 31.64311408996582,
+            "spatial_std": 30.867685317993164
+          },
+          "hand_camera": {
+            "min": 22,
+            "max": 178,
+            "std": 34.472164154052734,
+            "spatial_std": 33.585201263427734
+          }
+        },
+        "saved_images": {},
+        "success_at_one_step": false,
+        "seconds": 9.545924857957289
+      },
+      {
+        "ok": true,
+        "task": "ConveyorEdgeFlush-v0",
+        "style": "table",
+        "index": 0,
+        "render_pci": "0000:b8:00.0",
+        "images": {
+          "head_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_plus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_minus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "wrist_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "hand_camera": [
+            1,
+            128,
+            128,
+            3
+          ]
+        },
+        "rgb_statistics": {
+          "head_camera": {
+            "min": 24,
+            "max": 255,
+            "std": 31.031700134277344,
+            "spatial_std": 29.9599609375
+          },
+          "side_camera_plus_y": {
+            "min": 24,
+            "max": 195,
+            "std": 27.668338775634766,
+            "spatial_std": 26.784744262695312
+          },
+          "side_camera_minus_y": {
+            "min": 24,
+            "max": 220,
+            "std": 28.853931427001953,
+            "spatial_std": 28.012277603149414
+          },
+          "wrist_camera": {
+            "min": 24,
+            "max": 198,
+            "std": 31.580867767333984,
+            "spatial_std": 28.852144241333008
+          },
+          "hand_camera": {
+            "min": 22,
+            "max": 198,
+            "std": 31.71324348449707,
+            "spatial_std": 30.32611656188965
+          }
+        },
+        "saved_images": {},
+        "success_at_one_step": false,
+        "seconds": 9.140766291006003
+      },
+      {
+        "ok": true,
+        "task": "ConveyorEdgeRecenter-v0",
+        "style": "table",
+        "index": 0,
+        "render_pci": "0000:b8:00.0",
+        "images": {
+          "head_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_plus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_minus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "wrist_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "hand_camera": [
+            1,
+            128,
+            128,
+            3
+          ]
+        },
+        "rgb_statistics": {
+          "head_camera": {
+            "min": 24,
+            "max": 255,
+            "std": 31.031700134277344,
+            "spatial_std": 29.9599609375
+          },
+          "side_camera_plus_y": {
+            "min": 24,
+            "max": 195,
+            "std": 27.668338775634766,
+            "spatial_std": 26.784744262695312
+          },
+          "side_camera_minus_y": {
+            "min": 24,
+            "max": 220,
+            "std": 28.797880172729492,
+            "spatial_std": 27.949447631835938
+          },
+          "wrist_camera": {
+            "min": 24,
+            "max": 198,
+            "std": 31.580867767333984,
+            "spatial_std": 28.852144241333008
+          },
+          "hand_camera": {
+            "min": 22,
+            "max": 198,
+            "std": 31.71324348449707,
+            "spatial_std": 30.32611656188965
+          }
+        },
+        "saved_images": {},
+        "success_at_one_step": false,
+        "seconds": 9.594798556005117
+      },
+      {
+        "ok": true,
+        "task": "ConveyorEvenLoad-v0",
+        "style": "table",
+        "index": 0,
+        "render_pci": "0000:b8:00.0",
+        "images": {
+          "head_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_plus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_minus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "wrist_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "hand_camera": [
+            1,
+            128,
+            128,
+            3
+          ]
+        },
+        "rgb_statistics": {
+          "head_camera": {
+            "min": 24,
+            "max": 255,
+            "std": 30.983686447143555,
+            "spatial_std": 29.9088191986084
+          },
+          "side_camera_plus_y": {
+            "min": 24,
+            "max": 195,
+            "std": 27.820293426513672,
+            "spatial_std": 26.934249877929688
+          },
+          "side_camera_minus_y": {
+            "min": 24,
+            "max": 220,
+            "std": 28.846820831298828,
+            "spatial_std": 28.0100040435791
+          },
+          "wrist_camera": {
+            "min": 24,
+            "max": 179,
+            "std": 35.999366760253906,
+            "spatial_std": 35.32039260864258
+          },
+          "hand_camera": {
+            "min": 22,
+            "max": 179,
+            "std": 41.50715255737305,
+            "spatial_std": 40.870941162109375
+          }
+        },
+        "saved_images": {},
+        "success_at_one_step": false,
+        "seconds": 10.50289464101661
+      },
+      {
+        "ok": true,
+        "task": "ConveyorFaceUp-v0",
+        "style": "table",
+        "index": 0,
+        "render_pci": "0000:b8:00.0",
+        "images": {
+          "head_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_plus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_minus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "wrist_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "hand_camera": [
+            1,
+            128,
+            128,
+            3
+          ]
+        },
+        "rgb_statistics": {
+          "head_camera": {
+            "min": 24,
+            "max": 255,
+            "std": 31.255281448364258,
+            "spatial_std": 30.358108520507812
+          },
+          "side_camera_plus_y": {
+            "min": 24,
+            "max": 195,
+            "std": 27.734642028808594,
+            "spatial_std": 26.945777893066406
+          },
+          "side_camera_minus_y": {
+            "min": 24,
+            "max": 220,
+            "std": 28.971715927124023,
+            "spatial_std": 28.24567222595215
+          },
+          "wrist_camera": {
+            "min": 24,
+            "max": 198,
+            "std": 31.839351654052734,
+            "spatial_std": 29.857023239135742
+          },
+          "hand_camera": {
+            "min": 22,
+            "max": 198,
+            "std": 32.82956314086914,
+            "spatial_std": 31.78533935546875
+          }
+        },
+        "saved_images": {},
+        "success_at_one_step": false,
+        "seconds": 9.297569581016432
+      },
+      {
+        "ok": true,
+        "task": "ConveyorFlapPost-v0",
+        "style": "table",
+        "index": 0,
+        "render_pci": "0000:b8:00.0",
+        "images": {
+          "head_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_plus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_minus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "wrist_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "hand_camera": [
+            1,
+            128,
+            128,
+            3
+          ]
+        },
+        "rgb_statistics": {
+          "head_camera": {
+            "min": 24,
+            "max": 255,
+            "std": 31.00642204284668,
+            "spatial_std": 29.924789428710938
+          },
+          "side_camera_plus_y": {
+            "min": 24,
+            "max": 195,
+            "std": 27.742795944213867,
+            "spatial_std": 26.840980529785156
+          },
+          "side_camera_minus_y": {
+            "min": 24,
+            "max": 220,
+            "std": 28.833417892456055,
+            "spatial_std": 27.977907180786133
+          },
+          "wrist_camera": {
+            "min": 24,
+            "max": 178,
+            "std": 31.866031646728516,
+            "spatial_std": 28.50890350341797
+          },
+          "hand_camera": {
+            "min": 22,
+            "max": 178,
+            "std": 31.250885009765625,
+            "spatial_std": 29.20587730407715
+          }
+        },
+        "saved_images": {},
+        "success_at_one_step": false,
+        "seconds": 9.144413097004872
+      },
+      {
+        "ok": true,
+        "task": "ConveyorFlipLid-v0",
+        "style": "table",
+        "index": 0,
+        "render_pci": "0000:b8:00.0",
+        "images": {
+          "head_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_plus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_minus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "wrist_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "hand_camera": [
+            1,
+            128,
+            128,
+            3
+          ]
+        },
+        "rgb_statistics": {
+          "head_camera": {
+            "min": 24,
+            "max": 255,
+            "std": 31.031700134277344,
+            "spatial_std": 29.9599609375
+          },
+          "side_camera_plus_y": {
+            "min": 24,
+            "max": 195,
+            "std": 27.668338775634766,
+            "spatial_std": 26.784744262695312
+          },
+          "side_camera_minus_y": {
+            "min": 24,
+            "max": 220,
+            "std": 28.75572395324707,
+            "spatial_std": 27.915273666381836
+          },
+          "wrist_camera": {
+            "min": 24,
+            "max": 198,
+            "std": 31.580867767333984,
+            "spatial_std": 28.852144241333008
+          },
+          "hand_camera": {
+            "min": 22,
+            "max": 198,
+            "std": 31.71324348449707,
+            "spatial_std": 30.32611656188965
+          }
+        },
+        "saved_images": {},
+        "success_at_one_step": false,
+        "seconds": 10.755011578963604
+      },
+      {
+        "ok": true,
+        "task": "ConveyorFlushFit-v0",
+        "style": "table",
+        "index": 0,
+        "render_pci": "0000:b8:00.0",
+        "images": {
+          "head_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_plus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_minus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "wrist_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "hand_camera": [
+            1,
+            128,
+            128,
+            3
+          ]
+        },
+        "rgb_statistics": {
+          "head_camera": {
+            "min": 28,
+            "max": 255,
+            "std": 35.41127014160156,
+            "spatial_std": 32.62252426147461
+          },
+          "side_camera_plus_y": {
+            "min": 28,
+            "max": 221,
+            "std": 32.03434371948242,
+            "spatial_std": 29.6058292388916
+          },
+          "side_camera_minus_y": {
+            "min": 27,
+            "max": 255,
+            "std": 34.15380096435547,
+            "spatial_std": 31.6354923248291
+          },
+          "wrist_camera": {
+            "min": 33,
+            "max": 216,
+            "std": 37.39154052734375,
+            "spatial_std": 31.42283058166504
+          },
+          "hand_camera": {
+            "min": 25,
+            "max": 216,
+            "std": 36.99741744995117,
+            "spatial_std": 33.53910446166992
+          }
+        },
+        "saved_images": {},
+        "success_at_one_step": false,
+        "seconds": 9.393385610019322
+      },
+      {
+        "ok": true,
+        "task": "ConveyorFruitDrop-v0",
+        "style": "table",
+        "index": 0,
+        "render_pci": "0000:b8:00.0",
+        "images": {
+          "head_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_plus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_minus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "wrist_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "hand_camera": [
+            1,
+            128,
+            128,
+            3
+          ]
+        },
+        "rgb_statistics": {
+          "head_camera": {
+            "min": 15,
+            "max": 255,
+            "std": 26.387495040893555,
+            "spatial_std": 25.88909149169922
+          },
+          "side_camera_plus_y": {
+            "min": 13,
+            "max": 177,
+            "std": 24.37236976623535,
+            "spatial_std": 23.89491844177246
+          },
+          "side_camera_minus_y": {
+            "min": 3,
+            "max": 238,
+            "std": 28.20724868774414,
+            "spatial_std": 27.81774139404297
+          },
+          "wrist_camera": {
+            "min": 14,
+            "max": 169,
+            "std": 29.08049774169922,
+            "spatial_std": 27.79804229736328
+          },
+          "hand_camera": {
+            "min": 14,
+            "max": 169,
+            "std": 29.027477264404297,
+            "spatial_std": 28.24259376525879
+          }
+        },
+        "saved_images": {},
+        "success_at_one_step": false,
+        "seconds": 9.644361595041119
+      },
+      {
+        "ok": true,
+        "task": "ConveyorGapThread-v0",
+        "style": "table",
+        "index": 0,
+        "render_pci": "0000:b8:00.0",
+        "images": {
+          "head_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_plus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_minus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "wrist_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "hand_camera": [
+            1,
+            128,
+            128,
+            3
+          ]
+        },
+        "rgb_statistics": {
+          "head_camera": {
+            "min": 24,
+            "max": 255,
+            "std": 30.987817764282227,
+            "spatial_std": 29.90362548828125
+          },
+          "side_camera_plus_y": {
+            "min": 24,
+            "max": 195,
+            "std": 27.69705581665039,
+            "spatial_std": 26.78717803955078
+          },
+          "side_camera_minus_y": {
+            "min": 24,
+            "max": 220,
+            "std": 28.732799530029297,
+            "spatial_std": 27.863840103149414
+          },
+          "wrist_camera": {
+            "min": 24,
+            "max": 178,
+            "std": 29.78337287902832,
+            "spatial_std": 25.82432746887207
+          },
+          "hand_camera": {
+            "min": 22,
+            "max": 178,
+            "std": 30.359752655029297,
+            "spatial_std": 28.016756057739258
+          }
+        },
+        "saved_images": {},
+        "success_at_one_step": false,
+        "seconds": 8.995223420963157
+      },
+      {
+        "ok": true,
+        "task": "ConveyorHandleGrasp-v0",
+        "style": "table",
+        "index": 0,
+        "render_pci": "0000:b8:00.0",
+        "images": {
+          "head_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_plus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_minus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "wrist_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "hand_camera": [
+            1,
+            128,
+            128,
+            3
+          ]
+        },
+        "rgb_statistics": {
+          "head_camera": {
+            "min": 24,
+            "max": 255,
+            "std": 31.031700134277344,
+            "spatial_std": 29.9599609375
+          },
+          "side_camera_plus_y": {
+            "min": 24,
+            "max": 195,
+            "std": 27.668338775634766,
+            "spatial_std": 26.784744262695312
+          },
+          "side_camera_minus_y": {
+            "min": 24,
+            "max": 220,
+            "std": 28.773426055908203,
+            "spatial_std": 27.934438705444336
+          },
+          "wrist_camera": {
+            "min": 24,
+            "max": 198,
+            "std": 31.580867767333984,
+            "spatial_std": 28.852144241333008
+          },
+          "hand_camera": {
+            "min": 22,
+            "max": 198,
+            "std": 31.71324348449707,
+            "spatial_std": 30.32611656188965
+          }
+        },
+        "saved_images": {},
+        "success_at_one_step": false,
+        "seconds": 9.644581347994972
+      },
+      {
+        "ok": true,
+        "task": "ConveyorHeapPick-v0",
+        "style": "table",
+        "index": 0,
+        "render_pci": "0000:b8:00.0",
+        "images": {
+          "head_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_plus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_minus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "wrist_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "hand_camera": [
+            1,
+            128,
+            128,
+            3
+          ]
+        },
+        "rgb_statistics": {
+          "head_camera": {
+            "min": 24,
+            "max": 255,
+            "std": 31.44515037536621,
+            "spatial_std": 30.770673751831055
+          },
+          "side_camera_plus_y": {
+            "min": 24,
+            "max": 199,
+            "std": 28.172075271606445,
+            "spatial_std": 27.66681671142578
+          },
+          "side_camera_minus_y": {
+            "min": 24,
+            "max": 226,
+            "std": 29.513742446899414,
+            "spatial_std": 29.02128028869629
+          },
+          "wrist_camera": {
+            "min": 24,
+            "max": 198,
+            "std": 32.01451873779297,
+            "spatial_std": 29.773752212524414
+          },
+          "hand_camera": {
+            "min": 22,
+            "max": 198,
+            "std": 31.81610679626465,
+            "spatial_std": 30.756065368652344
+          }
+        },
+        "saved_images": {},
+        "success_at_one_step": false,
+        "seconds": 9.145481974002905
+      },
+      {
+        "ok": true,
+        "task": "ConveyorHexSocket-v0",
+        "style": "table",
+        "index": 0,
+        "render_pci": "0000:b8:00.0",
+        "images": {
+          "head_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_plus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_minus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "wrist_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "hand_camera": [
+            1,
+            128,
+            128,
+            3
+          ]
+        },
+        "rgb_statistics": {
+          "head_camera": {
+            "min": 24,
+            "max": 255,
+            "std": 31.091960906982422,
+            "spatial_std": 30.02105140686035
+          },
+          "side_camera_plus_y": {
+            "min": 24,
+            "max": 195,
+            "std": 27.6969051361084,
+            "spatial_std": 26.812353134155273
+          },
+          "side_camera_minus_y": {
+            "min": 24,
+            "max": 220,
+            "std": 28.804615020751953,
+            "spatial_std": 27.96380043029785
+          },
+          "wrist_camera": {
+            "min": 24,
+            "max": 197,
+            "std": 32.649436950683594,
+            "spatial_std": 30.275339126586914
+          },
+          "hand_camera": {
+            "min": 22,
+            "max": 198,
+            "std": 33.719337463378906,
+            "spatial_std": 32.46828079223633
+          }
+        },
+        "saved_images": {},
+        "success_at_one_step": false,
+        "seconds": 9.745617737993598
+      },
+      {
+        "ok": true,
+        "task": "ConveyorHookRail-v0",
+        "style": "table",
+        "index": 0,
+        "render_pci": "0000:b8:00.0",
+        "images": {
+          "head_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_plus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_minus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "wrist_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "hand_camera": [
+            1,
+            128,
+            128,
+            3
+          ]
+        },
+        "rgb_statistics": {
+          "head_camera": {
+            "min": 24,
+            "max": 255,
+            "std": 31.017473220825195,
+            "spatial_std": 29.944931030273438
+          },
+          "side_camera_plus_y": {
+            "min": 24,
+            "max": 195,
+            "std": 27.69864273071289,
+            "spatial_std": 26.8161563873291
+          },
+          "side_camera_minus_y": {
+            "min": 24,
+            "max": 220,
+            "std": 28.74886703491211,
+            "spatial_std": 27.91021156311035
+          },
+          "wrist_camera": {
+            "min": 24,
+            "max": 178,
+            "std": 30.27094268798828,
+            "spatial_std": 28.450502395629883
+          },
+          "hand_camera": {
+            "min": 22,
+            "max": 178,
+            "std": 31.563323974609375,
+            "spatial_std": 30.504846572875977
+          }
+        },
+        "saved_images": {},
+        "success_at_one_step": false,
+        "seconds": 9.0449731189874
+      },
+      {
+        "ok": true,
+        "task": "ConveyorKeySlot-v0",
+        "style": "table",
+        "index": 0,
+        "render_pci": "0000:b8:00.0",
+        "images": {
+          "head_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_plus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_minus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "wrist_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "hand_camera": [
+            1,
+            128,
+            128,
+            3
+          ]
+        },
+        "rgb_statistics": {
+          "head_camera": {
+            "min": 24,
+            "max": 255,
+            "std": 31.031700134277344,
+            "spatial_std": 29.9599609375
+          },
+          "side_camera_plus_y": {
+            "min": 24,
+            "max": 195,
+            "std": 27.668338775634766,
+            "spatial_std": 26.784744262695312
+          },
+          "side_camera_minus_y": {
+            "min": 24,
+            "max": 220,
+            "std": 28.780410766601562,
+            "spatial_std": 27.943639755249023
+          },
+          "wrist_camera": {
+            "min": 24,
+            "max": 198,
+            "std": 31.580867767333984,
+            "spatial_std": 28.852144241333008
+          },
+          "hand_camera": {
+            "min": 22,
+            "max": 198,
+            "std": 31.71324348449707,
+            "spatial_std": 30.32611656188965
+          }
+        },
+        "saved_images": {},
+        "success_at_one_step": false,
+        "seconds": 9.094402941002045
+      },
+      {
+        "ok": true,
+        "task": "ConveyorKitFill-v0",
+        "style": "table",
+        "index": 0,
+        "render_pci": "0000:b8:00.0",
+        "images": {
+          "head_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_plus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_minus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "wrist_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "hand_camera": [
+            1,
+            128,
+            128,
+            3
+          ]
+        },
+        "rgb_statistics": {
+          "head_camera": {
+            "min": 24,
+            "max": 255,
+            "std": 30.927413940429688,
+            "spatial_std": 30.02073097229004
+          },
+          "side_camera_plus_y": {
+            "min": 24,
+            "max": 195,
+            "std": 27.5321044921875,
+            "spatial_std": 26.749162673950195
+          },
+          "side_camera_minus_y": {
+            "min": 24,
+            "max": 220,
+            "std": 28.548965454101562,
+            "spatial_std": 27.8076114654541
+          },
+          "wrist_camera": {
+            "min": 24,
+            "max": 198,
+            "std": 31.378080368041992,
+            "spatial_std": 29.451547622680664
+          },
+          "hand_camera": {
+            "min": 22,
+            "max": 198,
+            "std": 32.85783767700195,
+            "spatial_std": 31.86705780029297
+          }
+        },
+        "saved_images": {},
+        "success_at_one_step": false,
+        "seconds": 8.39139044698095
+      },
+      {
+        "ok": true,
+        "task": "ConveyorMatchAngle-v0",
+        "style": "table",
+        "index": 0,
+        "render_pci": "0000:b8:00.0",
+        "images": {
+          "head_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_plus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_minus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "wrist_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "hand_camera": [
+            1,
+            128,
+            128,
+            3
+          ]
+        },
+        "rgb_statistics": {
+          "head_camera": {
+            "min": 24,
+            "max": 255,
+            "std": 31.148359298706055,
+            "spatial_std": 30.084938049316406
+          },
+          "side_camera_plus_y": {
+            "min": 24,
+            "max": 195,
+            "std": 29.67860221862793,
+            "spatial_std": 28.967885971069336
+          },
+          "side_camera_minus_y": {
+            "min": 24,
+            "max": 220,
+            "std": 29.69710922241211,
+            "spatial_std": 28.979116439819336
+          },
+          "wrist_camera": {
+            "min": 24,
+            "max": 184,
+            "std": 37.204254150390625,
+            "spatial_std": 35.511741638183594
+          },
+          "hand_camera": {
+            "min": 22,
+            "max": 184,
+            "std": 40.154335021972656,
+            "spatial_std": 39.24934387207031
+          }
+        },
+        "saved_images": {},
+        "success_at_one_step": false,
+        "seconds": 9.192733207019046
+      },
+      {
+        "ok": true,
+        "task": "ConveyorMeterInsert-v0",
+        "style": "table",
+        "index": 0,
+        "render_pci": "0000:b8:00.0",
+        "images": {
+          "head_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_plus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_minus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "wrist_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "hand_camera": [
+            1,
+            128,
+            128,
+            3
+          ]
+        },
+        "rgb_statistics": {
+          "head_camera": {
+            "min": 15,
+            "max": 255,
+            "std": 37.45463943481445,
+            "spatial_std": 33.992801666259766
+          },
+          "side_camera_plus_y": {
+            "min": 28,
+            "max": 255,
+            "std": 33.04944610595703,
+            "spatial_std": 30.2355899810791
+          },
+          "side_camera_minus_y": {
+            "min": 34,
+            "max": 255,
+            "std": 35.27314758300781,
+            "spatial_std": 32.34769058227539
+          },
+          "wrist_camera": {
+            "min": 33,
+            "max": 222,
+            "std": 39.8782844543457,
+            "spatial_std": 34.015689849853516
+          },
+          "hand_camera": {
+            "min": 25,
+            "max": 223,
+            "std": 40.189178466796875,
+            "spatial_std": 37.11624526977539
+          }
+        },
+        "saved_images": {},
+        "success_at_one_step": false,
+        "seconds": 8.743666400958318
+      },
+      {
+        "ok": true,
+        "task": "ConveyorNamedPick-v0",
+        "style": "table",
+        "index": 0,
+        "render_pci": "0000:b8:00.0",
+        "images": {
+          "head_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_plus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_minus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "wrist_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "hand_camera": [
+            1,
+            128,
+            128,
+            3
+          ]
+        },
+        "rgb_statistics": {
+          "head_camera": {
+            "min": 28,
+            "max": 255,
+            "std": 35.438838958740234,
+            "spatial_std": 32.66238784790039
+          },
+          "side_camera_plus_y": {
+            "min": 28,
+            "max": 221,
+            "std": 31.944494247436523,
+            "spatial_std": 29.5269832611084
+          },
+          "side_camera_minus_y": {
+            "min": 27,
+            "max": 255,
+            "std": 34.25633239746094,
+            "spatial_std": 31.761423110961914
+          },
+          "wrist_camera": {
+            "min": 33,
+            "max": 220,
+            "std": 37.42116928100586,
+            "spatial_std": 32.0787467956543
+          },
+          "hand_camera": {
+            "min": 25,
+            "max": 219,
+            "std": 37.446285247802734,
+            "spatial_std": 34.61378860473633
+          }
+        },
+        "saved_images": {},
+        "success_at_one_step": false,
+        "seconds": 9.499722915992606
+      },
+      {
+        "ok": true,
+        "task": "ConveyorNutRunDown-v0",
+        "style": "table",
+        "index": 0,
+        "render_pci": "0000:b8:00.0",
+        "images": {
+          "head_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_plus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_minus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "wrist_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "hand_camera": [
+            1,
+            128,
+            128,
+            3
+          ]
+        },
+        "rgb_statistics": {
+          "head_camera": {
+            "min": 24,
+            "max": 255,
+            "std": 31.031700134277344,
+            "spatial_std": 29.9599609375
+          },
+          "side_camera_plus_y": {
+            "min": 24,
+            "max": 195,
+            "std": 27.668338775634766,
+            "spatial_std": 26.784744262695312
+          },
+          "side_camera_minus_y": {
+            "min": 24,
+            "max": 220,
+            "std": 28.750215530395508,
+            "spatial_std": 27.910049438476562
+          },
+          "wrist_camera": {
+            "min": 24,
+            "max": 198,
+            "std": 31.580867767333984,
+            "spatial_std": 28.852144241333008
+          },
+          "hand_camera": {
+            "min": 22,
+            "max": 198,
+            "std": 31.71324348449707,
+            "spatial_std": 30.32611656188965
+          }
+        },
+        "saved_images": {},
+        "success_at_one_step": false,
+        "seconds": 8.942542353994213
+      },
+      {
+        "ok": true,
+        "task": "ConveyorOrderPick-v0",
+        "style": "table",
+        "index": 0,
+        "render_pci": "0000:b8:00.0",
+        "images": {
+          "head_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_plus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_minus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "wrist_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "hand_camera": [
+            1,
+            128,
+            128,
+            3
+          ]
+        },
+        "rgb_statistics": {
+          "head_camera": {
+            "min": 24,
+            "max": 255,
+            "std": 31.031700134277344,
+            "spatial_std": 29.9599609375
+          },
+          "side_camera_plus_y": {
+            "min": 24,
+            "max": 195,
+            "std": 27.668338775634766,
+            "spatial_std": 26.784744262695312
+          },
+          "side_camera_minus_y": {
+            "min": 24,
+            "max": 220,
+            "std": 28.774154663085938,
+            "spatial_std": 27.93890380859375
+          },
+          "wrist_camera": {
+            "min": 24,
+            "max": 198,
+            "std": 31.580867767333984,
+            "spatial_std": 28.852144241333008
+          },
+          "hand_camera": {
+            "min": 22,
+            "max": 198,
+            "std": 31.71324348449707,
+            "spatial_std": 30.32611656188965
+          }
+        },
+        "saved_images": {},
+        "success_at_one_step": false,
+        "seconds": 9.394416758965235
+      },
+      {
+        "ok": true,
+        "task": "ConveyorOrientPlace-v0",
+        "style": "table",
+        "index": 0,
+        "render_pci": "0000:b8:00.0",
+        "images": {
+          "head_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_plus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_minus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "wrist_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "hand_camera": [
+            1,
+            128,
+            128,
+            3
+          ]
+        },
+        "rgb_statistics": {
+          "head_camera": {
+            "min": 24,
+            "max": 255,
+            "std": 31.001535415649414,
+            "spatial_std": 29.919710159301758
+          },
+          "side_camera_plus_y": {
+            "min": 24,
+            "max": 195,
+            "std": 27.70168685913086,
+            "spatial_std": 26.809656143188477
+          },
+          "side_camera_minus_y": {
+            "min": 24,
+            "max": 220,
+            "std": 28.75650978088379,
+            "spatial_std": 27.909677505493164
+          },
+          "wrist_camera": {
+            "min": 24,
+            "max": 194,
+            "std": 32.181114196777344,
+            "spatial_std": 28.884485244750977
+          },
+          "hand_camera": {
+            "min": 22,
+            "max": 194,
+            "std": 33.69569778442383,
+            "spatial_std": 31.94793128967285
+          }
+        },
+        "saved_images": {},
+        "success_at_one_step": false,
+        "seconds": 8.643763408996165
+      },
+      {
+        "ok": true,
+        "task": "ConveyorPatchCover-v0",
+        "style": "table",
+        "index": 0,
+        "render_pci": "0000:b8:00.0",
+        "images": {
+          "head_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_plus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_minus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "wrist_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "hand_camera": [
+            1,
+            128,
+            128,
+            3
+          ]
+        },
+        "rgb_statistics": {
+          "head_camera": {
+            "min": 28,
+            "max": 255,
+            "std": 35.32726287841797,
+            "spatial_std": 32.54243850708008
+          },
+          "side_camera_plus_y": {
+            "min": 28,
+            "max": 221,
+            "std": 32.000980377197266,
+            "spatial_std": 29.58501625061035
+          },
+          "side_camera_minus_y": {
+            "min": 27,
+            "max": 255,
+            "std": 34.18975830078125,
+            "spatial_std": 31.68290138244629
+          },
+          "wrist_camera": {
+            "min": 33,
+            "max": 212,
+            "std": 36.04898452758789,
+            "spatial_std": 33.854976654052734
+          },
+          "hand_camera": {
+            "min": 25,
+            "max": 212,
+            "std": 40.86598587036133,
+            "spatial_std": 39.61696243286133
+          }
+        },
+        "saved_images": {},
+        "success_at_one_step": false,
+        "seconds": 10.39672168099787
+      },
+      {
+        "ok": true,
+        "task": "ConveyorPegPull-v0",
+        "style": "table",
+        "index": 0,
+        "render_pci": "0000:b8:00.0",
+        "images": {
+          "head_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_plus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_minus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "wrist_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "hand_camera": [
+            1,
+            128,
+            128,
+            3
+          ]
+        },
+        "rgb_statistics": {
+          "head_camera": {
+            "min": 24,
+            "max": 255,
+            "std": 30.962570190429688,
+            "spatial_std": 30.096960067749023
+          },
+          "side_camera_plus_y": {
+            "min": 24,
+            "max": 195,
+            "std": 27.94001007080078,
+            "spatial_std": 27.267847061157227
+          },
+          "side_camera_minus_y": {
+            "min": 24,
+            "max": 223,
+            "std": 29.208341598510742,
+            "spatial_std": 28.564908981323242
+          },
+          "wrist_camera": {
+            "min": 24,
+            "max": 198,
+            "std": 31.799840927124023,
+            "spatial_std": 29.32316017150879
+          },
+          "hand_camera": {
+            "min": 22,
+            "max": 198,
+            "std": 31.772109985351562,
+            "spatial_std": 30.559595108032227
+          }
+        },
+        "saved_images": {},
+        "success_at_one_step": false,
+        "seconds": 9.298592587991152
+      },
+      {
+        "ok": true,
+        "task": "ConveyorPickPlace-v0",
+        "style": "table",
+        "index": 0,
+        "render_pci": "0000:b8:00.0",
+        "images": {
+          "head_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_plus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_minus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "wrist_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "hand_camera": [
+            1,
+            128,
+            128,
+            3
+          ]
+        },
+        "rgb_statistics": {
+          "head_camera": {
+            "min": 24,
+            "max": 255,
+            "std": 30.915809631347656,
+            "spatial_std": 30.072202682495117
+          },
+          "side_camera_plus_y": {
+            "min": 24,
+            "max": 195,
+            "std": 27.614885330200195,
+            "spatial_std": 26.8099422454834
+          },
+          "side_camera_minus_y": {
+            "min": 24,
+            "max": 220,
+            "std": 28.644956588745117,
+            "spatial_std": 27.91681480407715
+          },
+          "wrist_camera": {
+            "min": 24,
+            "max": 198,
+            "std": 31.224266052246094,
+            "spatial_std": 29.065414428710938
+          },
+          "hand_camera": {
+            "min": 22,
+            "max": 198,
+            "std": 31.769582748413086,
+            "spatial_std": 30.64634895324707
+          }
+        },
+        "saved_images": {},
+        "success_at_one_step": false,
+        "seconds": 8.894604970992077
+      },
+      {
+        "ok": true,
+        "task": "ConveyorPinRelease-v0",
+        "style": "table",
+        "index": 0,
+        "render_pci": "0000:b8:00.0",
+        "images": {
+          "head_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_plus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_minus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "wrist_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "hand_camera": [
+            1,
+            128,
+            128,
+            3
+          ]
+        },
+        "rgb_statistics": {
+          "head_camera": {
+            "min": 24,
+            "max": 255,
+            "std": 31.02625274658203,
+            "spatial_std": 29.953086853027344
+          },
+          "side_camera_plus_y": {
+            "min": 24,
+            "max": 195,
+            "std": 27.692922592163086,
+            "spatial_std": 26.807832717895508
+          },
+          "side_camera_minus_y": {
+            "min": 24,
+            "max": 220,
+            "std": 28.77802085876465,
+            "spatial_std": 27.939199447631836
+          },
+          "wrist_camera": {
+            "min": 24,
+            "max": 194,
+            "std": 31.55133628845215,
+            "spatial_std": 28.78981590270996
+          },
+          "hand_camera": {
+            "min": 22,
+            "max": 194,
+            "std": 31.679824829101562,
+            "spatial_std": 30.267553329467773
+          }
+        },
+        "saved_images": {},
+        "success_at_one_step": false,
+        "seconds": 9.190662059001625
+      },
+      {
+        "ok": true,
+        "task": "ConveyorPourFill-v0",
+        "style": "table",
+        "index": 0,
+        "render_pci": "0000:b8:00.0",
+        "images": {
+          "head_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_plus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_minus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "wrist_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "hand_camera": [
+            1,
+            128,
+            128,
+            3
+          ]
+        },
+        "rgb_statistics": {
+          "head_camera": {
+            "min": 24,
+            "max": 255,
+            "std": 30.9893741607666,
+            "spatial_std": 29.906076431274414
+          },
+          "side_camera_plus_y": {
+            "min": 24,
+            "max": 195,
+            "std": 27.69100570678711,
+            "spatial_std": 26.78923988342285
+          },
+          "side_camera_minus_y": {
+            "min": 24,
+            "max": 220,
+            "std": 28.78951644897461,
+            "spatial_std": 27.927377700805664
+          },
+          "wrist_camera": {
+            "min": 24,
+            "max": 178,
+            "std": 31.070863723754883,
+            "spatial_std": 27.70085334777832
+          },
+          "hand_camera": {
+            "min": 22,
+            "max": 178,
+            "std": 34.28425598144531,
+            "spatial_std": 32.35289764404297
+          }
+        },
+        "saved_images": {},
+        "success_at_one_step": false,
+        "seconds": 9.197280996944755
+      },
+      {
+        "ok": true,
+        "task": "ConveyorPressButton-v0",
+        "style": "table",
+        "index": 0,
+        "render_pci": "0000:b8:00.0",
+        "images": {
+          "head_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_plus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_minus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "wrist_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "hand_camera": [
+            1,
+            128,
+            128,
+            3
+          ]
+        },
+        "rgb_statistics": {
+          "head_camera": {
+            "min": 24,
+            "max": 255,
+            "std": 31.031700134277344,
+            "spatial_std": 29.9599609375
+          },
+          "side_camera_plus_y": {
+            "min": 24,
+            "max": 195,
+            "std": 27.668338775634766,
+            "spatial_std": 26.784744262695312
+          },
+          "side_camera_minus_y": {
+            "min": 24,
+            "max": 220,
+            "std": 28.741676330566406,
+            "spatial_std": 27.899734497070312
+          },
+          "wrist_camera": {
+            "min": 24,
+            "max": 198,
+            "std": 31.580867767333984,
+            "spatial_std": 28.852144241333008
+          },
+          "hand_camera": {
+            "min": 22,
+            "max": 198,
+            "std": 31.71324348449707,
+            "spatial_std": 30.32611656188965
+          }
+        },
+        "saved_images": {},
+        "success_at_one_step": false,
+        "seconds": 9.4442567829974
+      },
+      {
+        "ok": true,
+        "task": "ConveyorPullCord-v0",
+        "style": "table",
+        "index": 0,
+        "render_pci": "0000:b8:00.0",
+        "images": {
+          "head_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_plus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_minus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "wrist_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "hand_camera": [
+            1,
+            128,
+            128,
+            3
+          ]
+        },
+        "rgb_statistics": {
+          "head_camera": {
+            "min": 24,
+            "max": 255,
+            "std": 31.031700134277344,
+            "spatial_std": 29.9599609375
+          },
+          "side_camera_plus_y": {
+            "min": 24,
+            "max": 195,
+            "std": 27.668338775634766,
+            "spatial_std": 26.784744262695312
+          },
+          "side_camera_minus_y": {
+            "min": 24,
+            "max": 220,
+            "std": 28.753189086914062,
+            "spatial_std": 27.914243698120117
+          },
+          "wrist_camera": {
+            "min": 24,
+            "max": 198,
+            "std": 31.580867767333984,
+            "spatial_std": 28.852144241333008
+          },
+          "hand_camera": {
+            "min": 22,
+            "max": 198,
+            "std": 31.71324348449707,
+            "spatial_std": 30.32611656188965
+          }
+        },
+        "saved_images": {},
+        "success_at_one_step": false,
+        "seconds": 9.593637263053097
+      },
+      {
+        "ok": true,
+        "task": "ConveyorRailBalance-v0",
+        "style": "table",
+        "index": 0,
+        "render_pci": "0000:b8:00.0",
+        "images": {
+          "head_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_plus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_minus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "wrist_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "hand_camera": [
+            1,
+            128,
+            128,
+            3
+          ]
+        },
+        "rgb_statistics": {
+          "head_camera": {
+            "min": 24,
+            "max": 255,
+            "std": 30.99182891845703,
+            "spatial_std": 29.924697875976562
+          },
+          "side_camera_plus_y": {
+            "min": 24,
+            "max": 195,
+            "std": 27.737951278686523,
+            "spatial_std": 26.86156463623047
+          },
+          "side_camera_minus_y": {
+            "min": 24,
+            "max": 220,
+            "std": 28.816404342651367,
+            "spatial_std": 27.976770401000977
+          },
+          "wrist_camera": {
+            "min": 24,
+            "max": 177,
+            "std": 31.813961029052734,
+            "spatial_std": 31.140098571777344
+          },
+          "hand_camera": {
+            "min": 22,
+            "max": 176,
+            "std": 34.57309341430664,
+            "spatial_std": 33.43315505981445
+          }
+        },
+        "saved_images": {},
+        "success_at_one_step": false,
+        "seconds": 8.73916239704704
+      },
+      {
+        "ok": true,
+        "task": "ConveyorRampRoll-v0",
+        "style": "table",
+        "index": 0,
+        "render_pci": "0000:b8:00.0",
+        "images": {
+          "head_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_plus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_minus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "wrist_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "hand_camera": [
+            1,
+            128,
+            128,
+            3
+          ]
+        },
+        "rgb_statistics": {
+          "head_camera": {
+            "min": 24,
+            "max": 255,
+            "std": 31.017786026000977,
+            "spatial_std": 29.941818237304688
+          },
+          "side_camera_plus_y": {
+            "min": 24,
+            "max": 195,
+            "std": 27.71706771850586,
+            "spatial_std": 26.825532913208008
+          },
+          "side_camera_minus_y": {
+            "min": 24,
+            "max": 220,
+            "std": 28.95024299621582,
+            "spatial_std": 28.11309814453125
+          },
+          "wrist_camera": {
+            "min": 24,
+            "max": 178,
+            "std": 32.33417510986328,
+            "spatial_std": 29.274757385253906
+          },
+          "hand_camera": {
+            "min": 22,
+            "max": 178,
+            "std": 33.84706497192383,
+            "spatial_std": 32.2379264831543
+          }
+        },
+        "saved_images": {},
+        "success_at_one_step": false,
+        "seconds": 9.622137236001436
+      },
+      {
+        "ok": true,
+        "task": "ConveyorReach-v0",
+        "style": "table",
+        "index": 0,
+        "render_pci": "0000:b8:00.0",
+        "images": {
+          "head_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_plus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_minus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "wrist_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "hand_camera": [
+            1,
+            128,
+            128,
+            3
+          ]
+        },
+        "rgb_statistics": {
+          "head_camera": {
+            "min": 24,
+            "max": 255,
+            "std": 31.031700134277344,
+            "spatial_std": 29.9599609375
+          },
+          "side_camera_plus_y": {
+            "min": 24,
+            "max": 195,
+            "std": 27.668338775634766,
+            "spatial_std": 26.784744262695312
+          },
+          "side_camera_minus_y": {
+            "min": 24,
+            "max": 220,
+            "std": 28.761262893676758,
+            "spatial_std": 27.92096519470215
+          },
+          "wrist_camera": {
+            "min": 24,
+            "max": 198,
+            "std": 31.580867767333984,
+            "spatial_std": 28.852144241333008
+          },
+          "hand_camera": {
+            "min": 22,
+            "max": 198,
+            "std": 31.71324348449707,
+            "spatial_std": 30.32611656188965
+          }
+        },
+        "saved_images": {},
+        "success_at_one_step": false,
+        "seconds": 9.396274133003317
+      },
+      {
+        "ok": true,
+        "task": "ConveyorReadPresent-v0",
+        "style": "table",
+        "index": 0,
+        "render_pci": "0000:b8:00.0",
+        "images": {
+          "head_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_plus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_minus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "wrist_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "hand_camera": [
+            1,
+            128,
+            128,
+            3
+          ]
+        },
+        "rgb_statistics": {
+          "head_camera": {
+            "min": 24,
+            "max": 255,
+            "std": 31.129854202270508,
+            "spatial_std": 30.10235595703125
+          },
+          "side_camera_plus_y": {
+            "min": 24,
+            "max": 195,
+            "std": 27.707204818725586,
+            "spatial_std": 26.875638961791992
+          },
+          "side_camera_minus_y": {
+            "min": 24,
+            "max": 220,
+            "std": 28.833457946777344,
+            "spatial_std": 27.995954513549805
+          },
+          "wrist_camera": {
+            "min": 24,
+            "max": 198,
+            "std": 31.436599731445312,
+            "spatial_std": 28.94368553161621
+          },
+          "hand_camera": {
+            "min": 22,
+            "max": 198,
+            "std": 31.648250579833984,
+            "spatial_std": 30.37189292907715
+          }
+        },
+        "saved_images": {},
+        "success_at_one_step": false,
+        "seconds": 8.994561618019361
+      },
+      {
+        "ok": true,
+        "task": "ConveyorRelPlace-v0",
+        "style": "table",
+        "index": 0,
+        "render_pci": "0000:b8:00.0",
+        "images": {
+          "head_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_plus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_minus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "wrist_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "hand_camera": [
+            1,
+            128,
+            128,
+            3
+          ]
+        },
+        "rgb_statistics": {
+          "head_camera": {
+            "min": 24,
+            "max": 255,
+            "std": 30.953706741333008,
+            "spatial_std": 29.872940063476562
+          },
+          "side_camera_plus_y": {
+            "min": 24,
+            "max": 195,
+            "std": 27.742795944213867,
+            "spatial_std": 26.840980529785156
+          },
+          "side_camera_minus_y": {
+            "min": 24,
+            "max": 220,
+            "std": 28.70210075378418,
+            "spatial_std": 27.82431983947754
+          },
+          "wrist_camera": {
+            "min": 24,
+            "max": 178,
+            "std": 31.866031646728516,
+            "spatial_std": 28.50890350341797
+          },
+          "hand_camera": {
+            "min": 22,
+            "max": 178,
+            "std": 31.250885009765625,
+            "spatial_std": 29.20587730407715
+          }
+        },
+        "saved_images": {},
+        "success_at_one_step": false,
+        "seconds": 9.243428980000317
+      },
+      {
+        "ok": true,
+        "task": "ConveyorRingHang-v0",
+        "style": "table",
+        "index": 0,
+        "render_pci": "0000:b8:00.0",
+        "images": {
+          "head_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_plus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_minus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "wrist_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "hand_camera": [
+            1,
+            128,
+            128,
+            3
+          ]
+        },
+        "rgb_statistics": {
+          "head_camera": {
+            "min": 24,
+            "max": 255,
+            "std": 30.918928146362305,
+            "spatial_std": 30.053064346313477
+          },
+          "side_camera_plus_y": {
+            "min": 24,
+            "max": 195,
+            "std": 27.974143981933594,
+            "spatial_std": 27.30409049987793
+          },
+          "side_camera_minus_y": {
+            "min": 24,
+            "max": 223,
+            "std": 29.141813278198242,
+            "spatial_std": 28.49703025817871
+          },
+          "wrist_camera": {
+            "min": 24,
+            "max": 198,
+            "std": 31.79787826538086,
+            "spatial_std": 30.853378295898438
+          },
+          "hand_camera": {
+            "min": 22,
+            "max": 198,
+            "std": 33.682403564453125,
+            "spatial_std": 32.95634460449219
+          }
+        },
+        "saved_images": {},
+        "success_at_one_step": false,
+        "seconds": 9.796640073007438
+      },
+      {
+        "ok": true,
+        "task": "ConveyorRingHangTilt-v0",
+        "style": "table",
+        "index": 0,
+        "render_pci": "0000:b8:00.0",
+        "images": {
+          "head_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_plus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_minus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "wrist_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "hand_camera": [
+            1,
+            128,
+            128,
+            3
+          ]
+        },
+        "rgb_statistics": {
+          "head_camera": {
+            "min": 24,
+            "max": 255,
+            "std": 30.928442001342773,
+            "spatial_std": 30.062726974487305
+          },
+          "side_camera_plus_y": {
+            "min": 24,
+            "max": 195,
+            "std": 27.96941375732422,
+            "spatial_std": 27.298192977905273
+          },
+          "side_camera_minus_y": {
+            "min": 24,
+            "max": 223,
+            "std": 29.138591766357422,
+            "spatial_std": 28.493532180786133
+          },
+          "wrist_camera": {
+            "min": 24,
+            "max": 198,
+            "std": 31.692838668823242,
+            "spatial_std": 30.489089965820312
+          },
+          "hand_camera": {
+            "min": 22,
+            "max": 198,
+            "std": 33.14801025390625,
+            "spatial_std": 32.38569259643555
+          }
+        },
+        "saved_images": {},
+        "success_at_one_step": false,
+        "seconds": 9.746205040020868
+      },
+      {
+        "ok": true,
+        "task": "ConveyorRockerToggle-v0",
+        "style": "table",
+        "index": 0,
+        "render_pci": "0000:b8:00.0",
+        "images": {
+          "head_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_plus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_minus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "wrist_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "hand_camera": [
+            1,
+            128,
+            128,
+            3
+          ]
+        },
+        "rgb_statistics": {
+          "head_camera": {
+            "min": 24,
+            "max": 255,
+            "std": 31.031700134277344,
+            "spatial_std": 29.9599609375
+          },
+          "side_camera_plus_y": {
+            "min": 24,
+            "max": 195,
+            "std": 27.668338775634766,
+            "spatial_std": 26.784744262695312
+          },
+          "side_camera_minus_y": {
+            "min": 24,
+            "max": 220,
+            "std": 28.748661041259766,
+            "spatial_std": 27.907567977905273
+          },
+          "wrist_camera": {
+            "min": 24,
+            "max": 198,
+            "std": 31.580867767333984,
+            "spatial_std": 28.852144241333008
+          },
+          "hand_camera": {
+            "min": 22,
+            "max": 198,
+            "std": 31.71324348449707,
+            "spatial_std": 30.32611656188965
+          }
+        },
+        "saved_images": {},
+        "success_at_one_step": false,
+        "seconds": 9.244478092994541
+      },
+      {
+        "ok": true,
+        "task": "ConveyorScanAim-v0",
+        "style": "table",
+        "index": 0,
+        "render_pci": "0000:b8:00.0",
+        "images": {
+          "head_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_plus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_minus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "wrist_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "hand_camera": [
+            1,
+            128,
+            128,
+            3
+          ]
+        },
+        "rgb_statistics": {
+          "head_camera": {
+            "min": 17,
+            "max": 255,
+            "std": 32.87349319458008,
+            "spatial_std": 31.125717163085938
+          },
+          "side_camera_plus_y": {
+            "min": 32,
+            "max": 197,
+            "std": 29.12783432006836,
+            "spatial_std": 27.36115074157715
+          },
+          "side_camera_minus_y": {
+            "min": 32,
+            "max": 255,
+            "std": 30.638593673706055,
+            "spatial_std": 29.170305252075195
+          },
+          "wrist_camera": {
+            "min": 31,
+            "max": 198,
+            "std": 32.38039016723633,
+            "spatial_std": 29.084012985229492
+          },
+          "hand_camera": {
+            "min": 24,
+            "max": 197,
+            "std": 33.3124885559082,
+            "spatial_std": 31.65583038330078
+          }
+        },
+        "saved_images": {},
+        "success_at_one_step": false,
+        "seconds": 9.092638376983814
+      },
+      {
+        "ok": true,
+        "task": "ConveyorScoopBall-v0",
+        "style": "table",
+        "index": 0,
+        "render_pci": "0000:b8:00.0",
+        "images": {
+          "head_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_plus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_minus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "wrist_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "hand_camera": [
+            1,
+            128,
+            128,
+            3
+          ]
+        },
+        "rgb_statistics": {
+          "head_camera": {
+            "min": 17,
+            "max": 255,
+            "std": 32.87803268432617,
+            "spatial_std": 31.147857666015625
+          },
+          "side_camera_plus_y": {
+            "min": 32,
+            "max": 197,
+            "std": 29.028676986694336,
+            "spatial_std": 27.25634002685547
+          },
+          "side_camera_minus_y": {
+            "min": 28,
+            "max": 255,
+            "std": 30.58720588684082,
+            "spatial_std": 29.11262321472168
+          },
+          "wrist_camera": {
+            "min": 32,
+            "max": 187,
+            "std": 33.5502815246582,
+            "spatial_std": 31.294097900390625
+          },
+          "hand_camera": {
+            "min": 24,
+            "max": 187,
+            "std": 36.50714111328125,
+            "spatial_std": 35.32688522338867
+          }
+        },
+        "saved_images": {},
+        "success_at_one_step": false,
+        "seconds": 10.899267297994811
+      },
+      {
+        "ok": true,
+        "task": "ConveyorSelectorSet-v0",
+        "style": "table",
+        "index": 0,
+        "render_pci": "0000:b8:00.0",
+        "images": {
+          "head_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_plus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_minus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "wrist_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "hand_camera": [
+            1,
+            128,
+            128,
+            3
+          ]
+        },
+        "rgb_statistics": {
+          "head_camera": {
+            "min": 24,
+            "max": 255,
+            "std": 31.031700134277344,
+            "spatial_std": 29.9599609375
+          },
+          "side_camera_plus_y": {
+            "min": 24,
+            "max": 195,
+            "std": 27.668338775634766,
+            "spatial_std": 26.784744262695312
+          },
+          "side_camera_minus_y": {
+            "min": 24,
+            "max": 220,
+            "std": 28.745328903198242,
+            "spatial_std": 27.90648078918457
+          },
+          "wrist_camera": {
+            "min": 24,
+            "max": 198,
+            "std": 31.580867767333984,
+            "spatial_std": 28.852144241333008
+          },
+          "hand_camera": {
+            "min": 22,
+            "max": 198,
+            "std": 31.71324348449707,
+            "spatial_std": 30.32611656188965
+          }
+        },
+        "saved_images": {},
+        "success_at_one_step": false,
+        "seconds": 8.340821151970886
+      },
+      {
+        "ok": true,
+        "task": "ConveyorSeqPress-v0",
+        "style": "table",
+        "index": 0,
+        "render_pci": "0000:b8:00.0",
+        "images": {
+          "head_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_plus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_minus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "wrist_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "hand_camera": [
+            1,
+            128,
+            128,
+            3
+          ]
+        },
+        "rgb_statistics": {
+          "head_camera": {
+            "min": 24,
+            "max": 255,
+            "std": 31.031700134277344,
+            "spatial_std": 29.9599609375
+          },
+          "side_camera_plus_y": {
+            "min": 24,
+            "max": 195,
+            "std": 27.668338775634766,
+            "spatial_std": 26.784744262695312
+          },
+          "side_camera_minus_y": {
+            "min": 24,
+            "max": 220,
+            "std": 28.741046905517578,
+            "spatial_std": 27.902055740356445
+          },
+          "wrist_camera": {
+            "min": 24,
+            "max": 198,
+            "std": 31.580867767333984,
+            "spatial_std": 28.852144241333008
+          },
+          "hand_camera": {
+            "min": 22,
+            "max": 198,
+            "std": 31.71324348449707,
+            "spatial_std": 30.32611656188965
+          }
+        },
+        "saved_images": {},
+        "success_at_one_step": false,
+        "seconds": 8.84273649402894
+      },
+      {
+        "ok": true,
+        "task": "ConveyorSheetEdgePick-v0",
+        "style": "table",
+        "index": 0,
+        "render_pci": "0000:b8:00.0",
+        "images": {
+          "head_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_plus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_minus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "wrist_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "hand_camera": [
+            1,
+            128,
+            128,
+            3
+          ]
+        },
+        "rgb_statistics": {
+          "head_camera": {
+            "min": 30,
+            "max": 255,
+            "std": 31.731304168701172,
+            "spatial_std": 30.77655601501465
+          },
+          "side_camera_plus_y": {
+            "min": 30,
+            "max": 255,
+            "std": 28.739381790161133,
+            "spatial_std": 27.885665893554688
+          },
+          "side_camera_minus_y": {
+            "min": 31,
+            "max": 218,
+            "std": 28.580904006958008,
+            "spatial_std": 27.739578247070312
+          },
+          "wrist_camera": {
+            "min": 30,
+            "max": 191,
+            "std": 33.126773834228516,
+            "spatial_std": 32.687191009521484
+          },
+          "hand_camera": {
+            "min": 0,
+            "max": 191,
+            "std": 49.47870635986328,
+            "spatial_std": 49.333744049072266
+          }
+        },
+        "saved_images": {},
+        "success_at_one_step": false,
+        "seconds": 8.789649721991736
+      },
+      {
+        "ok": true,
+        "task": "ConveyorShoeMat-v0",
+        "style": "table",
+        "index": 0,
+        "render_pci": "0000:b8:00.0",
+        "images": {
+          "head_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_plus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_minus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "wrist_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "hand_camera": [
+            1,
+            128,
+            128,
+            3
+          ]
+        },
+        "rgb_statistics": {
+          "head_camera": {
+            "min": 24,
+            "max": 255,
+            "std": 31.01015853881836,
+            "spatial_std": 29.93701171875
+          },
+          "side_camera_plus_y": {
+            "min": 24,
+            "max": 195,
+            "std": 27.7032470703125,
+            "spatial_std": 26.825119018554688
+          },
+          "side_camera_minus_y": {
+            "min": 24,
+            "max": 220,
+            "std": 28.766141891479492,
+            "spatial_std": 27.93348503112793
+          },
+          "wrist_camera": {
+            "min": 24,
+            "max": 178,
+            "std": 29.819091796875,
+            "spatial_std": 28.445632934570312
+          },
+          "hand_camera": {
+            "min": 22,
+            "max": 178,
+            "std": 30.197574615478516,
+            "spatial_std": 29.553314208984375
+          }
+        },
+        "saved_images": {},
+        "success_at_one_step": false,
+        "seconds": 9.443079284974374
+      },
+      {
+        "ok": true,
+        "task": "ConveyorShroudBore-v0",
+        "style": "table",
+        "index": 0,
+        "render_pci": "0000:b8:00.0",
+        "images": {
+          "head_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_plus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_minus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "wrist_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "hand_camera": [
+            1,
+            128,
+            128,
+            3
+          ]
+        },
+        "rgb_statistics": {
+          "head_camera": {
+            "min": 24,
+            "max": 255,
+            "std": 31.172771453857422,
+            "spatial_std": 30.275548934936523
+          },
+          "side_camera_plus_y": {
+            "min": 24,
+            "max": 195,
+            "std": 28.5483455657959,
+            "spatial_std": 27.893463134765625
+          },
+          "side_camera_minus_y": {
+            "min": 24,
+            "max": 223,
+            "std": 29.288480758666992,
+            "spatial_std": 28.64777946472168
+          },
+          "wrist_camera": {
+            "min": 24,
+            "max": 194,
+            "std": 32.771995544433594,
+            "spatial_std": 30.404638290405273
+          },
+          "hand_camera": {
+            "min": 22,
+            "max": 194,
+            "std": 33.972599029541016,
+            "spatial_std": 32.78140640258789
+          }
+        },
+        "saved_images": {},
+        "success_at_one_step": false,
+        "seconds": 9.442244897014461
+      },
+      {
+        "ok": true,
+        "task": "ConveyorSideInsert-v0",
+        "style": "table",
+        "index": 0,
+        "render_pci": "0000:b8:00.0",
+        "images": {
+          "head_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_plus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_minus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "wrist_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "hand_camera": [
+            1,
+            128,
+            128,
+            3
+          ]
+        },
+        "rgb_statistics": {
+          "head_camera": {
+            "min": 24,
+            "max": 255,
+            "std": 31.016904830932617,
+            "spatial_std": 29.945098876953125
+          },
+          "side_camera_plus_y": {
+            "min": 24,
+            "max": 195,
+            "std": 27.690031051635742,
+            "spatial_std": 26.806039810180664
+          },
+          "side_camera_minus_y": {
+            "min": 24,
+            "max": 220,
+            "std": 28.793535232543945,
+            "spatial_std": 27.955297470092773
+          },
+          "wrist_camera": {
+            "min": 24,
+            "max": 194,
+            "std": 32.00400924682617,
+            "spatial_std": 29.95412254333496
+          },
+          "hand_camera": {
+            "min": 22,
+            "max": 194,
+            "std": 32.98012924194336,
+            "spatial_std": 31.86504554748535
+          }
+        },
+        "saved_images": {},
+        "success_at_one_step": false,
+        "seconds": 9.245017606997862
+      },
+      {
+        "ok": true,
+        "task": "ConveyorSideLabel-v0",
+        "style": "table",
+        "index": 0,
+        "render_pci": "0000:b8:00.0",
+        "images": {
+          "head_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_plus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_minus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "wrist_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "hand_camera": [
+            1,
+            128,
+            128,
+            3
+          ]
+        },
+        "rgb_statistics": {
+          "head_camera": {
+            "min": 15,
+            "max": 255,
+            "std": 37.722537994384766,
+            "spatial_std": 33.82455062866211
+          },
+          "side_camera_plus_y": {
+            "min": 33,
+            "max": 255,
+            "std": 33.03702926635742,
+            "spatial_std": 29.73218536376953
+          },
+          "side_camera_minus_y": {
+            "min": 29,
+            "max": 255,
+            "std": 35.284664154052734,
+            "spatial_std": 31.871353149414062
+          },
+          "wrist_camera": {
+            "min": 33,
+            "max": 211,
+            "std": 37.569114685058594,
+            "spatial_std": 32.81277084350586
+          },
+          "hand_camera": {
+            "min": 25,
+            "max": 211,
+            "std": 37.749359130859375,
+            "spatial_std": 35.25571060180664
+          }
+        },
+        "saved_images": {},
+        "success_at_one_step": false,
+        "seconds": 9.343325883965008
+      },
+      {
+        "ok": true,
+        "task": "ConveyorSoftSet-v0",
+        "style": "table",
+        "index": 0,
+        "render_pci": "0000:b8:00.0",
+        "images": {
+          "head_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_plus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_minus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "wrist_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "hand_camera": [
+            1,
+            128,
+            128,
+            3
+          ]
+        },
+        "rgb_statistics": {
+          "head_camera": {
+            "min": 24,
+            "max": 255,
+            "std": 31.002397537231445,
+            "spatial_std": 29.92949867248535
+          },
+          "side_camera_plus_y": {
+            "min": 24,
+            "max": 195,
+            "std": 27.72492218017578,
+            "spatial_std": 26.84454917907715
+          },
+          "side_camera_minus_y": {
+            "min": 24,
+            "max": 220,
+            "std": 28.76766586303711,
+            "spatial_std": 27.934494018554688
+          },
+          "wrist_camera": {
+            "min": 24,
+            "max": 178,
+            "std": 30.91303825378418,
+            "spatial_std": 29.105730056762695
+          },
+          "hand_camera": {
+            "min": 22,
+            "max": 178,
+            "std": 30.574819564819336,
+            "spatial_std": 29.83347511291504
+          }
+        },
+        "saved_images": {},
+        "success_at_one_step": false,
+        "seconds": 9.639969313982874
+      },
+      {
+        "ok": true,
+        "task": "ConveyorSpringHold-v0",
+        "style": "table",
+        "index": 0,
+        "render_pci": "0000:b8:00.0",
+        "images": {
+          "head_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_plus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_minus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "wrist_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "hand_camera": [
+            1,
+            128,
+            128,
+            3
+          ]
+        },
+        "rgb_statistics": {
+          "head_camera": {
+            "min": 15,
+            "max": 255,
+            "std": 37.7548942565918,
+            "spatial_std": 33.855255126953125
+          },
+          "side_camera_plus_y": {
+            "min": 33,
+            "max": 255,
+            "std": 32.95293045043945,
+            "spatial_std": 29.62273597717285
+          },
+          "side_camera_minus_y": {
+            "min": 27,
+            "max": 255,
+            "std": 35.19368362426758,
+            "spatial_std": 31.774553298950195
+          },
+          "wrist_camera": {
+            "min": 33,
+            "max": 236,
+            "std": 39.29661560058594,
+            "spatial_std": 32.29648208618164
+          },
+          "hand_camera": {
+            "min": 25,
+            "max": 223,
+            "std": 38.13493728637695,
+            "spatial_std": 34.4003791809082
+          }
+        },
+        "saved_images": {},
+        "success_at_one_step": false,
+        "seconds": 9.142723116034176
+      },
+      {
+        "ok": true,
+        "task": "ConveyorStampSeal-v0",
+        "style": "table",
+        "index": 0,
+        "render_pci": "0000:b8:00.0",
+        "images": {
+          "head_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_plus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_minus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "wrist_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "hand_camera": [
+            1,
+            128,
+            128,
+            3
+          ]
+        },
+        "rgb_statistics": {
+          "head_camera": {
+            "min": 24,
+            "max": 255,
+            "std": 31.01305389404297,
+            "spatial_std": 29.93699073791504
+          },
+          "side_camera_plus_y": {
+            "min": 24,
+            "max": 195,
+            "std": 27.589698791503906,
+            "spatial_std": 26.686311721801758
+          },
+          "side_camera_minus_y": {
+            "min": 24,
+            "max": 220,
+            "std": 28.72441291809082,
+            "spatial_std": 27.88016700744629
+          },
+          "wrist_camera": {
+            "min": 24,
+            "max": 194,
+            "std": 32.47298812866211,
+            "spatial_std": 30.31041717529297
+          },
+          "hand_camera": {
+            "min": 22,
+            "max": 194,
+            "std": 34.178340911865234,
+            "spatial_std": 33.057796478271484
+          }
+        },
+        "saved_images": {},
+        "success_at_one_step": false,
+        "seconds": 9.395562466001138
+      },
+      {
+        "ok": true,
+        "task": "ConveyorSwingLoad-v0",
+        "style": "table",
+        "index": 0,
+        "render_pci": "0000:b8:00.0",
+        "images": {
+          "head_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_plus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_minus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "wrist_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "hand_camera": [
+            1,
+            128,
+            128,
+            3
+          ]
+        },
+        "rgb_statistics": {
+          "head_camera": {
+            "min": 24,
+            "max": 255,
+            "std": 31.031700134277344,
+            "spatial_std": 29.9599609375
+          },
+          "side_camera_plus_y": {
+            "min": 24,
+            "max": 195,
+            "std": 27.668338775634766,
+            "spatial_std": 26.784744262695312
+          },
+          "side_camera_minus_y": {
+            "min": 24,
+            "max": 220,
+            "std": 28.83332633972168,
+            "spatial_std": 27.9843807220459
+          },
+          "wrist_camera": {
+            "min": 24,
+            "max": 198,
+            "std": 31.580867767333984,
+            "spatial_std": 28.852144241333008
+          },
+          "hand_camera": {
+            "min": 22,
+            "max": 198,
+            "std": 31.71324348449707,
+            "spatial_std": 30.32611656188965
+          }
+        },
+        "saved_images": {},
+        "success_at_one_step": false,
+        "seconds": 9.646664525032975
+      },
+      {
+        "ok": true,
+        "task": "ConveyorTareLoad-v0",
+        "style": "table",
+        "index": 0,
+        "render_pci": "0000:b8:00.0",
+        "images": {
+          "head_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_plus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_minus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "wrist_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "hand_camera": [
+            1,
+            128,
+            128,
+            3
+          ]
+        },
+        "rgb_statistics": {
+          "head_camera": {
+            "min": 24,
+            "max": 255,
+            "std": 31.025341033935547,
+            "spatial_std": 30.05626106262207
+          },
+          "side_camera_plus_y": {
+            "min": 24,
+            "max": 195,
+            "std": 27.676076889038086,
+            "spatial_std": 26.84351921081543
+          },
+          "side_camera_minus_y": {
+            "min": 24,
+            "max": 220,
+            "std": 28.74062728881836,
+            "spatial_std": 27.94904136657715
+          },
+          "wrist_camera": {
+            "min": 24,
+            "max": 198,
+            "std": 31.764869689941406,
+            "spatial_std": 29.49644660949707
+          },
+          "hand_camera": {
+            "min": 22,
+            "max": 198,
+            "std": 32.65573501586914,
+            "spatial_std": 31.490684509277344
+          }
+        },
+        "saved_images": {},
+        "success_at_one_step": false,
+        "seconds": 9.7951494709705
+      },
+      {
+        "ok": true,
+        "task": "ConveyorThreadLoop-v0",
+        "style": "table",
+        "index": 0,
+        "render_pci": "0000:b8:00.0",
+        "images": {
+          "head_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_plus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_minus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "wrist_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "hand_camera": [
+            1,
+            128,
+            128,
+            3
+          ]
+        },
+        "rgb_statistics": {
+          "head_camera": {
+            "min": 24,
+            "max": 255,
+            "std": 32.19014358520508,
+            "spatial_std": 31.14226531982422
+          },
+          "side_camera_plus_y": {
+            "min": 24,
+            "max": 195,
+            "std": 28.459997177124023,
+            "spatial_std": 27.583288192749023
+          },
+          "side_camera_minus_y": {
+            "min": 24,
+            "max": 220,
+            "std": 28.949703216552734,
+            "spatial_std": 28.124502182006836
+          },
+          "wrist_camera": {
+            "min": 24,
+            "max": 194,
+            "std": 31.76387596130371,
+            "spatial_std": 29.63811683654785
+          },
+          "hand_camera": {
+            "min": 22,
+            "max": 194,
+            "std": 32.82649230957031,
+            "spatial_std": 31.68572998046875
+          }
+        },
+        "saved_images": {},
+        "success_at_one_step": false,
+        "seconds": 9.894001813023351
+      },
+      {
+        "ok": true,
+        "task": "ConveyorTopple-v0",
+        "style": "table",
+        "index": 0,
+        "render_pci": "0000:b8:00.0",
+        "images": {
+          "head_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_plus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_minus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "wrist_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "hand_camera": [
+            1,
+            128,
+            128,
+            3
+          ]
+        },
+        "rgb_statistics": {
+          "head_camera": {
+            "min": 24,
+            "max": 255,
+            "std": 31.031700134277344,
+            "spatial_std": 29.9599609375
+          },
+          "side_camera_plus_y": {
+            "min": 24,
+            "max": 195,
+            "std": 27.668338775634766,
+            "spatial_std": 26.784744262695312
+          },
+          "side_camera_minus_y": {
+            "min": 24,
+            "max": 220,
+            "std": 28.755727767944336,
+            "spatial_std": 27.916748046875
+          },
+          "wrist_camera": {
+            "min": 24,
+            "max": 198,
+            "std": 31.580867767333984,
+            "spatial_std": 28.852144241333008
+          },
+          "hand_camera": {
+            "min": 22,
+            "max": 198,
+            "std": 31.71324348449707,
+            "spatial_std": 30.32611656188965
+          }
+        },
+        "saved_images": {},
+        "success_at_one_step": false,
+        "seconds": 9.642709488980472
+      },
+      {
+        "ok": true,
+        "task": "ConveyorToteUnload-v0",
+        "style": "table",
+        "index": 0,
+        "render_pci": "0000:b8:00.0",
+        "images": {
+          "head_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_plus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_minus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "wrist_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "hand_camera": [
+            1,
+            128,
+            128,
+            3
+          ]
+        },
+        "rgb_statistics": {
+          "head_camera": {
+            "min": 24,
+            "max": 255,
+            "std": 31.44515037536621,
+            "spatial_std": 30.770673751831055
+          },
+          "side_camera_plus_y": {
+            "min": 24,
+            "max": 199,
+            "std": 28.172075271606445,
+            "spatial_std": 27.66681671142578
+          },
+          "side_camera_minus_y": {
+            "min": 24,
+            "max": 226,
+            "std": 29.42150115966797,
+            "spatial_std": 28.930734634399414
+          },
+          "wrist_camera": {
+            "min": 24,
+            "max": 198,
+            "std": 32.01451873779297,
+            "spatial_std": 29.773752212524414
+          },
+          "hand_camera": {
+            "min": 22,
+            "max": 198,
+            "std": 31.81610679626465,
+            "spatial_std": 30.756065368652344
+          }
+        },
+        "saved_images": {},
+        "success_at_one_step": false,
+        "seconds": 9.79019307094859
+      },
+      {
+        "ok": true,
+        "task": "ConveyorTrayLift-v0",
+        "style": "table",
+        "index": 0,
+        "render_pci": "0000:b8:00.0",
+        "images": {
+          "head_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_plus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_minus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "wrist_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "hand_camera": [
+            1,
+            128,
+            128,
+            3
+          ]
+        },
+        "rgb_statistics": {
+          "head_camera": {
+            "min": 24,
+            "max": 255,
+            "std": 31.031700134277344,
+            "spatial_std": 29.9599609375
+          },
+          "side_camera_plus_y": {
+            "min": 24,
+            "max": 195,
+            "std": 27.668338775634766,
+            "spatial_std": 26.784744262695312
+          },
+          "side_camera_minus_y": {
+            "min": 24,
+            "max": 220,
+            "std": 28.75367546081543,
+            "spatial_std": 27.915597915649414
+          },
+          "wrist_camera": {
+            "min": 24,
+            "max": 198,
+            "std": 31.580867767333984,
+            "spatial_std": 28.852144241333008
+          },
+          "hand_camera": {
+            "min": 22,
+            "max": 198,
+            "std": 31.71324348449707,
+            "spatial_std": 30.32611656188965
+          }
+        },
+        "saved_images": {},
+        "success_at_one_step": false,
+        "seconds": 9.442405208013952
+      },
+      {
+        "ok": true,
+        "task": "ConveyorTrayToBin-v0",
+        "style": "table",
+        "index": 0,
+        "render_pci": "0000:b8:00.0",
+        "images": {
+          "head_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_plus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_minus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "wrist_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "hand_camera": [
+            1,
+            128,
+            128,
+            3
+          ]
+        },
+        "rgb_statistics": {
+          "head_camera": {
+            "min": 24,
+            "max": 255,
+            "std": 31.44923973083496,
+            "spatial_std": 30.36333465576172
+          },
+          "side_camera_plus_y": {
+            "min": 24,
+            "max": 195,
+            "std": 27.822114944458008,
+            "spatial_std": 26.93719482421875
+          },
+          "side_camera_minus_y": {
+            "min": 24,
+            "max": 220,
+            "std": 28.852170944213867,
+            "spatial_std": 27.992605209350586
+          },
+          "wrist_camera": {
+            "min": 24,
+            "max": 198,
+            "std": 31.580867767333984,
+            "spatial_std": 28.852144241333008
+          },
+          "hand_camera": {
+            "min": 22,
+            "max": 198,
+            "std": 31.71324348449707,
+            "spatial_std": 30.32611656188965
+          }
+        },
+        "saved_images": {},
+        "success_at_one_step": false,
+        "seconds": 9.092921675008256
+      },
+      {
+        "ok": true,
+        "task": "ConveyorTurntablePick-v0",
+        "style": "table",
+        "index": 0,
+        "render_pci": "0000:b8:00.0",
+        "images": {
+          "head_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_plus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_minus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "wrist_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "hand_camera": [
+            1,
+            128,
+            128,
+            3
+          ]
+        },
+        "rgb_statistics": {
+          "head_camera": {
+            "min": 24,
+            "max": 255,
+            "std": 31.031700134277344,
+            "spatial_std": 29.9599609375
+          },
+          "side_camera_plus_y": {
+            "min": 24,
+            "max": 195,
+            "std": 27.668338775634766,
+            "spatial_std": 26.784744262695312
+          },
+          "side_camera_minus_y": {
+            "min": 24,
+            "max": 220,
+            "std": 28.9387149810791,
+            "spatial_std": 28.10259437561035
+          },
+          "wrist_camera": {
+            "min": 24,
+            "max": 198,
+            "std": 31.580867767333984,
+            "spatial_std": 28.852144241333008
+          },
+          "hand_camera": {
+            "min": 22,
+            "max": 198,
+            "std": 31.71324348449707,
+            "spatial_std": 30.32611656188965
+          }
+        },
+        "saved_images": {},
+        "success_at_one_step": false,
+        "seconds": 9.594650261977222
+      },
+      {
+        "ok": true,
+        "task": "ConveyorUncover-v0",
+        "style": "table",
+        "index": 0,
+        "render_pci": "0000:b8:00.0",
+        "images": {
+          "head_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_plus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_minus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "wrist_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "hand_camera": [
+            1,
+            128,
+            128,
+            3
+          ]
+        },
+        "rgb_statistics": {
+          "head_camera": {
+            "min": 24,
+            "max": 255,
+            "std": 31.44515037536621,
+            "spatial_std": 30.770673751831055
+          },
+          "side_camera_plus_y": {
+            "min": 24,
+            "max": 199,
+            "std": 28.172075271606445,
+            "spatial_std": 27.66681671142578
+          },
+          "side_camera_minus_y": {
+            "min": 24,
+            "max": 226,
+            "std": 29.517305374145508,
+            "spatial_std": 29.028724670410156
+          },
+          "wrist_camera": {
+            "min": 24,
+            "max": 198,
+            "std": 32.01451873779297,
+            "spatial_std": 29.773752212524414
+          },
+          "hand_camera": {
+            "min": 22,
+            "max": 198,
+            "std": 31.81610679626465,
+            "spatial_std": 30.756065368652344
+          }
+        },
+        "saved_images": {},
+        "success_at_one_step": false,
+        "seconds": 10.293845848995261
+      },
+      {
+        "ok": true,
+        "task": "ConveyorUprightBottle-v0",
+        "style": "table",
+        "index": 0,
+        "render_pci": "0000:b8:00.0",
+        "images": {
+          "head_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_plus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_minus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "wrist_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "hand_camera": [
+            1,
+            128,
+            128,
+            3
+          ]
+        },
+        "rgb_statistics": {
+          "head_camera": {
+            "min": 24,
+            "max": 255,
+            "std": 31.031700134277344,
+            "spatial_std": 29.9599609375
+          },
+          "side_camera_plus_y": {
+            "min": 24,
+            "max": 195,
+            "std": 27.668338775634766,
+            "spatial_std": 26.784744262695312
+          },
+          "side_camera_minus_y": {
+            "min": 24,
+            "max": 220,
+            "std": 28.770158767700195,
+            "spatial_std": 27.9160213470459
+          },
+          "wrist_camera": {
+            "min": 24,
+            "max": 198,
+            "std": 31.580867767333984,
+            "spatial_std": 28.852144241333008
+          },
+          "hand_camera": {
+            "min": 22,
+            "max": 198,
+            "std": 31.71324348449707,
+            "spatial_std": 30.32611656188965
+          }
+        },
+        "saved_images": {},
+        "success_at_one_step": false,
+        "seconds": 9.393540505028795
+      },
+      {
+        "ok": true,
+        "task": "ConveyorWipeBoard-v0",
+        "style": "table",
+        "index": 0,
+        "render_pci": "0000:b8:00.0",
+        "images": {
+          "head_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_plus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "side_camera_minus_y": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "wrist_camera": [
+            1,
+            224,
+            224,
+            3
+          ],
+          "hand_camera": [
+            1,
+            128,
+            128,
+            3
+          ]
+        },
+        "rgb_statistics": {
+          "head_camera": {
+            "min": 24,
+            "max": 255,
+            "std": 30.983707427978516,
+            "spatial_std": 29.907800674438477
+          },
+          "side_camera_plus_y": {
+            "min": 24,
+            "max": 195,
+            "std": 27.689512252807617,
+            "spatial_std": 26.80368995666504
+          },
+          "side_camera_minus_y": {
+            "min": 24,
+            "max": 220,
+            "std": 28.86429786682129,
+            "spatial_std": 28.026025772094727
+          },
+          "wrist_camera": {
+            "min": 24,
+            "max": 178,
+            "std": 33.4390869140625,
+            "spatial_std": 31.689828872680664
+          },
+          "hand_camera": {
+            "min": 22,
+            "max": 178,
+            "std": 36.80792999267578,
+            "spatial_std": 35.88309097290039
+          }
+        },
+        "saved_images": {},
+        "success_at_one_step": false,
+        "seconds": 9.345511735999025
+      }
+    ]
+  },
+  "sample_visual_inspection": {
+    "reviewer": "assistant visual inspection of rendered PNG files",
+    "images_inspected": 16,
+    "scenes": [
+      "table",
+      "replicacad",
+      "ai2thor",
+      "robocasa"
+    ],
+    "cameras_per_scene": [
+      "head_camera",
+      "side_camera_plus_y",
+      "side_camera_minus_y",
+      "wrist_camera"
+    ],
+    "passed": true,
+    "observations": "All 16 images show coherent robot, conveyor, tabletop and/or held blue axle geometry. ReplicaCAD, AI2THOR and RoboCasa backgrounds are visibly distinct. No blank white, blank black or uniform-color frame was observed.",
+    "files": [
+      {
+        "relative_path": "ConveyorAxleSeat-v0-ai2thor-0-images/head_camera.png",
+        "sha256": "e4adef00c7c295d1aad88b76a3ac0bd1fd3c90c0d8149f296ccfda7756af8312"
+      },
+      {
+        "relative_path": "ConveyorAxleSeat-v0-ai2thor-0-images/side_camera_minus_y.png",
+        "sha256": "91398f1f52eefed2bcf6d33c13f4a29c63f7f706fd010c5b74f1b1942e63a838"
+      },
+      {
+        "relative_path": "ConveyorAxleSeat-v0-ai2thor-0-images/side_camera_plus_y.png",
+        "sha256": "83820c79904df36a4f0908fa320f69a646be9c4687a0420c08b7d2e2857c7694"
+      },
+      {
+        "relative_path": "ConveyorAxleSeat-v0-ai2thor-0-images/wrist_camera.png",
+        "sha256": "46d25c137877341a53a7fd81666b5ec7a40a77831e30c311f4a7c3269d4f6c4d"
+      },
+      {
+        "relative_path": "ConveyorAxleSeat-v0-replicacad-0-images/head_camera.png",
+        "sha256": "9a0285631fca17c42013d91db3013c6a72a2711cd47805816200b81009e1562a"
+      },
+      {
+        "relative_path": "ConveyorAxleSeat-v0-replicacad-0-images/side_camera_minus_y.png",
+        "sha256": "89f4b829f61ff748138191b9d0cb1cb909bb53ee1c01713176da6e2f39ae699b"
+      },
+      {
+        "relative_path": "ConveyorAxleSeat-v0-replicacad-0-images/side_camera_plus_y.png",
+        "sha256": "427fea279b0588044dba4a13b6a7f1458a598469df721f2c5e10bce832b72ca2"
+      },
+      {
+        "relative_path": "ConveyorAxleSeat-v0-replicacad-0-images/wrist_camera.png",
+        "sha256": "4390eb4dd6ce6e06f65884671ce8f7d119cf04a8f412061d75541db98b201bb4"
+      },
+      {
+        "relative_path": "ConveyorAxleSeat-v0-robocasa-0-images/head_camera.png",
+        "sha256": "610b4b47024913aff43ed2fa978af3dd710115ef3d1c18140a6c72fa41391bd1"
+      },
+      {
+        "relative_path": "ConveyorAxleSeat-v0-robocasa-0-images/side_camera_minus_y.png",
+        "sha256": "353dcd5e6bccfdbce53e12ee7b94f93445b1a5f7abda4207005436a501bad691"
+      },
+      {
+        "relative_path": "ConveyorAxleSeat-v0-robocasa-0-images/side_camera_plus_y.png",
+        "sha256": "93594e26977a15cbea8019ecafc46477c79ea513f9fa8f97407319c8d59bd1e2"
+      },
+      {
+        "relative_path": "ConveyorAxleSeat-v0-robocasa-0-images/wrist_camera.png",
+        "sha256": "1634964000421e34e44f759558af892395c81318e003e78e433b2f411ed3ebfa"
+      },
+      {
+        "relative_path": "ConveyorAxleSeat-v0-table-0-images/head_camera.png",
+        "sha256": "fb8824663da7a7b6d0cf890ab528f9a2607fb9f4f9d6456d5736e826662d8ccc"
+      },
+      {
+        "relative_path": "ConveyorAxleSeat-v0-table-0-images/side_camera_minus_y.png",
+        "sha256": "49345cf666638a7e20beab00b16cdde016562548a3469a0525b9fb477d5e11a2"
+      },
+      {
+        "relative_path": "ConveyorAxleSeat-v0-table-0-images/side_camera_plus_y.png",
+        "sha256": "a3a1a640f3d255cab7c644c49214d23e7435efddb76e24379ad58e3095594976"
+      },
+      {
+        "relative_path": "ConveyorAxleSeat-v0-table-0-images/wrist_camera.png",
+        "sha256": "4e04b2ae19e831345684c6331356b69b9a30f615f5f3f618bfe463bc5af1af62"
+      }
+    ]
+  },
+  "training": {
+    "task": "ConveyorAxleSeat-v0",
+    "dataset_revision": "15c180a50effe97f6a538da3e64197f936c64bab",
+    "episodes": 200,
+    "frames": 14192,
+    "steps": 2000,
+    "batch_size": 32,
+    "seed": 42,
+    "first_loss": 101.44003295898438,
+    "last_loss": 0.12349336594343185,
+    "elapsed_s": 107.91261655697599,
+    "checkpoint": "/shared/public/jianzhongchen/SWEEP-Bench/act/axle-seat-v1/checkpoint-2000",
+    "validation_kind": "short ACT integration baseline"
+  },
+  "act_evaluation": {
+    "episodes": 9,
+    "successes": 1,
+    "protocol": "official task physics and success criteria; table background subset; all task randomization enabled",
+    "details": {
+      "task": "ConveyorAxleSeat-v0",
+      "checkpoint": "/shared/public/jianzhongchen/SWEEP-Bench/act/axle-seat-v1/checkpoint-2000",
+      "policy_calls": 1474,
+      "protocol": "official task physics and success criteria; table background subset; all task randomization enabled",
+      "seed": 1000,
+      "results": {
+        "0.1": {
+          "episode_backgrounds": [
+            [
+              "table",
+              0
+            ],
+            [
+              "table",
+              0
+            ],
+            [
+              "table",
+              0
+            ]
+          ],
+          "episodes": [
+            {
+              "index": 0,
+              "success": false,
+              "steps": 300,
+              "early_fail_step": null,
+              "belt_speed": 0.10000000149011612,
+              "belt_direction": "-y",
+              "background": [
+                "table",
+                0
+              ],
+              "ik_fallback_steps": null,
+              "contact_step": null,
+              "contact_belt_speed": null,
+              "contact_u": null,
+              "contact_offset": null,
+              "closest_step": null,
+              "closest_belt_speed": null,
+              "closest_u": null,
+              "closest_dist": null,
+              "closest_offset": null
+            },
+            {
+              "index": 1,
+              "success": false,
+              "steps": 300,
+              "early_fail_step": null,
+              "belt_speed": 0.10000000149011612,
+              "belt_direction": "-y",
+              "background": [
+                "table",
+                0
+              ],
+              "ik_fallback_steps": null,
+              "contact_step": null,
+              "contact_belt_speed": null,
+              "contact_u": null,
+              "contact_offset": null,
+              "closest_step": null,
+              "closest_belt_speed": null,
+              "closest_u": null,
+              "closest_dist": null,
+              "closest_offset": null
+            },
+            {
+              "index": 2,
+              "success": false,
+              "steps": 273,
+              "early_fail_step": 273,
+              "belt_speed": 0.10000000149011612,
+              "belt_direction": "-y",
+              "background": [
+                "table",
+                0
+              ],
+              "ik_fallback_steps": null,
+              "contact_step": null,
+              "contact_belt_speed": null,
+              "contact_u": null,
+              "contact_offset": null,
+              "closest_step": null,
+              "closest_belt_speed": null,
+              "closest_u": null,
+              "closest_dist": null,
+              "closest_offset": null
+            }
+          ],
+          "record_contact": false,
+          "success_rate": 0.0,
+          "mean_inference_latency_s": 0.014407564522399816,
+          "mean_hold_steps": 0.0,
+          "hold_fraction": 0.0,
+          "mean_inferences_per_episode": 291.0
+        },
+        "0.25": {
+          "episode_backgrounds": [
+            [
+              "table",
+              0
+            ],
+            [
+              "table",
+              0
+            ],
+            [
+              "table",
+              0
+            ]
+          ],
+          "episodes": [
+            {
+              "index": 0,
+              "success": true,
+              "steps": 79,
+              "early_fail_step": null,
+              "belt_speed": 0.25,
+              "belt_direction": "-y",
+              "background": [
+                "table",
+                0
+              ],
+              "ik_fallback_steps": null,
+              "contact_step": null,
+              "contact_belt_speed": null,
+              "contact_u": null,
+              "contact_offset": null,
+              "closest_step": null,
+              "closest_belt_speed": null,
+              "closest_u": null,
+              "closest_dist": null,
+              "closest_offset": null
+            },
+            {
+              "index": 1,
+              "success": false,
+              "steps": 129,
+              "early_fail_step": 129,
+              "belt_speed": 0.25,
+              "belt_direction": "-y",
+              "background": [
+                "table",
+                0
+              ],
+              "ik_fallback_steps": null,
+              "contact_step": null,
+              "contact_belt_speed": null,
+              "contact_u": null,
+              "contact_offset": null,
+              "closest_step": null,
+              "closest_belt_speed": null,
+              "closest_u": null,
+              "closest_dist": null,
+              "closest_offset": null
+            },
+            {
+              "index": 2,
+              "success": false,
+              "steps": 133,
+              "early_fail_step": 133,
+              "belt_speed": 0.25,
+              "belt_direction": "-y",
+              "background": [
+                "table",
+                0
+              ],
+              "ik_fallback_steps": null,
+              "contact_step": null,
+              "contact_belt_speed": null,
+              "contact_u": null,
+              "contact_offset": null,
+              "closest_step": null,
+              "closest_belt_speed": null,
+              "closest_u": null,
+              "closest_dist": null,
+              "closest_offset": null
+            }
+          ],
+          "record_contact": false,
+          "success_rate": 0.3333333333333333,
+          "mean_inference_latency_s": 0.014084164981451704,
+          "mean_hold_steps": 0.0,
+          "hold_fraction": 0.0,
+          "mean_inferences_per_episode": 113.66666666666667
+        },
+        "0.4": {
+          "episode_backgrounds": [
+            [
+              "table",
+              0
+            ],
+            [
+              "table",
+              0
+            ],
+            [
+              "table",
+              0
+            ]
+          ],
+          "episodes": [
+            {
+              "index": 0,
+              "success": false,
+              "steps": 86,
+              "early_fail_step": 86,
+              "belt_speed": 0.4000000059604645,
+              "belt_direction": "-y",
+              "background": [
+                "table",
+                0
+              ],
+              "ik_fallback_steps": null,
+              "contact_step": null,
+              "contact_belt_speed": null,
+              "contact_u": null,
+              "contact_offset": null,
+              "closest_step": null,
+              "closest_belt_speed": null,
+              "closest_u": null,
+              "closest_dist": null,
+              "closest_offset": null
+            },
+            {
+              "index": 1,
+              "success": false,
+              "steps": 87,
+              "early_fail_step": 87,
+              "belt_speed": 0.4000000059604645,
+              "belt_direction": "-y",
+              "background": [
+                "table",
+                0
+              ],
+              "ik_fallback_steps": null,
+              "contact_step": null,
+              "contact_belt_speed": null,
+              "contact_u": null,
+              "contact_offset": null,
+              "closest_step": null,
+              "closest_belt_speed": null,
+              "closest_u": null,
+              "closest_dist": null,
+              "closest_offset": null
+            },
+            {
+              "index": 2,
+              "success": false,
+              "steps": 87,
+              "early_fail_step": 87,
+              "belt_speed": 0.4000000059604645,
+              "belt_direction": "-y",
+              "background": [
+                "table",
+                0
+              ],
+              "ik_fallback_steps": null,
+              "contact_step": null,
+              "contact_belt_speed": null,
+              "contact_u": null,
+              "contact_offset": null,
+              "closest_step": null,
+              "closest_belt_speed": null,
+              "closest_u": null,
+              "closest_dist": null,
+              "closest_offset": null
+            }
+          ],
+          "record_contact": false,
+          "success_rate": 0.0,
+          "mean_inference_latency_s": 0.014076688887927537,
+          "mean_hold_steps": 0.0,
+          "hold_fraction": 0.0,
+          "mean_inferences_per_episode": 86.66666666666667
+        }
+      }
+    }
+  },
+  "complete": true
+}

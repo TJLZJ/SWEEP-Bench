@@ -1,0 +1,14 @@
+{
+  "task": "ConveyorAxleSeat-v0",
+  "dataset_revision": "15c180a50effe97f6a538da3e64197f936c64bab",
+  "episodes": 200,
+  "frames": 14192,
+  "steps": 2000,
+  "batch_size": 32,
+  "seed": 42,
+  "first_loss": 101.44003295898438,
+  "last_loss": 0.12349336594343185,
+  "elapsed_s": 107.91261655697599,
+  "checkpoint": "/shared/public/jianzhongchen/SWEEP-Bench/act/axle-seat-v1/checkpoint-2000",
+  "validation_kind": "short ACT integration baseline"
+}

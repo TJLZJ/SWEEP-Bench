@@ -23,3 +23,8 @@ policy_servers/fastwam/server.log
 
 videos/
 wandb/
+.tmp/
+install-logs/
+third_party/
+installed-requirements.txt
+validation/images/

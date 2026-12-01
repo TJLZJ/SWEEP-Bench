@@ -44,7 +44,7 @@ dev = [
 ]
 
 [tool.uv]
-override-dependencies = ["numpy>=2"]
+override-dependencies = ["numpy==2.4.4"]
 
 [tool.uv.sources]
 openpi-client = { git = "https://github.com/Physical-Intelligence/openpi.git", subdirectory = "packages/openpi-client" }

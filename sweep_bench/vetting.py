@@ -505,6 +505,13 @@ class _VetEnv(ConveyorWorkspaceEnv):
         if self._vet_patch is not None:
             self.belt.register_rider(self.obj, patch_radius=self._vet_patch)
 
+    @property
+    def _primary_rider(self):
+        # Base observation/progress bookkeeping needs the candidate even for a
+        # stationary tool. Do not register tools as riders: their official vet
+        # protocol remains zero-speed settling with no conveyor driving force.
+        return self.obj
+
     def _initialize_objects(self, env_idx: torch.Tensor, b: int) -> None:
         ox, oy, oz = self.workspace_offset
         device = self.device
@@ -539,7 +546,20 @@ class _VetEnv(ConveyorWorkspaceEnv):
 
 
 def make_vet_env(first: VetCandidate, *, robot_uids: str = "panda") -> _VetEnv:
-    return _VetEnv(
+    render_kwargs = {}
+    if selected := os.environ.get("SWEEP_RENDER_DEVICE"):
+        uuid = str(torch.cuda.get_device_properties(0).uuid).removeprefix("GPU-")
+        rows = subprocess.check_output(
+            ["nvidia-smi", "--query-gpu=uuid,pci.bus_id", "--format=csv,noheader"], text=True
+        ).splitlines()
+        matches = [row.split(",")[1].strip().lower() for row in rows
+                   if row.split(",")[0].strip().removeprefix("GPU-") == uuid]
+        assert len(matches) == 1, (uuid, matches)
+        domain, bus, function = matches[0].split(":")
+        assigned_pci = f"{domain[-4:]}:{bus}:{function}"
+        assert sapien.Device(selected).pci_string.lower() == assigned_pci
+        render_kwargs["render_backend"] = selected
+    env = _VetEnv(
         robot_uids=robot_uids,
         obs_mode="state",
         control_mode="pd_joint_pos",
@@ -548,7 +568,11 @@ def make_vet_env(first: VetCandidate, *, robot_uids: str = "panda") -> _VetEnv:
         vet_builder=first.builder_fn,
         vet_patch=first.belt_patch_radius,
         vet_bbox=first.bbox,
+        **render_kwargs,
     )
+    if render_kwargs:
+        assert env.backend.render_device.pci_string.lower() == assigned_pci
+    return env
 
 
 def _tilt_deg(quat: torch.Tensor) -> float:

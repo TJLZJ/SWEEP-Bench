@@ -1,0 +1,84 @@
+{
+  "reviewer": "assistant visual inspection of rendered PNG files",
+  "images_inspected": 16,
+  "scenes": [
+    "table",
+    "replicacad",
+    "ai2thor",
+    "robocasa"
+  ],
+  "cameras_per_scene": [
+    "head_camera",
+    "side_camera_plus_y",
+    "side_camera_minus_y",
+    "wrist_camera"
+  ],
+  "passed": true,
+  "observations": "All 16 images show coherent robot, conveyor, tabletop and/or held blue axle geometry. ReplicaCAD, AI2THOR and RoboCasa backgrounds are visibly distinct. No blank white, blank black or uniform-color frame was observed.",
+  "files": [
+    {
+      "relative_path": "ConveyorAxleSeat-v0-ai2thor-0-images/head_camera.png",
+      "sha256": "e4adef00c7c295d1aad88b76a3ac0bd1fd3c90c0d8149f296ccfda7756af8312"
+    },
+    {
+      "relative_path": "ConveyorAxleSeat-v0-ai2thor-0-images/side_camera_minus_y.png",
+      "sha256": "91398f1f52eefed2bcf6d33c13f4a29c63f7f706fd010c5b74f1b1942e63a838"
+    },
+    {
+      "relative_path": "ConveyorAxleSeat-v0-ai2thor-0-images/side_camera_plus_y.png",
+      "sha256": "83820c79904df36a4f0908fa320f69a646be9c4687a0420c08b7d2e2857c7694"
+    },
+    {
+      "relative_path": "ConveyorAxleSeat-v0-ai2thor-0-images/wrist_camera.png",
+      "sha256": "46d25c137877341a53a7fd81666b5ec7a40a77831e30c311f4a7c3269d4f6c4d"
+    },
+    {
+      "relative_path": "ConveyorAxleSeat-v0-replicacad-0-images/head_camera.png",
+      "sha256": "9a0285631fca17c42013d91db3013c6a72a2711cd47805816200b81009e1562a"
+    },
+    {
+      "relative_path": "ConveyorAxleSeat-v0-replicacad-0-images/side_camera_minus_y.png",
+      "sha256": "89f4b829f61ff748138191b9d0cb1cb909bb53ee1c01713176da6e2f39ae699b"
+    },
+    {
+      "relative_path": "ConveyorAxleSeat-v0-replicacad-0-images/side_camera_plus_y.png",
+      "sha256": "427fea279b0588044dba4a13b6a7f1458a598469df721f2c5e10bce832b72ca2"
+    },
+    {
+      "relative_path": "ConveyorAxleSeat-v0-replicacad-0-images/wrist_camera.png",
+      "sha256": "4390eb4dd6ce6e06f65884671ce8f7d119cf04a8f412061d75541db98b201bb4"
+    },
+    {
+      "relative_path": "ConveyorAxleSeat-v0-robocasa-0-images/head_camera.png",
+      "sha256": "610b4b47024913aff43ed2fa978af3dd710115ef3d1c18140a6c72fa41391bd1"
+    },
+    {
+      "relative_path": "ConveyorAxleSeat-v0-robocasa-0-images/side_camera_minus_y.png",
+      "sha256": "353dcd5e6bccfdbce53e12ee7b94f93445b1a5f7abda4207005436a501bad691"
+    },
+    {
+      "relative_path": "ConveyorAxleSeat-v0-robocasa-0-images/side_camera_plus_y.png",
+      "sha256": "93594e26977a15cbea8019ecafc46477c79ea513f9fa8f97407319c8d59bd1e2"
+    },
+    {
+      "relative_path": "ConveyorAxleSeat-v0-robocasa-0-images/wrist_camera.png",
+      "sha256": "1634964000421e34e44f759558af892395c81318e003e78e433b2f411ed3ebfa"
+    },
+    {
+      "relative_path": "ConveyorAxleSeat-v0-table-0-images/head_camera.png",
+      "sha256": "fb8824663da7a7b6d0cf890ab528f9a2607fb9f4f9d6456d5736e826662d8ccc"
+    },
+    {
+      "relative_path": "ConveyorAxleSeat-v0-table-0-images/side_camera_minus_y.png",
+      "sha256": "49345cf666638a7e20beab00b16cdde016562548a3469a0525b9fb477d5e11a2"
+    },
+    {
+      "relative_path": "ConveyorAxleSeat-v0-table-0-images/side_camera_plus_y.png",
+      "sha256": "a3a1a640f3d255cab7c644c49214d23e7435efddb76e24379ad58e3095594976"
+    },
+    {
+      "relative_path": "ConveyorAxleSeat-v0-table-0-images/wrist_camera.png",
+      "sha256": "4e04b2ae19e831345684c6331356b69b9a30f615f5f3f618bfe463bc5af1af62"
+    }
+  ]
+}

@@ -25213,7 +25213,7 @@
         "max_x_drift": 0.0002,
         "min_z": 0.2539,
         "max_z": 0.2546,
-        "y_advance": 0.2576,
+        "y_advance": 0.2575,
         "expected_advance": 0.3,
         "finite": true
       },
@@ -26623,7 +26623,7 @@
       },
       "visual_file_rel": "processed/VEGETABLE_GARDEN/parts/part0/model.obj",
       "collision_file_rel": "processed/VEGETABLE_GARDEN/parts/part0/collision.ply",
-      "geometry": "493bde5c894fde91"
+      "geometry": "1217cb0c2652f553"
     },
     {
       "id": "gso_vegetable_garden_part1",
@@ -26639,7 +26639,7 @@
         "belt_stable": true
       },
       "metrics": {
-        "max_tilt_deg": 0.61,
+        "max_tilt_deg": 0.62,
         "max_x_drift": 0.0001,
         "min_z": 0.2655,
         "max_z": 0.2668,
@@ -26649,7 +26649,7 @@
       },
       "visual_file_rel": "processed/VEGETABLE_GARDEN/parts/part1/model.obj",
       "collision_file_rel": "processed/VEGETABLE_GARDEN/parts/part1/collision.ply",
-      "geometry": "8bf86bdde0242da5"
+      "geometry": "85e4c8233fffc91f"
     },
     {
       "id": "gso_vegetable_garden_part2",
@@ -26675,7 +26675,7 @@
       },
       "visual_file_rel": "processed/VEGETABLE_GARDEN/parts/part2/model.obj",
       "collision_file_rel": "processed/VEGETABLE_GARDEN/parts/part2/collision.ply",
-      "geometry": "9656028eefbb93ef"
+      "geometry": "a09048768d18f74d"
     },
     {
       "id": "gso_vegetable_garden_part3",
@@ -26695,13 +26695,13 @@
         "max_x_drift": 0.0015,
         "min_z": 0.2653,
         "max_z": 0.2667,
-        "y_advance": 0.2927,
+        "y_advance": 0.2928,
         "expected_advance": 0.3,
         "finite": true
       },
       "visual_file_rel": "processed/VEGETABLE_GARDEN/parts/part3/model.obj",
       "collision_file_rel": "processed/VEGETABLE_GARDEN/parts/part3/collision.ply",
-      "geometry": "07bad8770749e50e"
+      "geometry": "9061a3d93bb3c203"
     },
     {
       "id": "gso_vegetable_garden_part4",
@@ -26727,7 +26727,7 @@
       },
       "visual_file_rel": "processed/VEGETABLE_GARDEN/parts/part4/model.obj",
       "collision_file_rel": "processed/VEGETABLE_GARDEN/parts/part4/collision.ply",
-      "geometry": "9c0ab1abea0aa5ef"
+      "geometry": "dd765db6c175845e"
     },
     {
       "id": "gso_vegetable_garden_part5",
@@ -26747,13 +26747,13 @@
         "max_x_drift": 0.0003,
         "min_z": 0.2607,
         "max_z": 0.2619,
-        "y_advance": 0.276,
+        "y_advance": 0.2747,
         "expected_advance": 0.3,
         "finite": true
       },
       "visual_file_rel": "processed/VEGETABLE_GARDEN/parts/part5/model.obj",
       "collision_file_rel": "processed/VEGETABLE_GARDEN/parts/part5/collision.ply",
-      "geometry": "e7da35abd9152b86"
+      "geometry": "70168b0f79e2eeab"
     },
     {
       "id": "gso_twisted_puzzle_twb4ayftu8q_part0",
@@ -26779,7 +26779,7 @@
       },
       "visual_file_rel": "processed/TWISTED_PUZZLE_twb4AyFtu8Q/parts/part0/model.obj",
       "collision_file_rel": "processed/TWISTED_PUZZLE_twb4AyFtu8Q/parts/part0/collision.ply",
-      "geometry": "1b367cfaef86c592"
+      "geometry": "f4c110b848dd4539"
     },
     {
       "id": "gso_twisted_puzzle_twb4ayftu8q_part1",
@@ -26805,7 +26805,7 @@
       },
       "visual_file_rel": "processed/TWISTED_PUZZLE_twb4AyFtu8Q/parts/part1/model.obj",
       "collision_file_rel": "processed/TWISTED_PUZZLE_twb4AyFtu8Q/parts/part1/collision.ply",
-      "geometry": "fc2871ad69f96454"
+      "geometry": "253d8f0f64be6975"
     },
     {
       "id": "gso_twisted_puzzle_twb4ayftu8q_part2",
@@ -26825,13 +26825,13 @@
         "max_x_drift": 0.0014,
         "min_z": 0.2575,
         "max_z": 0.2588,
-        "y_advance": 0.2799,
+        "y_advance": 0.2782,
         "expected_advance": 0.3,
         "finite": true
       },
       "visual_file_rel": "processed/TWISTED_PUZZLE_twb4AyFtu8Q/parts/part2/model.obj",
       "collision_file_rel": "processed/TWISTED_PUZZLE_twb4AyFtu8Q/parts/part2/collision.ply",
-      "geometry": "e914b872de407184"
+      "geometry": "29725151259e1809"
     },
     {
       "id": "gso_tea_set_part0",
@@ -26847,17 +26847,17 @@
         "belt_stable": true
       },
       "metrics": {
-        "max_tilt_deg": 0.53,
-        "max_x_drift": 0.0008,
+        "max_tilt_deg": 0.51,
+        "max_x_drift": 0.0005,
         "min_z": 0.2695,
         "max_z": 0.2707,
-        "y_advance": 0.2919,
+        "y_advance": 0.2921,
         "expected_advance": 0.3,
         "finite": true
       },
       "visual_file_rel": "processed/TEA_SET/parts/part0/model.obj",
       "collision_file_rel": "processed/TEA_SET/parts/part0/collision.ply",
-      "geometry": "36ce02a869054df2"
+      "geometry": "a9a693e9a824ad63"
     },
     {
       "id": "gso_tea_set_part1",
@@ -26874,16 +26874,16 @@
       },
       "metrics": {
         "max_tilt_deg": 0.32,
-        "max_x_drift": 0.0021,
+        "max_x_drift": 0.002,
         "min_z": 0.2953,
         "max_z": 0.2964,
-        "y_advance": 0.2866,
+        "y_advance": 0.2868,
         "expected_advance": 0.3,
         "finite": true
       },
       "visual_file_rel": "processed/TEA_SET/parts/part1/model.obj",
       "collision_file_rel": "processed/TEA_SET/parts/part1/collision.ply",
-      "geometry": "478178fae9d5eb57"
+      "geometry": "c97dc76e5064f3d3"
     },
     {
       "id": "gso_tea_set_part2",
@@ -26909,7 +26909,7 @@
       },
       "visual_file_rel": "processed/TEA_SET/parts/part2/model.obj",
       "collision_file_rel": "processed/TEA_SET/parts/part2/collision.ply",
-      "geometry": "85738b9922eea08f"
+      "geometry": "aa3fb39a365d0077"
     },
     {
       "id": "gso_tea_set_part3",
@@ -26935,7 +26935,7 @@
       },
       "visual_file_rel": "processed/TEA_SET/parts/part3/model.obj",
       "collision_file_rel": "processed/TEA_SET/parts/part3/collision.ply",
-      "geometry": "c954bffb88d210b3"
+      "geometry": "1b86a882122ce27a"
     },
     {
       "id": "gso_tableware_set_5ww1uflucjg_part0",
@@ -26961,7 +26961,7 @@
       },
       "visual_file_rel": "processed/TABLEWARE_SET_5ww1UFLuCJG/parts/part0/model.obj",
       "collision_file_rel": "processed/TABLEWARE_SET_5ww1UFLuCJG/parts/part0/collision.ply",
-      "geometry": "5a67cb323b64ee5a"
+      "geometry": "cd18c806a46b6576"
     },
     {
       "id": "gso_tableware_set_5ww1uflucjg_part1",
@@ -26977,9 +26977,9 @@
         "belt_stable": true
       },
       "metrics": {
-        "max_tilt_deg": 0.24,
+        "max_tilt_deg": 0.31,
         "max_x_drift": 0.0008,
-        "min_z": 0.2632,
+        "min_z": 0.2631,
         "max_z": 0.2643,
         "y_advance": 0.2923,
         "expected_advance": 0.3,
@@ -26987,7 +26987,7 @@
       },
       "visual_file_rel": "processed/TABLEWARE_SET_5ww1UFLuCJG/parts/part1/model.obj",
       "collision_file_rel": "processed/TABLEWARE_SET_5ww1UFLuCJG/parts/part1/collision.ply",
-      "geometry": "242729080e761591"
+      "geometry": "a67ee41918d63b47"
     },
     {
       "id": "gso_tableware_set_5ww1uflucjg_part2",
@@ -27065,7 +27065,7 @@
       },
       "visual_file_rel": "processed/TABLEWARE_SET_5CHkPjjxVpp/parts/part0/model.obj",
       "collision_file_rel": "processed/TABLEWARE_SET_5CHkPjjxVpp/parts/part0/collision.ply",
-      "geometry": "f44005e424384dfb"
+      "geometry": "4429d36f0b3ef3a1"
     },
     {
       "id": "gso_tableware_set_5chkpjjxvpp_part1",
@@ -27111,7 +27111,7 @@
       },
       "visual_file_rel": "processed/TABLEWARE_SET_5CHkPjjxVpp/parts/part2/model.obj",
       "collision_file_rel": "processed/TABLEWARE_SET_5CHkPjjxVpp/parts/part2/collision.ply",
-      "geometry": "b7dbb08a8bcab485"
+      "geometry": "14d558bc5f0d69aa"
     },
     {
       "id": "gso_tableware_set_5chkpjjxvpp_part3",
@@ -27189,7 +27189,7 @@
       },
       "visual_file_rel": "processed/TABLEWARE_SET/parts/part0/model.obj",
       "collision_file_rel": "processed/TABLEWARE_SET/parts/part0/collision.ply",
-      "geometry": "62d4f9a183ae4e53"
+      "geometry": "7afbc5c5e6bae838"
     },
     {
       "id": "gso_tableware_set_part1",
@@ -27205,9 +27205,9 @@
         "belt_stable": true
       },
       "metrics": {
-        "max_tilt_deg": 1.33,
+        "max_tilt_deg": 1.12,
         "max_x_drift": 0.0003,
-        "min_z": 0.2615,
+        "min_z": 0.2616,
         "max_z": 0.2628,
         "y_advance": 0.2924,
         "expected_advance": 0.3,
@@ -27215,7 +27215,7 @@
       },
       "visual_file_rel": "processed/TABLEWARE_SET/parts/part1/model.obj",
       "collision_file_rel": "processed/TABLEWARE_SET/parts/part1/collision.ply",
-      "geometry": "b3266ab5318cde1e"
+      "geometry": "9e8e45eecc7dcc96"
     },
     {
       "id": "gso_tableware_set_part2",
@@ -27241,7 +27241,7 @@
       },
       "visual_file_rel": "processed/TABLEWARE_SET/parts/part2/model.obj",
       "collision_file_rel": "processed/TABLEWARE_SET/parts/part2/collision.ply",
-      "geometry": "05558396a7833af3"
+      "geometry": "167b4722e76b2b30"
     },
     {
       "id": "gso_tableware_set_part3",
@@ -27267,7 +27267,7 @@
       },
       "visual_file_rel": "processed/TABLEWARE_SET/parts/part3/model.obj",
       "collision_file_rel": "processed/TABLEWARE_SET/parts/part3/collision.ply",
-      "geometry": "edb126b01120181a"
+      "geometry": "eb8ec37cc6cbb504"
     },
     {
       "id": "polyhaven_cheesebox_01",

@@ -1,0 +1,279 @@
+{
+  "task": "ConveyorAxleSeat-v0",
+  "checkpoint": "/shared/public/jianzhongchen/SWEEP-Bench/act/axle-seat-v1/checkpoint-2000",
+  "policy_calls": 1474,
+  "protocol": "official task physics and success criteria; table background subset; all task randomization enabled",
+  "seed": 1000,
+  "results": {
+    "0.1": {
+      "episode_backgrounds": [
+        [
+          "table",
+          0
+        ],
+        [
+          "table",
+          0
+        ],
+        [
+          "table",
+          0
+        ]
+      ],
+      "episodes": [
+        {
+          "index": 0,
+          "success": false,
+          "steps": 300,
+          "early_fail_step": null,
+          "belt_speed": 0.10000000149011612,
+          "belt_direction": "-y",
+          "background": [
+            "table",
+            0
+          ],
+          "ik_fallback_steps": null,
+          "contact_step": null,
+          "contact_belt_speed": null,
+          "contact_u": null,
+          "contact_offset": null,
+          "closest_step": null,
+          "closest_belt_speed": null,
+          "closest_u": null,
+          "closest_dist": null,
+          "closest_offset": null
+        },
+        {
+          "index": 1,
+          "success": false,
+          "steps": 300,
+          "early_fail_step": null,
+          "belt_speed": 0.10000000149011612,
+          "belt_direction": "-y",
+          "background": [
+            "table",
+            0
+          ],
+          "ik_fallback_steps": null,
+          "contact_step": null,
+          "contact_belt_speed": null,
+          "contact_u": null,
+          "contact_offset": null,
+          "closest_step": null,
+          "closest_belt_speed": null,
+          "closest_u": null,
+          "closest_dist": null,
+          "closest_offset": null
+        },
+        {
+          "index": 2,
+          "success": false,
+          "steps": 273,
+          "early_fail_step": 273,
+          "belt_speed": 0.10000000149011612,
+          "belt_direction": "-y",
+          "background": [
+            "table",
+            0
+          ],
+          "ik_fallback_steps": null,
+          "contact_step": null,
+          "contact_belt_speed": null,
+          "contact_u": null,
+          "contact_offset": null,
+          "closest_step": null,
+          "closest_belt_speed": null,
+          "closest_u": null,
+          "closest_dist": null,
+          "closest_offset": null
+        }
+      ],
+      "record_contact": false,
+      "success_rate": 0.0,
+      "mean_inference_latency_s": 0.014407564522399816,
+      "mean_hold_steps": 0.0,
+      "hold_fraction": 0.0,
+      "mean_inferences_per_episode": 291.0
+    },
+    "0.25": {
+      "episode_backgrounds": [
+        [
+          "table",
+          0
+        ],
+        [
+          "table",
+          0
+        ],
+        [
+          "table",
+          0
+        ]
+      ],
+      "episodes": [
+        {
+          "index": 0,
+          "success": true,
+          "steps": 79,
+          "early_fail_step": null,
+          "belt_speed": 0.25,
+          "belt_direction": "-y",
+          "background": [
+            "table",
+            0
+          ],
+          "ik_fallback_steps": null,
+          "contact_step": null,
+          "contact_belt_speed": null,
+          "contact_u": null,
+          "contact_offset": null,
+          "closest_step": null,
+          "closest_belt_speed": null,
+          "closest_u": null,
+          "closest_dist": null,
+          "closest_offset": null
+        },
+        {
+          "index": 1,
+          "success": false,
+          "steps": 129,
+          "early_fail_step": 129,
+          "belt_speed": 0.25,
+          "belt_direction": "-y",
+          "background": [
+            "table",
+            0
+          ],
+          "ik_fallback_steps": null,
+          "contact_step": null,
+          "contact_belt_speed": null,
+          "contact_u": null,
+          "contact_offset": null,
+          "closest_step": null,
+          "closest_belt_speed": null,
+          "closest_u": null,
+          "closest_dist": null,
+          "closest_offset": null
+        },
+        {
+          "index": 2,
+          "success": false,
+          "steps": 133,
+          "early_fail_step": 133,
+          "belt_speed": 0.25,
+          "belt_direction": "-y",
+          "background": [
+            "table",
+            0
+          ],
+          "ik_fallback_steps": null,
+          "contact_step": null,
+          "contact_belt_speed": null,
+          "contact_u": null,
+          "contact_offset": null,
+          "closest_step": null,
+          "closest_belt_speed": null,
+          "closest_u": null,
+          "closest_dist": null,
+          "closest_offset": null
+        }
+      ],
+      "record_contact": false,
+      "success_rate": 0.3333333333333333,
+      "mean_inference_latency_s": 0.014084164981451704,
+      "mean_hold_steps": 0.0,
+      "hold_fraction": 0.0,
+      "mean_inferences_per_episode": 113.66666666666667
+    },
+    "0.4": {
+      "episode_backgrounds": [
+        [
+          "table",
+          0
+        ],
+        [
+          "table",
+          0
+        ],
+        [
+          "table",
+          0
+        ]
+      ],
+      "episodes": [
+        {
+          "index": 0,
+          "success": false,
+          "steps": 86,
+          "early_fail_step": 86,
+          "belt_speed": 0.4000000059604645,
+          "belt_direction": "-y",
+          "background": [
+            "table",
+            0
+          ],
+          "ik_fallback_steps": null,
+          "contact_step": null,
+          "contact_belt_speed": null,
+          "contact_u": null,
+          "contact_offset": null,
+          "closest_step": null,
+          "closest_belt_speed": null,
+          "closest_u": null,
+          "closest_dist": null,
+          "closest_offset": null
+        },
+        {
+          "index": 1,
+          "success": false,
+          "steps": 87,
+          "early_fail_step": 87,
+          "belt_speed": 0.4000000059604645,
+          "belt_direction": "-y",
+          "background": [
+            "table",
+            0
+          ],
+          "ik_fallback_steps": null,
+          "contact_step": null,
+          "contact_belt_speed": null,
+          "contact_u": null,
+          "contact_offset": null,
+          "closest_step": null,
+          "closest_belt_speed": null,
+          "closest_u": null,
+          "closest_dist": null,
+          "closest_offset": null
+        },
+        {
+          "index": 2,
+          "success": false,
+          "steps": 87,
+          "early_fail_step": 87,
+          "belt_speed": 0.4000000059604645,
+          "belt_direction": "-y",
+          "background": [
+            "table",
+            0
+          ],
+          "ik_fallback_steps": null,
+          "contact_step": null,
+          "contact_belt_speed": null,
+          "contact_u": null,
+          "contact_offset": null,
+          "closest_step": null,
+          "closest_belt_speed": null,
+          "closest_u": null,
+          "closest_dist": null,
+          "closest_offset": null
+        }
+      ],
+      "record_contact": false,
+      "success_rate": 0.0,
+      "mean_inference_latency_s": 0.014076688887927537,
+      "mean_hold_steps": 0.0,
+      "hold_fraction": 0.0,
+      "mean_inferences_per_episode": 86.66666666666667
+    }
+  }
+}

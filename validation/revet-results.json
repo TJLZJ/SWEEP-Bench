@@ -1,0 +1,4435 @@
+{
+  "schema_version": 1,
+  "vet_speed": 0.15,
+  "seed": 0,
+  "robot": "panda",
+  "object_timeout": 60.0,
+  "harness": "v2:09b9d544afe7",
+  "sources": [
+    "procedural",
+    "gso",
+    "ycb",
+    "robocasa",
+    "polyhaven"
+  ],
+  "gso_cache_dir": "/shared/public/jianzhongchen/SWEEP-Bench/assets/cache/sweep_bench/gso",
+  "entries": [
+    {
+      "id": "gso_diamond_visions_scissors_red",
+      "source": "gso",
+      "role": "tool",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": null,
+        "rails_clear": null,
+        "settle": true,
+        "belt_stable": null
+      },
+      "metrics": {
+        "max_tilt_deg": 2.74,
+        "max_x_drift": 0.0001,
+        "min_z": 0.2528,
+        "max_z": 0.2538,
+        "y_advance": 0.0,
+        "expected_advance": 0.0,
+        "finite": true
+      },
+      "visual_file_rel": "raw/Diamond_Visions_Scissors_Red/meshes/model.obj",
+      "collision_file_rel": "processed/Diamond_Visions_Scissors_Red/collision.ply",
+      "geometry": "d4729118829e8eea"
+    },
+    {
+      "id": "gso_tableware_set_5chkpjjxvpp_part0",
+      "source": "gso",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 0.71,
+        "max_x_drift": 0.0019,
+        "min_z": 0.2617,
+        "max_z": 0.2631,
+        "y_advance": 0.2894,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "processed/TABLEWARE_SET_5CHkPjjxVpp/parts/part0/model.obj",
+      "collision_file_rel": "processed/TABLEWARE_SET_5CHkPjjxVpp/parts/part0/collision.ply",
+      "geometry": "4429d36f0b3ef3a1"
+    },
+    {
+      "id": "gso_tableware_set_5chkpjjxvpp_part2",
+      "source": "gso",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 0.52,
+        "max_x_drift": 0.0001,
+        "min_z": 0.2616,
+        "max_z": 0.2628,
+        "y_advance": 0.2921,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "processed/TABLEWARE_SET_5CHkPjjxVpp/parts/part2/model.obj",
+      "collision_file_rel": "processed/TABLEWARE_SET_5CHkPjjxVpp/parts/part2/collision.ply",
+      "geometry": "14d558bc5f0d69aa"
+    },
+    {
+      "id": "gso_tableware_set_5ww1uflucjg_part0",
+      "source": "gso",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 0.59,
+        "max_x_drift": 0.0006,
+        "min_z": 0.2641,
+        "max_z": 0.2654,
+        "y_advance": 0.2914,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "processed/TABLEWARE_SET_5ww1UFLuCJG/parts/part0/model.obj",
+      "collision_file_rel": "processed/TABLEWARE_SET_5ww1UFLuCJG/parts/part0/collision.ply",
+      "geometry": "cd18c806a46b6576"
+    },
+    {
+      "id": "gso_tableware_set_5ww1uflucjg_part1",
+      "source": "gso",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 0.31,
+        "max_x_drift": 0.0008,
+        "min_z": 0.2631,
+        "max_z": 0.2643,
+        "y_advance": 0.2923,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "processed/TABLEWARE_SET_5ww1UFLuCJG/parts/part1/model.obj",
+      "collision_file_rel": "processed/TABLEWARE_SET_5ww1UFLuCJG/parts/part1/collision.ply",
+      "geometry": "a67ee41918d63b47"
+    },
+    {
+      "id": "gso_tableware_set_part0",
+      "source": "gso",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 1.03,
+        "max_x_drift": 0.0002,
+        "min_z": 0.2606,
+        "max_z": 0.2618,
+        "y_advance": 0.2907,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "processed/TABLEWARE_SET/parts/part0/model.obj",
+      "collision_file_rel": "processed/TABLEWARE_SET/parts/part0/collision.ply",
+      "geometry": "7afbc5c5e6bae838"
+    },
+    {
+      "id": "gso_tableware_set_part1",
+      "source": "gso",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 1.12,
+        "max_x_drift": 0.0003,
+        "min_z": 0.2616,
+        "max_z": 0.2628,
+        "y_advance": 0.2924,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "processed/TABLEWARE_SET/parts/part1/model.obj",
+      "collision_file_rel": "processed/TABLEWARE_SET/parts/part1/collision.ply",
+      "geometry": "9e8e45eecc7dcc96"
+    },
+    {
+      "id": "gso_tableware_set_part2",
+      "source": "gso",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 0.63,
+        "max_x_drift": 0.0032,
+        "min_z": 0.2549,
+        "max_z": 0.2561,
+        "y_advance": 0.2915,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "processed/TABLEWARE_SET/parts/part2/model.obj",
+      "collision_file_rel": "processed/TABLEWARE_SET/parts/part2/collision.ply",
+      "geometry": "167b4722e76b2b30"
+    },
+    {
+      "id": "gso_tableware_set_part3",
+      "source": "gso",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 0.63,
+        "max_x_drift": 0.0002,
+        "min_z": 0.2546,
+        "max_z": 0.2558,
+        "y_advance": 0.2849,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "processed/TABLEWARE_SET/parts/part3/model.obj",
+      "collision_file_rel": "processed/TABLEWARE_SET/parts/part3/collision.ply",
+      "geometry": "eb8ec37cc6cbb504"
+    },
+    {
+      "id": "gso_tea_set_part0",
+      "source": "gso",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 0.51,
+        "max_x_drift": 0.0005,
+        "min_z": 0.2695,
+        "max_z": 0.2707,
+        "y_advance": 0.2921,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "processed/TEA_SET/parts/part0/model.obj",
+      "collision_file_rel": "processed/TEA_SET/parts/part0/collision.ply",
+      "geometry": "a9a693e9a824ad63"
+    },
+    {
+      "id": "gso_tea_set_part1",
+      "source": "gso",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 0.32,
+        "max_x_drift": 0.002,
+        "min_z": 0.2953,
+        "max_z": 0.2964,
+        "y_advance": 0.2868,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "processed/TEA_SET/parts/part1/model.obj",
+      "collision_file_rel": "processed/TEA_SET/parts/part1/collision.ply",
+      "geometry": "c97dc76e5064f3d3"
+    },
+    {
+      "id": "gso_tea_set_part2",
+      "source": "gso",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 1.18,
+        "max_x_drift": 0.0008,
+        "min_z": 0.2683,
+        "max_z": 0.2696,
+        "y_advance": 0.293,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "processed/TEA_SET/parts/part2/model.obj",
+      "collision_file_rel": "processed/TEA_SET/parts/part2/collision.ply",
+      "geometry": "aa3fb39a365d0077"
+    },
+    {
+      "id": "gso_tea_set_part3",
+      "source": "gso",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 1.03,
+        "max_x_drift": 0.0029,
+        "min_z": 0.2736,
+        "max_z": 0.2747,
+        "y_advance": 0.2975,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "processed/TEA_SET/parts/part3/model.obj",
+      "collision_file_rel": "processed/TEA_SET/parts/part3/collision.ply",
+      "geometry": "1b86a882122ce27a"
+    },
+    {
+      "id": "gso_twisted_puzzle_twb4ayftu8q_part0",
+      "source": "gso",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 0.14,
+        "max_x_drift": 0.0001,
+        "min_z": 0.2561,
+        "max_z": 0.2573,
+        "y_advance": 0.2917,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "processed/TWISTED_PUZZLE_twb4AyFtu8Q/parts/part0/model.obj",
+      "collision_file_rel": "processed/TWISTED_PUZZLE_twb4AyFtu8Q/parts/part0/collision.ply",
+      "geometry": "f4c110b848dd4539"
+    },
+    {
+      "id": "gso_twisted_puzzle_twb4ayftu8q_part1",
+      "source": "gso",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 0.33,
+        "max_x_drift": 0.003,
+        "min_z": 0.255,
+        "max_z": 0.2566,
+        "y_advance": 0.2621,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "processed/TWISTED_PUZZLE_twb4AyFtu8Q/parts/part1/model.obj",
+      "collision_file_rel": "processed/TWISTED_PUZZLE_twb4AyFtu8Q/parts/part1/collision.ply",
+      "geometry": "253d8f0f64be6975"
+    },
+    {
+      "id": "gso_twisted_puzzle_twb4ayftu8q_part2",
+      "source": "gso",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 0.31,
+        "max_x_drift": 0.0014,
+        "min_z": 0.2575,
+        "max_z": 0.2588,
+        "y_advance": 0.2782,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "processed/TWISTED_PUZZLE_twb4AyFtu8Q/parts/part2/model.obj",
+      "collision_file_rel": "processed/TWISTED_PUZZLE_twb4AyFtu8Q/parts/part2/collision.ply",
+      "geometry": "29725151259e1809"
+    },
+    {
+      "id": "gso_vegetable_garden_part0",
+      "source": "gso",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 0.98,
+        "max_x_drift": 0.0014,
+        "min_z": 0.2713,
+        "max_z": 0.2729,
+        "y_advance": 0.2983,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "processed/VEGETABLE_GARDEN/parts/part0/model.obj",
+      "collision_file_rel": "processed/VEGETABLE_GARDEN/parts/part0/collision.ply",
+      "geometry": "1217cb0c2652f553"
+    },
+    {
+      "id": "gso_vegetable_garden_part1",
+      "source": "gso",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 0.62,
+        "max_x_drift": 0.0001,
+        "min_z": 0.2655,
+        "max_z": 0.2668,
+        "y_advance": 0.2922,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "processed/VEGETABLE_GARDEN/parts/part1/model.obj",
+      "collision_file_rel": "processed/VEGETABLE_GARDEN/parts/part1/collision.ply",
+      "geometry": "85e4c8233fffc91f"
+    },
+    {
+      "id": "gso_vegetable_garden_part2",
+      "source": "gso",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 0.33,
+        "max_x_drift": 0.0002,
+        "min_z": 0.2664,
+        "max_z": 0.2675,
+        "y_advance": 0.2921,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "processed/VEGETABLE_GARDEN/parts/part2/model.obj",
+      "collision_file_rel": "processed/VEGETABLE_GARDEN/parts/part2/collision.ply",
+      "geometry": "a09048768d18f74d"
+    },
+    {
+      "id": "gso_vegetable_garden_part3",
+      "source": "gso",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 1.24,
+        "max_x_drift": 0.0015,
+        "min_z": 0.2653,
+        "max_z": 0.2667,
+        "y_advance": 0.2928,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "processed/VEGETABLE_GARDEN/parts/part3/model.obj",
+      "collision_file_rel": "processed/VEGETABLE_GARDEN/parts/part3/collision.ply",
+      "geometry": "9061a3d93bb3c203"
+    },
+    {
+      "id": "gso_vegetable_garden_part4",
+      "source": "gso",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 0.38,
+        "max_x_drift": 0.0006,
+        "min_z": 0.2621,
+        "max_z": 0.2632,
+        "y_advance": 0.2923,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "processed/VEGETABLE_GARDEN/parts/part4/model.obj",
+      "collision_file_rel": "processed/VEGETABLE_GARDEN/parts/part4/collision.ply",
+      "geometry": "dd765db6c175845e"
+    },
+    {
+      "id": "gso_vegetable_garden_part5",
+      "source": "gso",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 0.26,
+        "max_x_drift": 0.0003,
+        "min_z": 0.2607,
+        "max_z": 0.2619,
+        "y_advance": 0.2747,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "processed/VEGETABLE_GARDEN/parts/part5/model.obj",
+      "collision_file_rel": "processed/VEGETABLE_GARDEN/parts/part5/collision.ply",
+      "geometry": "70168b0f79e2eeab"
+    },
+    {
+      "id": "robocasa_apple_apple_10",
+      "source": "robocasa",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 0.54,
+        "max_x_drift": 0.0003,
+        "min_z": 0.2881,
+        "max_z": 0.2897,
+        "y_advance": 0.2905,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "scene_datasets/robocasa_dataset/assets/objects/objaverse/apple/apple_10/visual/model_normalized_0.obj",
+      "collision_file_rel": "processed/hulls/robocasa_apple_apple_10.ply",
+      "geometry": "4bd8b953452f6248"
+    },
+    {
+      "id": "robocasa_apple_apple_11",
+      "source": "robocasa",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 2.85,
+        "max_x_drift": 0.0072,
+        "min_z": 0.2841,
+        "max_z": 0.2863,
+        "y_advance": 0.2857,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "scene_datasets/robocasa_dataset/assets/objects/objaverse/apple/apple_11/visual/model_normalized_0.obj",
+      "collision_file_rel": "processed/hulls/robocasa_apple_apple_11.ply",
+      "geometry": "75a3573a5eb507e3"
+    },
+    {
+      "id": "robocasa_apple_apple_12",
+      "source": "robocasa",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 0.9,
+        "max_x_drift": 0.0004,
+        "min_z": 0.2858,
+        "max_z": 0.2875,
+        "y_advance": 0.2898,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "scene_datasets/robocasa_dataset/assets/objects/objaverse/apple/apple_12/visual/model_normalized_0.obj",
+      "collision_file_rel": "processed/hulls/robocasa_apple_apple_12.ply",
+      "geometry": "568e1920e4883100"
+    },
+    {
+      "id": "robocasa_apple_apple_14",
+      "source": "robocasa",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 0.63,
+        "max_x_drift": 0.0012,
+        "min_z": 0.285,
+        "max_z": 0.2867,
+        "y_advance": 0.2939,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "scene_datasets/robocasa_dataset/assets/objects/objaverse/apple/apple_14/visual/model_normalized_0.obj",
+      "collision_file_rel": "processed/hulls/robocasa_apple_apple_14.ply",
+      "geometry": "cf750f838ad168cf"
+    },
+    {
+      "id": "robocasa_apple_apple_15",
+      "source": "robocasa",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 4.65,
+        "max_x_drift": 0.0034,
+        "min_z": 0.2894,
+        "max_z": 0.2916,
+        "y_advance": 0.2893,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "scene_datasets/robocasa_dataset/assets/objects/objaverse/apple/apple_15/visual/model_normalized_0.obj",
+      "collision_file_rel": "processed/hulls/robocasa_apple_apple_15.ply",
+      "geometry": "c77d1188dbc4385a"
+    },
+    {
+      "id": "robocasa_apple_apple_18",
+      "source": "robocasa",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 6.93,
+        "max_x_drift": 0.0012,
+        "min_z": 0.2861,
+        "max_z": 0.2879,
+        "y_advance": 0.3128,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "scene_datasets/robocasa_dataset/assets/objects/objaverse/apple/apple_18/visual/model_normalized_0.obj",
+      "collision_file_rel": "processed/hulls/robocasa_apple_apple_18.ply",
+      "geometry": "fef277bfd488d95e"
+    },
+    {
+      "id": "robocasa_apple_apple_19",
+      "source": "robocasa",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 0.29,
+        "max_x_drift": 0.0001,
+        "min_z": 0.2857,
+        "max_z": 0.2875,
+        "y_advance": 0.2911,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "scene_datasets/robocasa_dataset/assets/objects/objaverse/apple/apple_19/visual/model_normalized_0.obj",
+      "collision_file_rel": "processed/hulls/robocasa_apple_apple_19.ply",
+      "geometry": "c551fe80abc69c08"
+    },
+    {
+      "id": "robocasa_apple_apple_2",
+      "source": "robocasa",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 0.29,
+        "max_x_drift": 0.0001,
+        "min_z": 0.2857,
+        "max_z": 0.2875,
+        "y_advance": 0.2911,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "scene_datasets/robocasa_dataset/assets/objects/objaverse/apple/apple_2/visual/model_normalized_0.obj",
+      "collision_file_rel": "processed/hulls/robocasa_apple_apple_2.ply",
+      "geometry": "c551fe80abc69c08"
+    },
+    {
+      "id": "robocasa_apple_apple_20",
+      "source": "robocasa",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 0.57,
+        "max_x_drift": 0.0034,
+        "min_z": 0.2897,
+        "max_z": 0.2914,
+        "y_advance": 0.2948,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "scene_datasets/robocasa_dataset/assets/objects/objaverse/apple/apple_20/visual/model_normalized_0.obj",
+      "collision_file_rel": "processed/hulls/robocasa_apple_apple_20.ply",
+      "geometry": "016c491a05442988"
+    },
+    {
+      "id": "robocasa_apple_apple_22",
+      "source": "robocasa",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 4.18,
+        "max_x_drift": 0.0101,
+        "min_z": 0.2862,
+        "max_z": 0.2882,
+        "y_advance": 0.2899,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "scene_datasets/robocasa_dataset/assets/objects/objaverse/apple/apple_22/visual/model_normalized_0.obj",
+      "collision_file_rel": "processed/hulls/robocasa_apple_apple_22.ply",
+      "geometry": "aa66cc81ebc4725c"
+    },
+    {
+      "id": "robocasa_apple_apple_3",
+      "source": "robocasa",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 1.64,
+        "max_x_drift": 0.0013,
+        "min_z": 0.2954,
+        "max_z": 0.297,
+        "y_advance": 0.2919,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "scene_datasets/robocasa_dataset/assets/objects/objaverse/apple/apple_3/visual/model_normalized_0.obj",
+      "collision_file_rel": "processed/hulls/robocasa_apple_apple_3.ply",
+      "geometry": "4dfd7a10080ddd7e"
+    },
+    {
+      "id": "robocasa_apple_apple_4",
+      "source": "robocasa",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 0.29,
+        "max_x_drift": 0.0001,
+        "min_z": 0.2857,
+        "max_z": 0.2875,
+        "y_advance": 0.2911,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "scene_datasets/robocasa_dataset/assets/objects/objaverse/apple/apple_4/visual/model_normalized_0.obj",
+      "collision_file_rel": "processed/hulls/robocasa_apple_apple_4.ply",
+      "geometry": "c551fe80abc69c08"
+    },
+    {
+      "id": "robocasa_apple_apple_5",
+      "source": "robocasa",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 13.83,
+        "max_x_drift": 0.0011,
+        "min_z": 0.2793,
+        "max_z": 0.2832,
+        "y_advance": 0.2849,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "scene_datasets/robocasa_dataset/assets/objects/objaverse/apple/apple_5/visual/model_normalized_0.obj",
+      "collision_file_rel": "processed/hulls/robocasa_apple_apple_5.ply",
+      "geometry": "4976c8472a53e5eb"
+    },
+    {
+      "id": "robocasa_apple_apple_6",
+      "source": "robocasa",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 0.29,
+        "max_x_drift": 0.0001,
+        "min_z": 0.2857,
+        "max_z": 0.2875,
+        "y_advance": 0.2911,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "scene_datasets/robocasa_dataset/assets/objects/objaverse/apple/apple_6/visual/model_normalized_0.obj",
+      "collision_file_rel": "processed/hulls/robocasa_apple_apple_6.ply",
+      "geometry": "c551fe80abc69c08"
+    },
+    {
+      "id": "robocasa_apple_apple_7",
+      "source": "robocasa",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 0.28,
+        "max_x_drift": 0.0005,
+        "min_z": 0.2827,
+        "max_z": 0.2844,
+        "y_advance": 0.292,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "scene_datasets/robocasa_dataset/assets/objects/objaverse/apple/apple_7/visual/model_normalized_0.obj",
+      "collision_file_rel": "processed/hulls/robocasa_apple_apple_7.ply",
+      "geometry": "e7bf2c4af4c7f4f1"
+    },
+    {
+      "id": "robocasa_apple_apple_8",
+      "source": "robocasa",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 0.42,
+        "max_x_drift": 0.0003,
+        "min_z": 0.2876,
+        "max_z": 0.2895,
+        "y_advance": 0.2964,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "scene_datasets/robocasa_dataset/assets/objects/objaverse/apple/apple_8/visual/model_normalized_0.obj",
+      "collision_file_rel": "processed/hulls/robocasa_apple_apple_8.ply",
+      "geometry": "3519889c23fb34e3"
+    },
+    {
+      "id": "robocasa_apple_apple_9",
+      "source": "robocasa",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 2.56,
+        "max_x_drift": 0.0004,
+        "min_z": 0.2842,
+        "max_z": 0.2865,
+        "y_advance": 0.2888,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "scene_datasets/robocasa_dataset/assets/objects/objaverse/apple/apple_9/visual/model_normalized_0.obj",
+      "collision_file_rel": "processed/hulls/robocasa_apple_apple_9.ply",
+      "geometry": "24cb6f12ea032e1d"
+    },
+    {
+      "id": "robocasa_avocado_avocado_4",
+      "source": "robocasa",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "reject",
+      "reason": "drifted into a belt rail (|x-center|=0.042 m > 0.039)",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": false
+      },
+      "metrics": {
+        "max_tilt_deg": 50.32,
+        "max_x_drift": 0.0417,
+        "min_z": 0.2931,
+        "max_z": 0.3026,
+        "y_advance": 0.1778,
+        "expected_advance": 0.1725,
+        "finite": true
+      },
+      "visual_file_rel": "scene_datasets/robocasa_dataset/assets/objects/objaverse/avocado/avocado_4/visual/model_normalized_0.obj",
+      "collision_file_rel": "processed/hulls/robocasa_avocado_avocado_4.ply",
+      "geometry": "e11a2df0e79fb18a"
+    },
+    {
+      "id": "robocasa_avocado_avocado_5",
+      "source": "robocasa",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 0.84,
+        "max_x_drift": 0.0021,
+        "min_z": 0.2969,
+        "max_z": 0.2987,
+        "y_advance": 0.294,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "scene_datasets/robocasa_dataset/assets/objects/objaverse/avocado/avocado_5/visual/model_normalized_0.obj",
+      "collision_file_rel": "processed/hulls/robocasa_avocado_avocado_5.ply",
+      "geometry": "19b24b1816f84eda"
+    },
+    {
+      "id": "robocasa_bell_pepper_bell_pepper_1",
+      "source": "robocasa",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 10.45,
+        "max_x_drift": 0.0102,
+        "min_z": 0.2874,
+        "max_z": 0.2894,
+        "y_advance": 0.2921,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "scene_datasets/robocasa_dataset/assets/objects/objaverse/bell_pepper/bell_pepper_1/visual/model_normalized_0.obj",
+      "collision_file_rel": "processed/hulls/robocasa_bell_pepper_bell_pepper_1.ply",
+      "geometry": "d7e9cdcfa55102b3"
+    },
+    {
+      "id": "robocasa_bell_pepper_bell_pepper_3",
+      "source": "robocasa",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 14.55,
+        "max_x_drift": 0.0093,
+        "min_z": 0.2989,
+        "max_z": 0.3029,
+        "y_advance": 0.2997,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "scene_datasets/robocasa_dataset/assets/objects/objaverse/bell_pepper/bell_pepper_3/visual/model_normalized_0.obj",
+      "collision_file_rel": "processed/hulls/robocasa_bell_pepper_bell_pepper_3.ply",
+      "geometry": "de321e9026d8b599"
+    },
+    {
+      "id": "robocasa_bowl_bowl_10",
+      "source": "robocasa",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 0.73,
+        "max_x_drift": 0.0037,
+        "min_z": 0.2657,
+        "max_z": 0.2673,
+        "y_advance": 0.2936,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "scene_datasets/robocasa_dataset/assets/objects/objaverse/bowl/bowl_10/visual/model_normalized_0.obj",
+      "collision_file_rel": "processed/hulls/robocasa_bowl_bowl_10.ply",
+      "geometry": "6a667f8c082e1247"
+    },
+    {
+      "id": "robocasa_bowl_bowl_11",
+      "source": "robocasa",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 0.47,
+        "max_x_drift": 0.0001,
+        "min_z": 0.2678,
+        "max_z": 0.269,
+        "y_advance": 0.2919,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "scene_datasets/robocasa_dataset/assets/objects/objaverse/bowl/bowl_11/visual/model_normalized_0.obj",
+      "collision_file_rel": "processed/hulls/robocasa_bowl_bowl_11.ply",
+      "geometry": "0b2e451afb9ee4bb"
+    },
+    {
+      "id": "robocasa_bowl_bowl_14",
+      "source": "robocasa",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 0.15,
+        "max_x_drift": 0.0005,
+        "min_z": 0.2668,
+        "max_z": 0.2683,
+        "y_advance": 0.2917,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "scene_datasets/robocasa_dataset/assets/objects/objaverse/bowl/bowl_14/visual/model_normalized_0.obj",
+      "collision_file_rel": "processed/hulls/robocasa_bowl_bowl_14.ply",
+      "geometry": "f989fe48cf3d13b1"
+    },
+    {
+      "id": "robocasa_bowl_bowl_4",
+      "source": "robocasa",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 1.11,
+        "max_x_drift": 0.0006,
+        "min_z": 0.2672,
+        "max_z": 0.2684,
+        "y_advance": 0.2918,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "scene_datasets/robocasa_dataset/assets/objects/objaverse/bowl/bowl_4/visual/model_normalized_0.obj",
+      "collision_file_rel": "processed/hulls/robocasa_bowl_bowl_4.ply",
+      "geometry": "aa20db3765671f8e"
+    },
+    {
+      "id": "robocasa_bread_bread_0",
+      "source": "robocasa",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 0.89,
+        "max_x_drift": 0.0002,
+        "min_z": 0.2693,
+        "max_z": 0.2711,
+        "y_advance": 0.2912,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "scene_datasets/robocasa_dataset/assets/objects/objaverse/bread/bread_0/visual/model_normalized_0.obj",
+      "collision_file_rel": "processed/hulls/robocasa_bread_bread_0.ply",
+      "geometry": "dc991e1389b2ff81"
+    },
+    {
+      "id": "robocasa_bread_bread_14",
+      "source": "robocasa",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 1.35,
+        "max_x_drift": 0.0003,
+        "min_z": 0.27,
+        "max_z": 0.2724,
+        "y_advance": 0.2848,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "scene_datasets/robocasa_dataset/assets/objects/objaverse/bread/bread_14/visual/model_normalized_0.obj",
+      "collision_file_rel": "processed/hulls/robocasa_bread_bread_14.ply",
+      "geometry": "79a350a4cbc80090"
+    },
+    {
+      "id": "robocasa_bread_bread_16",
+      "source": "robocasa",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 2.7,
+        "max_x_drift": 0.0004,
+        "min_z": 0.2698,
+        "max_z": 0.2724,
+        "y_advance": 0.2748,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "scene_datasets/robocasa_dataset/assets/objects/objaverse/bread/bread_16/visual/model_normalized_0.obj",
+      "collision_file_rel": "processed/hulls/robocasa_bread_bread_16.ply",
+      "geometry": "dc2371365baa28ae"
+    },
+    {
+      "id": "robocasa_bread_bread_8",
+      "source": "robocasa",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 0.61,
+        "max_x_drift": 0.0002,
+        "min_z": 0.2673,
+        "max_z": 0.2688,
+        "y_advance": 0.2919,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "scene_datasets/robocasa_dataset/assets/objects/objaverse/bread/bread_8/visual/model_normalized_0.obj",
+      "collision_file_rel": "processed/hulls/robocasa_bread_bread_8.ply",
+      "geometry": "06c6bd0d237f1e36"
+    },
+    {
+      "id": "robocasa_cake_cake_7",
+      "source": "robocasa",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 34.9,
+        "max_x_drift": 0.0062,
+        "min_z": 0.2841,
+        "max_z": 0.2887,
+        "y_advance": 0.3151,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "scene_datasets/robocasa_dataset/assets/objects/objaverse/cake/cake_7/visual/model_normalized_0.obj",
+      "collision_file_rel": "processed/hulls/robocasa_cake_cake_7.ply",
+      "geometry": "f3ca6714c5e08680"
+    },
+    {
+      "id": "robocasa_candle_candle_1",
+      "source": "robocasa",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 0.62,
+        "max_x_drift": 0.0002,
+        "min_z": 0.2968,
+        "max_z": 0.2983,
+        "y_advance": 0.291,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "scene_datasets/robocasa_dataset/assets/objects/objaverse/candle/candle_1/visual/model_normalized_0.obj",
+      "collision_file_rel": "processed/hulls/robocasa_candle_candle_1.ply",
+      "geometry": "d7093f7e3cab47a4"
+    },
+    {
+      "id": "robocasa_canned_food_canned_food_14",
+      "source": "robocasa",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 9.41,
+        "max_x_drift": 0.0049,
+        "min_z": 0.2918,
+        "max_z": 0.2974,
+        "y_advance": 0.2847,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "scene_datasets/robocasa_dataset/assets/objects/objaverse/canned_food/canned_food_14/visual/model_normalized_0.obj",
+      "collision_file_rel": "processed/hulls/robocasa_canned_food_canned_food_14.ply",
+      "geometry": "e2522d465d611cad"
+    },
+    {
+      "id": "robocasa_canned_food_canned_food_15",
+      "source": "robocasa",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 0.0,
+        "max_x_drift": 0.0,
+        "min_z": 0.2967,
+        "max_z": 0.2977,
+        "y_advance": 0.2903,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "scene_datasets/robocasa_dataset/assets/objects/objaverse/canned_food/canned_food_15/visual/model_normalized_0.obj",
+      "collision_file_rel": "processed/hulls/robocasa_canned_food_canned_food_15.ply",
+      "geometry": "3d62a5c1d6380981"
+    },
+    {
+      "id": "robocasa_canned_food_canned_food_5",
+      "source": "robocasa",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 0.17,
+        "max_x_drift": 0.0001,
+        "min_z": 0.2988,
+        "max_z": 0.2998,
+        "y_advance": 0.2899,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "scene_datasets/robocasa_dataset/assets/objects/objaverse/canned_food/canned_food_5/visual/model_normalized_0.obj",
+      "collision_file_rel": "processed/hulls/robocasa_canned_food_canned_food_5.ply",
+      "geometry": "10ea6a9effdacc24"
+    },
+    {
+      "id": "robocasa_canned_food_canned_food_6",
+      "source": "robocasa",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 0.49,
+        "max_x_drift": 0.0015,
+        "min_z": 0.2966,
+        "max_z": 0.2976,
+        "y_advance": 0.2948,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "scene_datasets/robocasa_dataset/assets/objects/objaverse/canned_food/canned_food_6/visual/model_normalized_0.obj",
+      "collision_file_rel": "processed/hulls/robocasa_canned_food_canned_food_6.ply",
+      "geometry": "98fb428c08cbde8a"
+    },
+    {
+      "id": "robocasa_canned_food_canned_food_8",
+      "source": "robocasa",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 0.0,
+        "max_x_drift": 0.0001,
+        "min_z": 0.2931,
+        "max_z": 0.2941,
+        "y_advance": 0.2905,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "scene_datasets/robocasa_dataset/assets/objects/objaverse/canned_food/canned_food_8/visual/model_normalized_0.obj",
+      "collision_file_rel": "processed/hulls/robocasa_canned_food_canned_food_8.ply",
+      "geometry": "4ee3728545a23ec4"
+    },
+    {
+      "id": "robocasa_cheese_cheese_7",
+      "source": "robocasa",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 0.51,
+        "max_x_drift": 0.0027,
+        "min_z": 0.2746,
+        "max_z": 0.2765,
+        "y_advance": 0.2802,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "scene_datasets/robocasa_dataset/assets/objects/objaverse/cheese/cheese_7/visual/model_normalized_0.obj",
+      "collision_file_rel": "processed/hulls/robocasa_cheese_cheese_7.ply",
+      "geometry": "df70692ef7273aae"
+    },
+    {
+      "id": "robocasa_coffee_cup_coffee_cup_15",
+      "source": "robocasa",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 0.49,
+        "max_x_drift": 0.0013,
+        "min_z": 0.2884,
+        "max_z": 0.2894,
+        "y_advance": 0.2907,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "scene_datasets/robocasa_dataset/assets/objects/objaverse/coffee_cup/coffee_cup_15/visual/model_normalized_0.obj",
+      "collision_file_rel": "processed/hulls/robocasa_coffee_cup_coffee_cup_15.ply",
+      "geometry": "5401dfd8043aefb5"
+    },
+    {
+      "id": "robocasa_cup_cup_4",
+      "source": "robocasa",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 0.47,
+        "max_x_drift": 0.0013,
+        "min_z": 0.2922,
+        "max_z": 0.2932,
+        "y_advance": 0.2945,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "scene_datasets/robocasa_dataset/assets/objects/objaverse/cup/cup_4/visual/model_normalized_0.obj",
+      "collision_file_rel": "processed/hulls/robocasa_cup_cup_4.ply",
+      "geometry": "53601991a143a113"
+    },
+    {
+      "id": "robocasa_cup_cup_5",
+      "source": "robocasa",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 0.69,
+        "max_x_drift": 0.0002,
+        "min_z": 0.285,
+        "max_z": 0.286,
+        "y_advance": 0.2911,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "scene_datasets/robocasa_dataset/assets/objects/objaverse/cup/cup_5/visual/model_normalized_0.obj",
+      "collision_file_rel": "processed/hulls/robocasa_cup_cup_5.ply",
+      "geometry": "10aa83869efddb8c"
+    },
+    {
+      "id": "robocasa_cupcake_cupcake_14",
+      "source": "robocasa",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 0.46,
+        "max_x_drift": 0.0017,
+        "min_z": 0.2978,
+        "max_z": 0.2988,
+        "y_advance": 0.2986,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "scene_datasets/robocasa_dataset/assets/objects/objaverse/cupcake/cupcake_14/visual/model_normalized_0.obj",
+      "collision_file_rel": "processed/hulls/robocasa_cupcake_cupcake_14.ply",
+      "geometry": "97b596b246f0271f"
+    },
+    {
+      "id": "robocasa_cupcake_cupcake_15",
+      "source": "robocasa",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 0.24,
+        "max_x_drift": 0.0004,
+        "min_z": 0.2845,
+        "max_z": 0.2855,
+        "y_advance": 0.2949,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "scene_datasets/robocasa_dataset/assets/objects/objaverse/cupcake/cupcake_15/visual/model_normalized_0.obj",
+      "collision_file_rel": "processed/hulls/robocasa_cupcake_cupcake_15.ply",
+      "geometry": "57eb3d06f9fb70f5"
+    },
+    {
+      "id": "robocasa_cupcake_cupcake_2",
+      "source": "robocasa",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 0.41,
+        "max_x_drift": 0.0004,
+        "min_z": 0.2885,
+        "max_z": 0.2895,
+        "y_advance": 0.2972,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "scene_datasets/robocasa_dataset/assets/objects/objaverse/cupcake/cupcake_2/visual/model_normalized_0.obj",
+      "collision_file_rel": "processed/hulls/robocasa_cupcake_cupcake_2.ply",
+      "geometry": "44fea0e070ea186e"
+    },
+    {
+      "id": "robocasa_cupcake_cupcake_6",
+      "source": "robocasa",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 0.41,
+        "max_x_drift": 0.0002,
+        "min_z": 0.2877,
+        "max_z": 0.2888,
+        "y_advance": 0.2914,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "scene_datasets/robocasa_dataset/assets/objects/objaverse/cupcake/cupcake_6/visual/model_normalized_0.obj",
+      "collision_file_rel": "processed/hulls/robocasa_cupcake_cupcake_6.ply",
+      "geometry": "d567aa80ae23f80d"
+    },
+    {
+      "id": "robocasa_cupcake_cupcake_9",
+      "source": "robocasa",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 0.08,
+        "max_x_drift": 0.0008,
+        "min_z": 0.2865,
+        "max_z": 0.2875,
+        "y_advance": 0.2921,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "scene_datasets/robocasa_dataset/assets/objects/objaverse/cupcake/cupcake_9/visual/model_normalized_0.obj",
+      "collision_file_rel": "processed/hulls/robocasa_cupcake_cupcake_9.ply",
+      "geometry": "86124d6e4852afa8"
+    },
+    {
+      "id": "robocasa_egg_egg_6",
+      "source": "robocasa",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 0.46,
+        "max_x_drift": 0.0022,
+        "min_z": 0.2792,
+        "max_z": 0.281,
+        "y_advance": 0.28,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "scene_datasets/robocasa_dataset/assets/objects/objaverse/egg/egg_6/visual/model_normalized_0.obj",
+      "collision_file_rel": "processed/hulls/robocasa_egg_egg_6.ply",
+      "geometry": "b05d6d6427779fc6"
+    },
+    {
+      "id": "robocasa_egg_egg_8",
+      "source": "robocasa",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "reject",
+      "reason": "tipped over (tilt 47 deg > 45)",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": false
+      },
+      "metrics": {
+        "max_tilt_deg": 46.66,
+        "max_x_drift": 0.0166,
+        "min_z": 0.2886,
+        "max_z": 0.2924,
+        "y_advance": 0.2777,
+        "expected_advance": 0.255,
+        "finite": true
+      },
+      "visual_file_rel": "scene_datasets/robocasa_dataset/assets/objects/objaverse/egg/egg_8/visual/model_normalized_0.obj",
+      "collision_file_rel": "processed/hulls/robocasa_egg_egg_8.ply",
+      "geometry": "852c7894c9dbbf73"
+    },
+    {
+      "id": "robocasa_garlic_garlic_2",
+      "source": "robocasa",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 0.74,
+        "max_x_drift": 0.0018,
+        "min_z": 0.2849,
+        "max_z": 0.2861,
+        "y_advance": 0.2892,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "scene_datasets/robocasa_dataset/assets/objects/objaverse/garlic/garlic_2/visual/model_normalized_0.obj",
+      "collision_file_rel": "processed/hulls/robocasa_garlic_garlic_2.ply",
+      "geometry": "8c2fa8714d8ecf76"
+    },
+    {
+      "id": "robocasa_jam_jam_0",
+      "source": "robocasa",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 0.48,
+        "max_x_drift": 0.0005,
+        "min_z": 0.2786,
+        "max_z": 0.2796,
+        "y_advance": 0.2943,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "scene_datasets/robocasa_dataset/assets/objects/objaverse/jam/jam_0/visual/model_normalized_0.obj",
+      "collision_file_rel": "processed/hulls/robocasa_jam_jam_0.ply",
+      "geometry": "2b8003dde1b0cc2a"
+    },
+    {
+      "id": "robocasa_jam_jam_1",
+      "source": "robocasa",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 0.27,
+        "max_x_drift": 0.0004,
+        "min_z": 0.2918,
+        "max_z": 0.2928,
+        "y_advance": 0.2916,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "scene_datasets/robocasa_dataset/assets/objects/objaverse/jam/jam_1/visual/model_normalized_0.obj",
+      "collision_file_rel": "processed/hulls/robocasa_jam_jam_1.ply",
+      "geometry": "1ced3c0a7276802e"
+    },
+    {
+      "id": "robocasa_jam_jam_2",
+      "source": "robocasa",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 0.48,
+        "max_x_drift": 0.0005,
+        "min_z": 0.2786,
+        "max_z": 0.2796,
+        "y_advance": 0.2943,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "scene_datasets/robocasa_dataset/assets/objects/objaverse/jam/jam_2/visual/model_normalized_0.obj",
+      "collision_file_rel": "processed/hulls/robocasa_jam_jam_2.ply",
+      "geometry": "2b8003dde1b0cc2a"
+    },
+    {
+      "id": "robocasa_jam_jam_3",
+      "source": "robocasa",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 0.48,
+        "max_x_drift": 0.0005,
+        "min_z": 0.2786,
+        "max_z": 0.2796,
+        "y_advance": 0.2943,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "scene_datasets/robocasa_dataset/assets/objects/objaverse/jam/jam_3/visual/model_normalized_0.obj",
+      "collision_file_rel": "processed/hulls/robocasa_jam_jam_3.ply",
+      "geometry": "2b8003dde1b0cc2a"
+    },
+    {
+      "id": "robocasa_jam_jam_4",
+      "source": "robocasa",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 0.48,
+        "max_x_drift": 0.0005,
+        "min_z": 0.2786,
+        "max_z": 0.2796,
+        "y_advance": 0.2943,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "scene_datasets/robocasa_dataset/assets/objects/objaverse/jam/jam_4/visual/model_normalized_0.obj",
+      "collision_file_rel": "processed/hulls/robocasa_jam_jam_4.ply",
+      "geometry": "2b8003dde1b0cc2a"
+    },
+    {
+      "id": "robocasa_jam_jam_5",
+      "source": "robocasa",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 0.27,
+        "max_x_drift": 0.0006,
+        "min_z": 0.2874,
+        "max_z": 0.2889,
+        "y_advance": 0.2909,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "scene_datasets/robocasa_dataset/assets/objects/objaverse/jam/jam_5/visual/model_normalized_0.obj",
+      "collision_file_rel": "processed/hulls/robocasa_jam_jam_5.ply",
+      "geometry": "aa2f03ba1256b7e1"
+    },
+    {
+      "id": "robocasa_jam_jam_6",
+      "source": "robocasa",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 0.27,
+        "max_x_drift": 0.0004,
+        "min_z": 0.2918,
+        "max_z": 0.2928,
+        "y_advance": 0.2916,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "scene_datasets/robocasa_dataset/assets/objects/objaverse/jam/jam_6/visual/model_normalized_0.obj",
+      "collision_file_rel": "processed/hulls/robocasa_jam_jam_6.ply",
+      "geometry": "1ced3c0a7276802e"
+    },
+    {
+      "id": "robocasa_jug_jug_1",
+      "source": "robocasa",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 0.46,
+        "max_x_drift": 0.0017,
+        "min_z": 0.2803,
+        "max_z": 0.2815,
+        "y_advance": 0.2944,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "scene_datasets/robocasa_dataset/assets/objects/objaverse/jug/jug_1/visual/model_normalized_0.obj",
+      "collision_file_rel": "processed/hulls/robocasa_jug_jug_1.ply",
+      "geometry": "2fff43006e3982a0"
+    },
+    {
+      "id": "robocasa_jug_jug_5",
+      "source": "robocasa",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 0.58,
+        "max_x_drift": 0.0009,
+        "min_z": 0.2966,
+        "max_z": 0.2979,
+        "y_advance": 0.2936,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "scene_datasets/robocasa_dataset/assets/objects/objaverse/jug/jug_5/visual/model_normalized_0.obj",
+      "collision_file_rel": "processed/hulls/robocasa_jug_jug_5.ply",
+      "geometry": "fb9efb7f8d86a07f"
+    },
+    {
+      "id": "robocasa_jug_jug_6",
+      "source": "robocasa",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 0.32,
+        "max_x_drift": 0.0012,
+        "min_z": 0.2916,
+        "max_z": 0.2926,
+        "y_advance": 0.2951,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "scene_datasets/robocasa_dataset/assets/objects/objaverse/jug/jug_6/visual/model_normalized_0.obj",
+      "collision_file_rel": "processed/hulls/robocasa_jug_jug_6.ply",
+      "geometry": "12da30f8647daa59"
+    },
+    {
+      "id": "robocasa_kettle_kettle_10",
+      "source": "robocasa",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 0.3,
+        "max_x_drift": 0.002,
+        "min_z": 0.2882,
+        "max_z": 0.2892,
+        "y_advance": 0.294,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "scene_datasets/robocasa_dataset/assets/objects/objaverse/kettle/kettle_10/visual/model_normalized_0.obj",
+      "collision_file_rel": "processed/hulls/robocasa_kettle_kettle_10.ply",
+      "geometry": "edc086bbed80cd97"
+    },
+    {
+      "id": "robocasa_kettle_kettle_11",
+      "source": "robocasa",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 1.34,
+        "max_x_drift": 0.0014,
+        "min_z": 0.2778,
+        "max_z": 0.2793,
+        "y_advance": 0.2919,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "scene_datasets/robocasa_dataset/assets/objects/objaverse/kettle/kettle_11/visual/model_normalized_0.obj",
+      "collision_file_rel": "processed/hulls/robocasa_kettle_kettle_11.ply",
+      "geometry": "12f5653e6d504da8"
+    },
+    {
+      "id": "robocasa_kettle_kettle_12",
+      "source": "robocasa",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 0.38,
+        "max_x_drift": 0.0018,
+        "min_z": 0.2948,
+        "max_z": 0.296,
+        "y_advance": 0.2879,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "scene_datasets/robocasa_dataset/assets/objects/objaverse/kettle/kettle_12/visual/model_normalized_0.obj",
+      "collision_file_rel": "processed/hulls/robocasa_kettle_kettle_12.ply",
+      "geometry": "9a6204fccf6797ad"
+    },
+    {
+      "id": "robocasa_kettle_kettle_13",
+      "source": "robocasa",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 0.15,
+        "max_x_drift": 0.0021,
+        "min_z": 0.2928,
+        "max_z": 0.2939,
+        "y_advance": 0.2998,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "scene_datasets/robocasa_dataset/assets/objects/objaverse/kettle/kettle_13/visual/model_normalized_0.obj",
+      "collision_file_rel": "processed/hulls/robocasa_kettle_kettle_13.ply",
+      "geometry": "f5dfe4df14a41d6f"
+    },
+    {
+      "id": "robocasa_kettle_kettle_14",
+      "source": "robocasa",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 0.17,
+        "max_x_drift": 0.0001,
+        "min_z": 0.2788,
+        "max_z": 0.2799,
+        "y_advance": 0.2915,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "scene_datasets/robocasa_dataset/assets/objects/objaverse/kettle/kettle_14/visual/model_normalized_0.obj",
+      "collision_file_rel": "processed/hulls/robocasa_kettle_kettle_14.ply",
+      "geometry": "e4a46a2386431801"
+    },
+    {
+      "id": "robocasa_kettle_kettle_18",
+      "source": "robocasa",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 0.96,
+        "max_x_drift": 0.0009,
+        "min_z": 0.2984,
+        "max_z": 0.2997,
+        "y_advance": 0.2928,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "scene_datasets/robocasa_dataset/assets/objects/objaverse/kettle/kettle_18/visual/model_normalized_0.obj",
+      "collision_file_rel": "processed/hulls/robocasa_kettle_kettle_18.ply",
+      "geometry": "8bb4a51c7671f2ba"
+    },
+    {
+      "id": "robocasa_kettle_kettle_2",
+      "source": "robocasa",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 0.02,
+        "max_x_drift": 0.0045,
+        "min_z": 0.2899,
+        "max_z": 0.2909,
+        "y_advance": 0.2949,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "scene_datasets/robocasa_dataset/assets/objects/objaverse/kettle/kettle_2/visual/model_normalized_0.obj",
+      "collision_file_rel": "processed/hulls/robocasa_kettle_kettle_2.ply",
+      "geometry": "aa848c60173cf4c7"
+    },
+    {
+      "id": "robocasa_kettle_kettle_21",
+      "source": "robocasa",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 0.63,
+        "max_x_drift": 0.0004,
+        "min_z": 0.2886,
+        "max_z": 0.2899,
+        "y_advance": 0.2912,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "scene_datasets/robocasa_dataset/assets/objects/objaverse/kettle/kettle_21/visual/model_normalized_0.obj",
+      "collision_file_rel": "processed/hulls/robocasa_kettle_kettle_21.ply",
+      "geometry": "a057bf5702c8cdf0"
+    },
+    {
+      "id": "robocasa_kettle_kettle_24",
+      "source": "robocasa",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 0.92,
+        "max_x_drift": 0.0035,
+        "min_z": 0.2931,
+        "max_z": 0.2947,
+        "y_advance": 0.2596,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "scene_datasets/robocasa_dataset/assets/objects/objaverse/kettle/kettle_24/visual/model_normalized_0.obj",
+      "collision_file_rel": "processed/hulls/robocasa_kettle_kettle_24.ply",
+      "geometry": "2c21e217acfe6748"
+    },
+    {
+      "id": "robocasa_kettle_kettle_27",
+      "source": "robocasa",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 6.1,
+        "max_x_drift": 0.0087,
+        "min_z": 0.2838,
+        "max_z": 0.2862,
+        "y_advance": 0.2919,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "scene_datasets/robocasa_dataset/assets/objects/objaverse/kettle/kettle_27/visual/model_normalized_0.obj",
+      "collision_file_rel": "processed/hulls/robocasa_kettle_kettle_27.ply",
+      "geometry": "858f733bfe7d603a"
+    },
+    {
+      "id": "robocasa_kettle_kettle_9",
+      "source": "robocasa",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 0.47,
+        "max_x_drift": 0.0016,
+        "min_z": 0.2885,
+        "max_z": 0.2895,
+        "y_advance": 0.2952,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "scene_datasets/robocasa_dataset/assets/objects/objaverse/kettle/kettle_9/visual/model_normalized_0.obj",
+      "collision_file_rel": "processed/hulls/robocasa_kettle_kettle_9.ply",
+      "geometry": "b7423c167c1162b9"
+    },
+    {
+      "id": "robocasa_kiwi_kiwi_0",
+      "source": "robocasa",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 5.64,
+        "max_x_drift": 0.0028,
+        "min_z": 0.2774,
+        "max_z": 0.2792,
+        "y_advance": 0.2887,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "scene_datasets/robocasa_dataset/assets/objects/objaverse/kiwi/kiwi_0/visual/model_normalized_0.obj",
+      "collision_file_rel": "processed/hulls/robocasa_kiwi_kiwi_0.ply",
+      "geometry": "6482bf869e134d20"
+    },
+    {
+      "id": "robocasa_kiwi_kiwi_1",
+      "source": "robocasa",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 15.02,
+        "max_x_drift": 0.0029,
+        "min_z": 0.2713,
+        "max_z": 0.273,
+        "y_advance": 0.2925,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "scene_datasets/robocasa_dataset/assets/objects/objaverse/kiwi/kiwi_1/visual/model_normalized_0.obj",
+      "collision_file_rel": "processed/hulls/robocasa_kiwi_kiwi_1.ply",
+      "geometry": "d4cbedbf63c295b2"
+    },
+    {
+      "id": "robocasa_kiwi_kiwi_4",
+      "source": "robocasa",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 4.46,
+        "max_x_drift": 0.0026,
+        "min_z": 0.2794,
+        "max_z": 0.2818,
+        "y_advance": 0.2925,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "scene_datasets/robocasa_dataset/assets/objects/objaverse/kiwi/kiwi_4/visual/model_normalized_0.obj",
+      "collision_file_rel": "processed/hulls/robocasa_kiwi_kiwi_4.ply",
+      "geometry": "37bb626e8908c68a"
+    },
+    {
+      "id": "robocasa_kiwi_kiwi_5",
+      "source": "robocasa",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 8.76,
+        "max_x_drift": 0.0031,
+        "min_z": 0.2767,
+        "max_z": 0.2788,
+        "y_advance": 0.2965,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "scene_datasets/robocasa_dataset/assets/objects/objaverse/kiwi/kiwi_5/visual/model_normalized_0.obj",
+      "collision_file_rel": "processed/hulls/robocasa_kiwi_kiwi_5.ply",
+      "geometry": "d19c4c5d41791f05"
+    },
+    {
+      "id": "robocasa_kiwi_kiwi_6",
+      "source": "robocasa",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 12.09,
+        "max_x_drift": 0.0024,
+        "min_z": 0.2749,
+        "max_z": 0.2765,
+        "y_advance": 0.2942,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "scene_datasets/robocasa_dataset/assets/objects/objaverse/kiwi/kiwi_6/visual/model_normalized_0.obj",
+      "collision_file_rel": "processed/hulls/robocasa_kiwi_kiwi_6.ply",
+      "geometry": "8d6fcc29b8a4e500"
+    },
+    {
+      "id": "robocasa_kiwi_kiwi_7",
+      "source": "robocasa",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 19.16,
+        "max_x_drift": 0.0077,
+        "min_z": 0.2908,
+        "max_z": 0.2942,
+        "y_advance": 0.3032,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "scene_datasets/robocasa_dataset/assets/objects/objaverse/kiwi/kiwi_7/visual/model_normalized_0.obj",
+      "collision_file_rel": "processed/hulls/robocasa_kiwi_kiwi_7.ply",
+      "geometry": "bab241327948fc75"
+    },
+    {
+      "id": "robocasa_lemon_lemon_1",
+      "source": "robocasa",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 0.65,
+        "max_x_drift": 0.0011,
+        "min_z": 0.2827,
+        "max_z": 0.2845,
+        "y_advance": 0.2989,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "scene_datasets/robocasa_dataset/assets/objects/objaverse/lemon/lemon_1/visual/model_normalized_0.obj",
+      "collision_file_rel": "processed/hulls/robocasa_lemon_lemon_1.ply",
+      "geometry": "1207bdcba071f6f1"
+    },
+    {
+      "id": "robocasa_lemon_lemon_17",
+      "source": "robocasa",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 0.61,
+        "max_x_drift": 0.0031,
+        "min_z": 0.2777,
+        "max_z": 0.2795,
+        "y_advance": 0.2917,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "scene_datasets/robocasa_dataset/assets/objects/objaverse/lemon/lemon_17/visual/model_normalized_0.obj",
+      "collision_file_rel": "processed/hulls/robocasa_lemon_lemon_17.ply",
+      "geometry": "75722ef0d6a38c55"
+    },
+    {
+      "id": "robocasa_lemon_lemon_2",
+      "source": "robocasa",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 0.69,
+        "max_x_drift": 0.0028,
+        "min_z": 0.2787,
+        "max_z": 0.2804,
+        "y_advance": 0.2872,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "scene_datasets/robocasa_dataset/assets/objects/objaverse/lemon/lemon_2/visual/model_normalized_0.obj",
+      "collision_file_rel": "processed/hulls/robocasa_lemon_lemon_2.ply",
+      "geometry": "b38372b1c6b2fdf8"
+    },
+    {
+      "id": "robocasa_lime_lime_0",
+      "source": "robocasa",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 19.67,
+        "max_x_drift": 0.0046,
+        "min_z": 0.2813,
+        "max_z": 0.2837,
+        "y_advance": 0.3021,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "scene_datasets/robocasa_dataset/assets/objects/objaverse/lime/lime_0/visual/model_normalized_0.obj",
+      "collision_file_rel": "processed/hulls/robocasa_lime_lime_0.ply",
+      "geometry": "210f16f0e661eee9"
+    },
+    {
+      "id": "robocasa_lime_lime_1",
+      "source": "robocasa",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 4.71,
+        "max_x_drift": 0.0045,
+        "min_z": 0.2862,
+        "max_z": 0.2885,
+        "y_advance": 0.2833,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "scene_datasets/robocasa_dataset/assets/objects/objaverse/lime/lime_1/visual/model_normalized_0.obj",
+      "collision_file_rel": "processed/hulls/robocasa_lime_lime_1.ply",
+      "geometry": "98b1e64742913a46"
+    },
+    {
+      "id": "robocasa_lime_lime_3",
+      "source": "robocasa",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 27.65,
+        "max_x_drift": 0.0024,
+        "min_z": 0.2836,
+        "max_z": 0.2855,
+        "y_advance": 0.3018,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "scene_datasets/robocasa_dataset/assets/objects/objaverse/lime/lime_3/visual/model_normalized_0.obj",
+      "collision_file_rel": "processed/hulls/robocasa_lime_lime_3.ply",
+      "geometry": "3d8435db7a2fb168"
+    },
+    {
+      "id": "robocasa_mango_mango_12",
+      "source": "robocasa",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 28.55,
+        "max_x_drift": 0.0065,
+        "min_z": 0.2696,
+        "max_z": 0.2747,
+        "y_advance": 0.2996,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "scene_datasets/robocasa_dataset/assets/objects/objaverse/mango/mango_12/visual/model_normalized_0.obj",
+      "collision_file_rel": "processed/hulls/robocasa_mango_mango_12.ply",
+      "geometry": "37e703d357345ad9"
+    },
+    {
+      "id": "robocasa_mango_mango_13",
+      "source": "robocasa",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 2.75,
+        "max_x_drift": 0.0014,
+        "min_z": 0.2807,
+        "max_z": 0.2824,
+        "y_advance": 0.2917,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "scene_datasets/robocasa_dataset/assets/objects/objaverse/mango/mango_13/visual/model_normalized_0.obj",
+      "collision_file_rel": "processed/hulls/robocasa_mango_mango_13.ply",
+      "geometry": "0bb6e0b14c427494"
+    },
+    {
+      "id": "robocasa_mango_mango_15",
+      "source": "robocasa",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 39.65,
+        "max_x_drift": 0.0132,
+        "min_z": 0.2644,
+        "max_z": 0.272,
+        "y_advance": 0.3116,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "scene_datasets/robocasa_dataset/assets/objects/objaverse/mango/mango_15/visual/model_normalized_0.obj",
+      "collision_file_rel": "processed/hulls/robocasa_mango_mango_15.ply",
+      "geometry": "aed864d14ee7aca6"
+    },
+    {
+      "id": "robocasa_mango_mango_19",
+      "source": "robocasa",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 16.2,
+        "max_x_drift": 0.0106,
+        "min_z": 0.2783,
+        "max_z": 0.2813,
+        "y_advance": 0.2966,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "scene_datasets/robocasa_dataset/assets/objects/objaverse/mango/mango_19/visual/model_normalized_0.obj",
+      "collision_file_rel": "processed/hulls/robocasa_mango_mango_19.ply",
+      "geometry": "0aa45f8b36914f39"
+    },
+    {
+      "id": "robocasa_mug_mug_12",
+      "source": "robocasa",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 0.52,
+        "max_x_drift": 0.0015,
+        "min_z": 0.269,
+        "max_z": 0.2701,
+        "y_advance": 0.2942,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "scene_datasets/robocasa_dataset/assets/objects/objaverse/mug/mug_12/visual/model_normalized_0.obj",
+      "collision_file_rel": "processed/hulls/robocasa_mug_mug_12.ply",
+      "geometry": "89791e3f9f999f54"
+    },
+    {
+      "id": "robocasa_mug_mug_13",
+      "source": "robocasa",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 0.42,
+        "max_x_drift": 0.0024,
+        "min_z": 0.2831,
+        "max_z": 0.2842,
+        "y_advance": 0.2906,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "scene_datasets/robocasa_dataset/assets/objects/objaverse/mug/mug_13/visual/model_normalized_0.obj",
+      "collision_file_rel": "processed/hulls/robocasa_mug_mug_13.ply",
+      "geometry": "e9ad3bde330e48ab"
+    },
+    {
+      "id": "robocasa_mug_mug_14",
+      "source": "robocasa",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 0.1,
+        "max_x_drift": 0.0005,
+        "min_z": 0.2832,
+        "max_z": 0.2873,
+        "y_advance": 0.2938,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "scene_datasets/robocasa_dataset/assets/objects/objaverse/mug/mug_14/visual/model_normalized_0.obj",
+      "collision_file_rel": "processed/hulls/robocasa_mug_mug_14.ply",
+      "geometry": "1617683866dbb44b"
+    },
+    {
+      "id": "robocasa_mug_mug_16",
+      "source": "robocasa",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 0.05,
+        "max_x_drift": 0.0007,
+        "min_z": 0.2845,
+        "max_z": 0.2855,
+        "y_advance": 0.2914,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "scene_datasets/robocasa_dataset/assets/objects/objaverse/mug/mug_16/visual/model_normalized_0.obj",
+      "collision_file_rel": "processed/hulls/robocasa_mug_mug_16.ply",
+      "geometry": "91909a13732d6676"
+    },
+    {
+      "id": "robocasa_mug_mug_17",
+      "source": "robocasa",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 0.71,
+        "max_x_drift": 0.0002,
+        "min_z": 0.2962,
+        "max_z": 0.2977,
+        "y_advance": 0.2901,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "scene_datasets/robocasa_dataset/assets/objects/objaverse/mug/mug_17/visual/model_normalized_0.obj",
+      "collision_file_rel": "processed/hulls/robocasa_mug_mug_17.ply",
+      "geometry": "cf14dd67e36b5043"
+    },
+    {
+      "id": "robocasa_mug_mug_18",
+      "source": "robocasa",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 0.35,
+        "max_x_drift": 0.0006,
+        "min_z": 0.2948,
+        "max_z": 0.2983,
+        "y_advance": 0.2896,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "scene_datasets/robocasa_dataset/assets/objects/objaverse/mug/mug_18/visual/model_normalized_0.obj",
+      "collision_file_rel": "processed/hulls/robocasa_mug_mug_18.ply",
+      "geometry": "3a003dda9e92740c"
+    },
+    {
+      "id": "robocasa_mug_mug_3",
+      "source": "robocasa",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 3.19,
+        "max_x_drift": 0.0043,
+        "min_z": 0.2744,
+        "max_z": 0.2755,
+        "y_advance": 0.2822,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "scene_datasets/robocasa_dataset/assets/objects/objaverse/mug/mug_3/visual/model_normalized_0.obj",
+      "collision_file_rel": "processed/hulls/robocasa_mug_mug_3.ply",
+      "geometry": "9fa467058728d55f"
+    },
+    {
+      "id": "robocasa_mug_mug_4",
+      "source": "robocasa",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 0.77,
+        "max_x_drift": 0.0028,
+        "min_z": 0.2815,
+        "max_z": 0.2826,
+        "y_advance": 0.299,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "scene_datasets/robocasa_dataset/assets/objects/objaverse/mug/mug_4/visual/model_normalized_0.obj",
+      "collision_file_rel": "processed/hulls/robocasa_mug_mug_4.ply",
+      "geometry": "0a25053c9fe5ea36"
+    },
+    {
+      "id": "robocasa_mug_mug_5",
+      "source": "robocasa",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 1.52,
+        "max_x_drift": 0.002,
+        "min_z": 0.2797,
+        "max_z": 0.2808,
+        "y_advance": 0.2907,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "scene_datasets/robocasa_dataset/assets/objects/objaverse/mug/mug_5/visual/model_normalized_0.obj",
+      "collision_file_rel": "processed/hulls/robocasa_mug_mug_5.ply",
+      "geometry": "9bd21838ccdaeed7"
+    },
+    {
+      "id": "robocasa_mug_mug_7",
+      "source": "robocasa",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 0.34,
+        "max_x_drift": 0.0002,
+        "min_z": 0.2682,
+        "max_z": 0.2693,
+        "y_advance": 0.2928,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "scene_datasets/robocasa_dataset/assets/objects/objaverse/mug/mug_7/visual/model_normalized_0.obj",
+      "collision_file_rel": "processed/hulls/robocasa_mug_mug_7.ply",
+      "geometry": "13034dad733d41c3"
+    },
+    {
+      "id": "robocasa_mug_mug_8",
+      "source": "robocasa",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 0.92,
+        "max_x_drift": 0.0028,
+        "min_z": 0.2817,
+        "max_z": 0.2828,
+        "y_advance": 0.2927,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "scene_datasets/robocasa_dataset/assets/objects/objaverse/mug/mug_8/visual/model_normalized_0.obj",
+      "collision_file_rel": "processed/hulls/robocasa_mug_mug_8.ply",
+      "geometry": "6545a954c0f403a4"
+    },
+    {
+      "id": "robocasa_mushroom_mushroom_1",
+      "source": "robocasa",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 9.11,
+        "max_x_drift": 0.0039,
+        "min_z": 0.2751,
+        "max_z": 0.2776,
+        "y_advance": 0.2917,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "scene_datasets/robocasa_dataset/assets/objects/objaverse/mushroom/mushroom_1/visual/model_normalized_0.obj",
+      "collision_file_rel": "processed/hulls/robocasa_mushroom_mushroom_1.ply",
+      "geometry": "8897dc9a81f56100"
+    },
+    {
+      "id": "robocasa_mushroom_mushroom_13",
+      "source": "robocasa",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 26.01,
+        "max_x_drift": 0.0026,
+        "min_z": 0.271,
+        "max_z": 0.2787,
+        "y_advance": 0.2844,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "scene_datasets/robocasa_dataset/assets/objects/objaverse/mushroom/mushroom_13/visual/model_normalized_0.obj",
+      "collision_file_rel": "processed/hulls/robocasa_mushroom_mushroom_13.ply",
+      "geometry": "3a50319555e5d495"
+    },
+    {
+      "id": "robocasa_mushroom_mushroom_3",
+      "source": "robocasa",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 23.81,
+        "max_x_drift": 0.0037,
+        "min_z": 0.2683,
+        "max_z": 0.2866,
+        "y_advance": 0.2981,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "scene_datasets/robocasa_dataset/assets/objects/objaverse/mushroom/mushroom_3/visual/model_normalized_0.obj",
+      "collision_file_rel": "processed/hulls/robocasa_mushroom_mushroom_3.ply",
+      "geometry": "b8eef2b0b3cd059b"
+    },
+    {
+      "id": "robocasa_onion_onion_4",
+      "source": "robocasa",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 39.74,
+        "max_x_drift": 0.0073,
+        "min_z": 0.2837,
+        "max_z": 0.2882,
+        "y_advance": 0.3144,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "scene_datasets/robocasa_dataset/assets/objects/objaverse/onion/onion_4/visual/model_normalized_0.obj",
+      "collision_file_rel": "processed/hulls/robocasa_onion_onion_4.ply",
+      "geometry": "55174fc717f9b0a6"
+    },
+    {
+      "id": "robocasa_onion_onion_7",
+      "source": "robocasa",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 12.12,
+        "max_x_drift": 0.0094,
+        "min_z": 0.284,
+        "max_z": 0.2871,
+        "y_advance": 0.2955,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "scene_datasets/robocasa_dataset/assets/objects/objaverse/onion/onion_7/visual/model_normalized_0.obj",
+      "collision_file_rel": "processed/hulls/robocasa_onion_onion_7.ply",
+      "geometry": "d268b8a25d305621"
+    },
+    {
+      "id": "robocasa_onion_onion_9",
+      "source": "robocasa",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 26.74,
+        "max_x_drift": 0.0118,
+        "min_z": 0.2878,
+        "max_z": 0.2937,
+        "y_advance": 0.3181,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "scene_datasets/robocasa_dataset/assets/objects/objaverse/onion/onion_9/visual/model_normalized_0.obj",
+      "collision_file_rel": "processed/hulls/robocasa_onion_onion_9.ply",
+      "geometry": "436d6e5e5c4b9b16"
+    },
+    {
+      "id": "robocasa_orange_orange_0",
+      "source": "robocasa",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 14.76,
+        "max_x_drift": 0.0065,
+        "min_z": 0.2759,
+        "max_z": 0.2776,
+        "y_advance": 0.3018,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "scene_datasets/robocasa_dataset/assets/objects/objaverse/orange/orange_0/visual/model_normalized_0.obj",
+      "collision_file_rel": "processed/hulls/robocasa_orange_orange_0.ply",
+      "geometry": "68023174ec19c4b8"
+    },
+    {
+      "id": "robocasa_orange_orange_10",
+      "source": "robocasa",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 9.87,
+        "max_x_drift": 0.0043,
+        "min_z": 0.2809,
+        "max_z": 0.2835,
+        "y_advance": 0.3006,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "scene_datasets/robocasa_dataset/assets/objects/objaverse/orange/orange_10/visual/model_normalized_0.obj",
+      "collision_file_rel": "processed/hulls/robocasa_orange_orange_10.ply",
+      "geometry": "ac28c02992342bb8"
+    },
+    {
+      "id": "robocasa_orange_orange_13",
+      "source": "robocasa",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 24.51,
+        "max_x_drift": 0.003,
+        "min_z": 0.2814,
+        "max_z": 0.2837,
+        "y_advance": 0.3077,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "scene_datasets/robocasa_dataset/assets/objects/objaverse/orange/orange_13/visual/model_normalized_0.obj",
+      "collision_file_rel": "processed/hulls/robocasa_orange_orange_13.ply",
+      "geometry": "82daeecb44d609a4"
+    },
+    {
+      "id": "robocasa_orange_orange_2",
+      "source": "robocasa",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 26.65,
+        "max_x_drift": 0.0029,
+        "min_z": 0.2832,
+        "max_z": 0.285,
+        "y_advance": 0.3053,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "scene_datasets/robocasa_dataset/assets/objects/objaverse/orange/orange_2/visual/model_normalized_0.obj",
+      "collision_file_rel": "processed/hulls/robocasa_orange_orange_2.ply",
+      "geometry": "79be2f0c7fc2b23d"
+    },
+    {
+      "id": "robocasa_orange_orange_3",
+      "source": "robocasa",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 7.37,
+        "max_x_drift": 0.0016,
+        "min_z": 0.2844,
+        "max_z": 0.2869,
+        "y_advance": 0.2888,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "scene_datasets/robocasa_dataset/assets/objects/objaverse/orange/orange_3/visual/model_normalized_0.obj",
+      "collision_file_rel": "processed/hulls/robocasa_orange_orange_3.ply",
+      "geometry": "b5545fc86e7a2205"
+    },
+    {
+      "id": "robocasa_orange_orange_9",
+      "source": "robocasa",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 26.41,
+        "max_x_drift": 0.0055,
+        "min_z": 0.2812,
+        "max_z": 0.2896,
+        "y_advance": 0.2981,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "scene_datasets/robocasa_dataset/assets/objects/objaverse/orange/orange_9/visual/model_normalized_0.obj",
+      "collision_file_rel": "processed/hulls/robocasa_orange_orange_9.ply",
+      "geometry": "105a9b75b9df29c7"
+    },
+    {
+      "id": "robocasa_peach_peach_1",
+      "source": "robocasa",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 2.96,
+        "max_x_drift": 0.0013,
+        "min_z": 0.2807,
+        "max_z": 0.2829,
+        "y_advance": 0.2929,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "scene_datasets/robocasa_dataset/assets/objects/objaverse/peach/peach_1/visual/model_normalized_0.obj",
+      "collision_file_rel": "processed/hulls/robocasa_peach_peach_1.ply",
+      "geometry": "18aea80b806eac09"
+    },
+    {
+      "id": "robocasa_peach_peach_2",
+      "source": "robocasa",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 5.57,
+        "max_x_drift": 0.0026,
+        "min_z": 0.2844,
+        "max_z": 0.2861,
+        "y_advance": 0.2931,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "scene_datasets/robocasa_dataset/assets/objects/objaverse/peach/peach_2/visual/model_normalized_0.obj",
+      "collision_file_rel": "processed/hulls/robocasa_peach_peach_2.ply",
+      "geometry": "7cc5932a2eadd0bc"
+    },
+    {
+      "id": "robocasa_peach_peach_3",
+      "source": "robocasa",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 0.62,
+        "max_x_drift": 0.0006,
+        "min_z": 0.2826,
+        "max_z": 0.2843,
+        "y_advance": 0.291,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "scene_datasets/robocasa_dataset/assets/objects/objaverse/peach/peach_3/visual/model_normalized_0.obj",
+      "collision_file_rel": "processed/hulls/robocasa_peach_peach_3.ply",
+      "geometry": "a2966c0c9abe6605"
+    },
+    {
+      "id": "robocasa_peach_peach_4",
+      "source": "robocasa",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 13.05,
+        "max_x_drift": 0.003,
+        "min_z": 0.2799,
+        "max_z": 0.2826,
+        "y_advance": 0.2996,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "scene_datasets/robocasa_dataset/assets/objects/objaverse/peach/peach_4/visual/model_normalized_0.obj",
+      "collision_file_rel": "processed/hulls/robocasa_peach_peach_4.ply",
+      "geometry": "d92dae60c1d12e71"
+    },
+    {
+      "id": "robocasa_peach_peach_6",
+      "source": "robocasa",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 3.86,
+        "max_x_drift": 0.0021,
+        "min_z": 0.2808,
+        "max_z": 0.2827,
+        "y_advance": 0.292,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "scene_datasets/robocasa_dataset/assets/objects/objaverse/peach/peach_6/visual/model_normalized_0.obj",
+      "collision_file_rel": "processed/hulls/robocasa_peach_peach_6.ply",
+      "geometry": "9d80b35a23b84f08"
+    },
+    {
+      "id": "robocasa_pear_pear_3",
+      "source": "robocasa",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 3.79,
+        "max_x_drift": 0.0031,
+        "min_z": 0.2933,
+        "max_z": 0.2955,
+        "y_advance": 0.2921,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "scene_datasets/robocasa_dataset/assets/objects/objaverse/pear/pear_3/visual/model_normalized_0.obj",
+      "collision_file_rel": "processed/hulls/robocasa_pear_pear_3.ply",
+      "geometry": "e716818401480f31"
+    },
+    {
+      "id": "robocasa_pear_pear_5",
+      "source": "robocasa",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 12.54,
+        "max_x_drift": 0.0054,
+        "min_z": 0.2945,
+        "max_z": 0.2969,
+        "y_advance": 0.3006,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "scene_datasets/robocasa_dataset/assets/objects/objaverse/pear/pear_5/visual/model_normalized_0.obj",
+      "collision_file_rel": "processed/hulls/robocasa_pear_pear_5.ply",
+      "geometry": "6e4b78252a286207"
+    },
+    {
+      "id": "robocasa_pear_pear_6",
+      "source": "robocasa",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 0.78,
+        "max_x_drift": 0.0012,
+        "min_z": 0.298,
+        "max_z": 0.2996,
+        "y_advance": 0.2906,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "scene_datasets/robocasa_dataset/assets/objects/objaverse/pear/pear_6/visual/model_normalized_0.obj",
+      "collision_file_rel": "processed/hulls/robocasa_pear_pear_6.ply",
+      "geometry": "dff0064520f2daf4"
+    },
+    {
+      "id": "robocasa_potato_potato_0",
+      "source": "robocasa",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 4.63,
+        "max_x_drift": 0.0017,
+        "min_z": 0.2808,
+        "max_z": 0.2829,
+        "y_advance": 0.2897,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "scene_datasets/robocasa_dataset/assets/objects/objaverse/potato/potato_0/visual/model_normalized_0.obj",
+      "collision_file_rel": "processed/hulls/robocasa_potato_potato_0.ply",
+      "geometry": "9e0e1874d6fc6258"
+    },
+    {
+      "id": "robocasa_potato_potato_10",
+      "source": "robocasa",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 5.27,
+        "max_x_drift": 0.0018,
+        "min_z": 0.2736,
+        "max_z": 0.2754,
+        "y_advance": 0.2922,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "scene_datasets/robocasa_dataset/assets/objects/objaverse/potato/potato_10/visual/model_normalized_0.obj",
+      "collision_file_rel": "processed/hulls/robocasa_potato_potato_10.ply",
+      "geometry": "98ef752250b6adda"
+    },
+    {
+      "id": "robocasa_potato_potato_11",
+      "source": "robocasa",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 5.4,
+        "max_x_drift": 0.0101,
+        "min_z": 0.287,
+        "max_z": 0.2892,
+        "y_advance": 0.2964,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "scene_datasets/robocasa_dataset/assets/objects/objaverse/potato/potato_11/visual/model_normalized_0.obj",
+      "collision_file_rel": "processed/hulls/robocasa_potato_potato_11.ply",
+      "geometry": "7c3793c1b6915712"
+    },
+    {
+      "id": "robocasa_potato_potato_14",
+      "source": "robocasa",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 2.14,
+        "max_x_drift": 0.0041,
+        "min_z": 0.2673,
+        "max_z": 0.2689,
+        "y_advance": 0.2915,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "scene_datasets/robocasa_dataset/assets/objects/objaverse/potato/potato_14/visual/model_normalized_0.obj",
+      "collision_file_rel": "processed/hulls/robocasa_potato_potato_14.ply",
+      "geometry": "4f8162207b6faf20"
+    },
+    {
+      "id": "robocasa_potato_potato_16",
+      "source": "robocasa",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 19.38,
+        "max_x_drift": 0.0057,
+        "min_z": 0.2782,
+        "max_z": 0.2805,
+        "y_advance": 0.299,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "scene_datasets/robocasa_dataset/assets/objects/objaverse/potato/potato_16/visual/model_normalized_0.obj",
+      "collision_file_rel": "processed/hulls/robocasa_potato_potato_16.ply",
+      "geometry": "5f24245a52090b18"
+    },
+    {
+      "id": "robocasa_potato_potato_19",
+      "source": "robocasa",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 0.55,
+        "max_x_drift": 0.0005,
+        "min_z": 0.2796,
+        "max_z": 0.2815,
+        "y_advance": 0.2914,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "scene_datasets/robocasa_dataset/assets/objects/objaverse/potato/potato_19/visual/model_normalized_0.obj",
+      "collision_file_rel": "processed/hulls/robocasa_potato_potato_19.ply",
+      "geometry": "ee9f0e43e1589a57"
+    },
+    {
+      "id": "robocasa_potato_potato_2",
+      "source": "robocasa",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "reject",
+      "reason": "tipped over (tilt 47 deg > 45)",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": false
+      },
+      "metrics": {
+        "max_tilt_deg": 47.22,
+        "max_x_drift": 0.0048,
+        "min_z": 0.2777,
+        "max_z": 0.2824,
+        "y_advance": 0.194,
+        "expected_advance": 0.18,
+        "finite": true
+      },
+      "visual_file_rel": "scene_datasets/robocasa_dataset/assets/objects/objaverse/potato/potato_2/visual/model_normalized_0.obj",
+      "collision_file_rel": "processed/hulls/robocasa_potato_potato_2.ply",
+      "geometry": "ae169ce235c0d49a"
+    },
+    {
+      "id": "robocasa_potato_potato_9",
+      "source": "robocasa",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 10.12,
+        "max_x_drift": 0.0048,
+        "min_z": 0.2647,
+        "max_z": 0.269,
+        "y_advance": 0.2861,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "scene_datasets/robocasa_dataset/assets/objects/objaverse/potato/potato_9/visual/model_normalized_0.obj",
+      "collision_file_rel": "processed/hulls/robocasa_potato_potato_9.ply",
+      "geometry": "38d5a9b0063121cc"
+    },
+    {
+      "id": "robocasa_squash_squash_0",
+      "source": "robocasa",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 1.2,
+        "max_x_drift": 0.0003,
+        "min_z": 0.2849,
+        "max_z": 0.2866,
+        "y_advance": 0.2934,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "scene_datasets/robocasa_dataset/assets/objects/objaverse/squash/squash_0/visual/model_normalized_0.obj",
+      "collision_file_rel": "processed/hulls/robocasa_squash_squash_0.ply",
+      "geometry": "f96070909dd7db09"
+    },
+    {
+      "id": "robocasa_squash_squash_16",
+      "source": "robocasa",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 0.1,
+        "max_x_drift": 0.0011,
+        "min_z": 0.2803,
+        "max_z": 0.282,
+        "y_advance": 0.2901,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "scene_datasets/robocasa_dataset/assets/objects/objaverse/squash/squash_16/visual/model_normalized_0.obj",
+      "collision_file_rel": "processed/hulls/robocasa_squash_squash_16.ply",
+      "geometry": "02cc0cdc516b6a42"
+    },
+    {
+      "id": "robocasa_squash_squash_3",
+      "source": "robocasa",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 8.8,
+        "max_x_drift": 0.005,
+        "min_z": 0.2939,
+        "max_z": 0.2968,
+        "y_advance": 0.2871,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "scene_datasets/robocasa_dataset/assets/objects/objaverse/squash/squash_3/visual/model_normalized_0.obj",
+      "collision_file_rel": "processed/hulls/robocasa_squash_squash_3.ply",
+      "geometry": "5028ef21acbcef6c"
+    },
+    {
+      "id": "robocasa_squash_squash_5",
+      "source": "robocasa",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 15.08,
+        "max_x_drift": 0.0052,
+        "min_z": 0.2656,
+        "max_z": 0.2723,
+        "y_advance": 0.2884,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "scene_datasets/robocasa_dataset/assets/objects/objaverse/squash/squash_5/visual/model_normalized_0.obj",
+      "collision_file_rel": "processed/hulls/robocasa_squash_squash_5.ply",
+      "geometry": "d4b598cf593693c9"
+    },
+    {
+      "id": "robocasa_tangerine_tangerine_0",
+      "source": "robocasa",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 0.86,
+        "max_x_drift": 0.0014,
+        "min_z": 0.2779,
+        "max_z": 0.2796,
+        "y_advance": 0.3151,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "scene_datasets/robocasa_dataset/assets/objects/objaverse/tangerine/tangerine_0/visual/model_normalized_0.obj",
+      "collision_file_rel": "processed/hulls/robocasa_tangerine_tangerine_0.ply",
+      "geometry": "a7ac0be5ae27df73"
+    },
+    {
+      "id": "robocasa_tangerine_tangerine_1",
+      "source": "robocasa",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 13.58,
+        "max_x_drift": 0.0041,
+        "min_z": 0.2797,
+        "max_z": 0.2814,
+        "y_advance": 0.2963,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "scene_datasets/robocasa_dataset/assets/objects/objaverse/tangerine/tangerine_1/visual/model_normalized_0.obj",
+      "collision_file_rel": "processed/hulls/robocasa_tangerine_tangerine_1.ply",
+      "geometry": "04c5114870d5d13a"
+    },
+    {
+      "id": "robocasa_tangerine_tangerine_3",
+      "source": "robocasa",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 0.24,
+        "max_x_drift": 0.0005,
+        "min_z": 0.2813,
+        "max_z": 0.2828,
+        "y_advance": 0.2918,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "scene_datasets/robocasa_dataset/assets/objects/objaverse/tangerine/tangerine_3/visual/model_normalized_0.obj",
+      "collision_file_rel": "processed/hulls/robocasa_tangerine_tangerine_3.ply",
+      "geometry": "120297d61713adf7"
+    },
+    {
+      "id": "robocasa_tangerine_tangerine_4",
+      "source": "robocasa",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 2.97,
+        "max_x_drift": 0.0002,
+        "min_z": 0.2792,
+        "max_z": 0.2813,
+        "y_advance": 0.2901,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "scene_datasets/robocasa_dataset/assets/objects/objaverse/tangerine/tangerine_4/visual/model_normalized_0.obj",
+      "collision_file_rel": "processed/hulls/robocasa_tangerine_tangerine_4.ply",
+      "geometry": "db5058e3b67be0a4"
+    },
+    {
+      "id": "robocasa_tangerine_tangerine_6",
+      "source": "robocasa",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 9.62,
+        "max_x_drift": 0.0043,
+        "min_z": 0.2731,
+        "max_z": 0.2766,
+        "y_advance": 0.2902,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "scene_datasets/robocasa_dataset/assets/objects/objaverse/tangerine/tangerine_6/visual/model_normalized_0.obj",
+      "collision_file_rel": "processed/hulls/robocasa_tangerine_tangerine_6.ply",
+      "geometry": "78aa2da82c47da86"
+    },
+    {
+      "id": "robocasa_teapot_teapot_11",
+      "source": "robocasa",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 2.46,
+        "max_x_drift": 0.0011,
+        "min_z": 0.2696,
+        "max_z": 0.2707,
+        "y_advance": 0.2961,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "scene_datasets/robocasa_dataset/assets/objects/objaverse/teapot/teapot_11/visual/model_normalized_0.obj",
+      "collision_file_rel": "processed/hulls/robocasa_teapot_teapot_11.ply",
+      "geometry": "fa020e1af608dcf2"
+    },
+    {
+      "id": "robocasa_teapot_teapot_14",
+      "source": "robocasa",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 0.27,
+        "max_x_drift": 0.0004,
+        "min_z": 0.2861,
+        "max_z": 0.2872,
+        "y_advance": 0.2914,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "scene_datasets/robocasa_dataset/assets/objects/objaverse/teapot/teapot_14/visual/model_normalized_0.obj",
+      "collision_file_rel": "processed/hulls/robocasa_teapot_teapot_14.ply",
+      "geometry": "2f8accd78461c6f4"
+    },
+    {
+      "id": "robocasa_teapot_teapot_5",
+      "source": "robocasa",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 1.55,
+        "max_x_drift": 0.0014,
+        "min_z": 0.2765,
+        "max_z": 0.2775,
+        "y_advance": 0.292,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "scene_datasets/robocasa_dataset/assets/objects/objaverse/teapot/teapot_5/visual/model_normalized_0.obj",
+      "collision_file_rel": "processed/hulls/robocasa_teapot_teapot_5.ply",
+      "geometry": "34b6bad0dc5eb156"
+    },
+    {
+      "id": "robocasa_teapot_teapot_6",
+      "source": "robocasa",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 0.41,
+        "max_x_drift": 0.0006,
+        "min_z": 0.2728,
+        "max_z": 0.2741,
+        "y_advance": 0.2904,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "scene_datasets/robocasa_dataset/assets/objects/objaverse/teapot/teapot_6/visual/model_normalized_0.obj",
+      "collision_file_rel": "processed/hulls/robocasa_teapot_teapot_6.ply",
+      "geometry": "2235a03ccc5e0752"
+    },
+    {
+      "id": "robocasa_tomato_tomato_1",
+      "source": "robocasa",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 0.48,
+        "max_x_drift": 0.0018,
+        "min_z": 0.2809,
+        "max_z": 0.2826,
+        "y_advance": 0.2879,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "scene_datasets/robocasa_dataset/assets/objects/objaverse/tomato/tomato_1/visual/model_normalized_0.obj",
+      "collision_file_rel": "processed/hulls/robocasa_tomato_tomato_1.ply",
+      "geometry": "eeb1a18e1bf78910"
+    },
+    {
+      "id": "robocasa_tomato_tomato_2",
+      "source": "robocasa",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 5.12,
+        "max_x_drift": 0.0057,
+        "min_z": 0.2803,
+        "max_z": 0.2823,
+        "y_advance": 0.2895,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "scene_datasets/robocasa_dataset/assets/objects/objaverse/tomato/tomato_2/visual/model_normalized_0.obj",
+      "collision_file_rel": "processed/hulls/robocasa_tomato_tomato_2.ply",
+      "geometry": "bd3f6b4c1df1bfe2"
+    },
+    {
+      "id": "robocasa_tomato_tomato_3",
+      "source": "robocasa",
+      "role": "graspable_rider",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": true,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 24.72,
+        "max_x_drift": 0.0027,
+        "min_z": 0.2777,
+        "max_z": 0.2862,
+        "y_advance": 0.3033,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "scene_datasets/robocasa_dataset/assets/objects/objaverse/tomato/tomato_3/visual/model_normalized_0.obj",
+      "collision_file_rel": "processed/hulls/robocasa_tomato_tomato_3.ply",
+      "geometry": "4db07516af2fcad2"
+    },
+    {
+      "id": "ycb_029_plate",
+      "source": "ycb",
+      "role": "container",
+      "collision_mode": "coacd",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": null,
+        "rails_clear": true,
+        "settle": true,
+        "belt_stable": true
+      },
+      "metrics": {
+        "max_tilt_deg": 0.0,
+        "max_x_drift": 0.0002,
+        "min_z": 0.2539,
+        "max_z": 0.2546,
+        "y_advance": 0.2575,
+        "expected_advance": 0.3,
+        "finite": true
+      },
+      "visual_file_rel": "assets/mani_skill2_ycb/models/029_plate/textured.obj",
+      "collision_file_rel": "assets/mani_skill2_ycb/models/029_plate/collision.ply",
+      "geometry": "3a2ccae44a919fd1"
+    },
+    {
+      "id": "ycb_030_fork",
+      "source": "ycb",
+      "role": "tool",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": null,
+        "rails_clear": null,
+        "settle": true,
+        "belt_stable": null
+      },
+      "metrics": {
+        "max_tilt_deg": 27.69,
+        "max_x_drift": 0.0001,
+        "min_z": 0.2527,
+        "max_z": 0.2541,
+        "y_advance": 0.0,
+        "expected_advance": 0.0,
+        "finite": true
+      },
+      "visual_file_rel": "assets/mani_skill2_ycb/models/030_fork/textured.obj",
+      "collision_file_rel": "assets/mani_skill2_ycb/models/030_fork/collision.ply",
+      "geometry": "c34b88bfc543d9b7"
+    },
+    {
+      "id": "ycb_032_knife",
+      "source": "ycb",
+      "role": "tool",
+      "collision_mode": "convex_hull",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": null,
+        "rails_clear": null,
+        "settle": true,
+        "belt_stable": null
+      },
+      "metrics": {
+        "max_tilt_deg": 8.65,
+        "max_x_drift": 0.0,
+        "min_z": 0.2529,
+        "max_z": 0.2538,
+        "y_advance": 0.0,
+        "expected_advance": 0.0,
+        "finite": true
+      },
+      "visual_file_rel": "assets/mani_skill2_ycb/models/032_knife/textured.obj",
+      "collision_file_rel": "assets/mani_skill2_ycb/models/032_knife/collision.ply",
+      "geometry": "2e65098c1f08faa5"
+    },
+    {
+      "id": "ycb_037_scissors",
+      "source": "ycb",
+      "role": "tool",
+      "collision_mode": "coacd",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": null,
+        "rails_clear": null,
+        "settle": true,
+        "belt_stable": null
+      },
+      "metrics": {
+        "max_tilt_deg": 0.0,
+        "max_x_drift": 0.0,
+        "min_z": 0.2532,
+        "max_z": 0.2542,
+        "y_advance": 0.0,
+        "expected_advance": 0.0,
+        "finite": true
+      },
+      "visual_file_rel": "assets/mani_skill2_ycb/models/037_scissors/textured.obj",
+      "collision_file_rel": "assets/mani_skill2_ycb/models/037_scissors/collision.ply",
+      "geometry": "37e12e9d908c8e65"
+    },
+    {
+      "id": "ycb_042_adjustable_wrench",
+      "source": "ycb",
+      "role": "tool",
+      "collision_mode": "coacd",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": null,
+        "rails_clear": null,
+        "settle": true,
+        "belt_stable": null
+      },
+      "metrics": {
+        "max_tilt_deg": 0.15,
+        "max_x_drift": 0.0,
+        "min_z": 0.2528,
+        "max_z": 0.2538,
+        "y_advance": 0.0,
+        "expected_advance": 0.0,
+        "finite": true
+      },
+      "visual_file_rel": "assets/mani_skill2_ycb/models/042_adjustable_wrench/textured.obj",
+      "collision_file_rel": "assets/mani_skill2_ycb/models/042_adjustable_wrench/collision.ply",
+      "geometry": "ddc343691cd11cf5"
+    },
+    {
+      "id": "ycb_048_hammer",
+      "source": "ycb",
+      "role": "tool",
+      "collision_mode": "coacd",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": null,
+        "rails_clear": null,
+        "settle": true,
+        "belt_stable": null
+      },
+      "metrics": {
+        "max_tilt_deg": 0.0,
+        "max_x_drift": 0.0,
+        "min_z": 0.254,
+        "max_z": 0.2549,
+        "y_advance": 0.0,
+        "expected_advance": 0.0,
+        "finite": true
+      },
+      "visual_file_rel": "assets/mani_skill2_ycb/models/048_hammer/textured.obj",
+      "collision_file_rel": "assets/mani_skill2_ycb/models/048_hammer/collision.ply",
+      "geometry": "a9b778e2d4b2f82f"
+    },
+    {
+      "id": "ycb_059_chain",
+      "source": "ycb",
+      "role": "tool",
+      "collision_mode": "coacd",
+      "verdict": "pass",
+      "reason": "",
+      "checks": {
+        "grasp_fit": null,
+        "rails_clear": null,
+        "settle": true,
+        "belt_stable": null
+      },
+      "metrics": {
+        "max_tilt_deg": 0.11,
+        "max_x_drift": 0.0,
+        "min_z": 0.2534,
+        "max_z": 0.2543,
+        "y_advance": 0.0,
+        "expected_advance": 0.0,
+        "finite": true
+      },
+      "visual_file_rel": "assets/mani_skill2_ycb/models/059_chain/textured.obj",
+      "collision_file_rel": "assets/mani_skill2_ycb/models/059_chain/collision.ply",
+      "geometry": "bf1c98ac5f9bd494"
+    }
+  ],
+  "summary": {
+    "total": 169,
+    "passed": 166,
+    "rejected": 3,
+    "by_source": {
+      "gso": {
+        "total": 22,
+        "passed": 22
+      },
+      "robocasa": {
+        "total": 140,
+        "passed": 137
+      },
+      "ycb": {
+        "total": 7,
+        "passed": 7
+      }
+    },
+    "by_reason": {
+      "drifted into a belt rail": 1,
+      "tipped over": 2
+    }
+  }
+}
