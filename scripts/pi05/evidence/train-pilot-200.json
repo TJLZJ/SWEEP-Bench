@@ -1,0 +1,81 @@
+{
+  "benchmark": "SWEEP-Bench",
+  "task": "ConveyorAxleSeat-v0",
+  "code_commit": "5ccee64",
+  "train_status": "pilot_100_and_resume_200_completed",
+  "full_training_10k": "not_started",
+  "simulation_evaluation": "not_yet_run",
+  "parameter_audit": {
+    "total_parameters": 3353433872,
+    "trainable_parameters": 3353433872,
+    "all_trainable": true,
+    "groups": {
+      "vision": 414803696,
+      "language": 2508531712,
+      "action_expert": 427932672,
+      "action_projections": 2165792
+    }
+  },
+  "initial_update_audit": {
+    "grad_norm": 1.6089248657226562,
+    "gradient/action_expert": 0.3891357183456421,
+    "gradient/action_projections": 0.21216486394405365,
+    "gradient/language": 1.3097106218338013,
+    "gradient/vision": 0.822713315486908,
+    "loss": 0.12476420402526855,
+    "update/action_expert": 0.00048805816913954914,
+    "update/action_projections": 3.662394010461867e-05,
+    "update/language": 0.0010466639650985599,
+    "update/vision": 0.00047236678074114025,
+    "step": 1,
+    "step_wall_s": 79.09191996906884
+  },
+  "resumed_update_audit": {
+    "grad_norm": 0.2600851356983185,
+    "gradient/action_expert": 0.08953037858009338,
+    "gradient/action_projections": 0.05840336158871651,
+    "gradient/language": 0.21811304986476898,
+    "gradient/vision": 0.09297483414411545,
+    "loss": 0.02139001153409481,
+    "update/action_expert": 0.012385409325361252,
+    "update/action_projections": 0.0008864136761985719,
+    "update/language": 0.02772694267332554,
+    "update/vision": 0.009715335443615913,
+    "step": 101,
+    "step_wall_s": 85.34512485214509
+  },
+  "completed_100": {
+    "steps": 100,
+    "best": {
+      "step": 100,
+      "val_loss": 0.02818452097989362,
+      "val_frames": 1392,
+      "checkpoint": "/mnt/public/jzc/SWEEP-Bench/runs/v1/pi05_sweep_ConveyorAxleSeat-v0_h10/seed42/best-step-100"
+    }
+  },
+  "completed_200": {
+    "steps": 200,
+    "best": {
+      "step": 200,
+      "val_loss": 0.01459777893648408,
+      "val_frames": 1392,
+      "checkpoint": "/mnt/public/jzc/SWEEP-Bench/runs/v1/pi05_sweep_ConveyorAxleSeat-v0_h10/seed42/best-step-200"
+    }
+  },
+  "checkpoint_id": "47b0dac4488185664f3f49e87123ce1eb5d627754d022b0b1d35306e29f31aad",
+  "checkpoint_bytes": 12441767761,
+  "hardware": "wuwen-2 single A10080 GPU7",
+  "observed_training_memory_mib": 73421,
+  "gpu_released_memory_mib": 1,
+  "checkpoint_metadata_dtypes": {
+    "params": {
+      "float32": 51
+    },
+    "train_state": {
+      "float32": 102,
+      "int32": 3
+    }
+  },
+  "dtype_verification": "Orbax PyTreeCheckpointer metadata, CPU-only",
+  "date": "2026-12-03"
+}
