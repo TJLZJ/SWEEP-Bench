@@ -42,6 +42,6 @@ for ((i=0;i<900;i++)); do
   sleep 1
 done
 test "$ready" = 1
-PYTHONPATH="$PWD:${PYTHONPATH:-}" .venv/bin/python scripts/pi05/evaluate.py --server-url "http://127.0.0.1:$port" \
+PYTHONPATH="$PWD:${PYTHONPATH:-}" .venv/bin/python scripts/pi05/evaluate_isolated.py --server-url "http://127.0.0.1:$port" \
  --output "$out/episodes" --mode "$mode" --execute "$execute" --seed "$seed" --episodes "$episodes" --speed "$speed" --backgrounds "$backgrounds"
 .venv/bin/python scripts/pi05/summarize.py "$out/episodes/results.json" --expected-episodes "$episodes" --output "$out/summary.json"

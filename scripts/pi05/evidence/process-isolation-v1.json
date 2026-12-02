@@ -1,0 +1,47 @@
+{
+  "protocol_id": "38b1dfb04ce9b5ca9257c9b2bcb7ee520509d38350d85bcfbfdd56873d004c2b",
+  "cpu_tests": {
+    "passed": 35,
+    "total": 35,
+    "independent_key_tests": 21,
+    "review": "no_remaining_P1_P2"
+  },
+  "diagnostic": {
+    "job_id": "159930",
+    "state": "COMPLETED",
+    "exit_code": "0:0",
+    "episodes": 12,
+    "seeds": [
+      10003,
+      10007,
+      10015
+    ],
+    "modes": [
+      "sync"
+    ],
+    "execute": [
+      3,
+      10
+    ],
+    "repeats": 2,
+    "single_model_server_pid": 462614,
+    "strict_original_state_equal": true,
+    "condition_pairs": 18,
+    "max_abs_rgb": 0,
+    "actual_input_bindings_verified": true,
+    "control_hz": 20,
+    "delay_steps": 2
+  },
+  "prior_v2_attempt": {
+    "job_id": "159910",
+    "accepted": false,
+    "failure_seed": 10015,
+    "failure_view": "wrist_cam",
+    "observed_max_abs": 6,
+    "frozen_max_abs": 4,
+    "thresholds_changed": false
+  },
+  "full_pilot_accepted": false,
+  "formal_185_background_validation": false,
+  "interpretation": "Process lifecycle mitigation supported by a same-server diagnostic; complete pilot still required."
+}

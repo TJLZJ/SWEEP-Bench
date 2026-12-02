@@ -32,7 +32,11 @@ def aggregate(paths,expected,stage=None):
         protocols.add(c.get('protocol',{}).get('protocol_id','unversioned'))
         pairing_versions.add(c.get('pairing_rule',{}).get('schema','legacy'))
         new_pairing=c.get('pairing_rule')==PAIRING_RULE
-        if stage:assert new_pairing,'Strict acceptance requires current scene and bounded RGB protocol'
+        if stage:
+            assert new_pairing,'Strict acceptance requires current scene and bounded RGB protocol'
+            assert c['process_schema']=='isolated_episode_workers_v1' and c['request_id_scope']=='episode_seed'
+            assert len(c['worker_pids'])==len(set(c['worker_pids']))==expected
+            assert [ep['worker_pid'] for ep in episodes]==c['worker_pids']
         if new_pairing:
             stats=json.loads((Path(path).parent/'policy-stats.json').read_text())
             artifacts=load_cell(path,value,stats)

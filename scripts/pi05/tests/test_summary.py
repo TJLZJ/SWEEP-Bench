@@ -42,6 +42,8 @@ class SummaryTests(unittest.TestCase):
                     cell['config']['protocol']={'protocol_id':'test'};cell['config']['policy_identity']['protocol_id']='test'
                     cell['config']['requested_episodes']=20;cell['config']['policy_identity']['checkpoint']='/checkpoint'
                     cell['episodes']=[{**cell['episodes'][0],'episode_seed':10000+i} for i in range(20)]
+                    cell['config'].update(process_schema='isolated_episode_workers_v1',request_id_scope='episode_seed',worker_pids=list(range(100,120)))
+                    for i,ep in enumerate(cell['episodes']):ep['worker_pid']=100+i
                     cell['config']['pairing_rule']=PAIRING_RULE
                     initial_inputs=fixture(root,cell['episodes'])
                     path=root/'results.json';path.write_text(json.dumps(cell));paths.append(path)

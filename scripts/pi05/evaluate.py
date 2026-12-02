@@ -86,6 +86,7 @@ def main():
     p.add_argument('--episodes',type=int,default=20);p.add_argument('--speed',type=float,default=.25)
     p.add_argument('--backgrounds',choices=['table','passing'],default='table')
     a=p.parse_args();assert .1<=a.speed<=.4
+    assert a.episodes==1,'Use evaluate_isolated.py for a multi-episode cell'
     pool=resolve_background_pool('passing') if a.backgrounds=='passing' else (('table',0),)
     if a.backgrounds=='passing':assert len(pool)==185
     a.output.mkdir(parents=True,exist_ok=False)
@@ -103,14 +104,14 @@ def main():
     horizon=identity['action_horizon'];schedule=ChunkSchedule(horizon,a.execute,2,a.mode)
     torch.set_num_threads(4);pci=verify_gpu();rows=[];request_id=0
     (a.output/'videos').mkdir();(a.output/'initial-images').mkdir()
-    config={'pairing_rule':PAIRING_RULE,'protocol':protocol,'task':a.task,'action_horizon':horizon,'replan_steps':a.execute,'inference_mode':a.mode,
+    config={'worker_process_schema':'single_episode_v1','worker_pid':os.getpid(),'pairing_rule':PAIRING_RULE,'protocol':protocol,'task':a.task,'action_horizon':horizon,'replan_steps':a.execute,'inference_mode':a.mode,
         'timing_protocol':'controlled_steps_v1','delay_steps':2,'control_frequency':20,'seed':a.seed,
         'speed':a.speed,'background_scope':('official_full_185' if a.backgrounds=='passing' else 'official_table_subset'),'background_pool':plain(pool),'policy_identity':identity,
         'platform_style':'box','requested_episodes':a.episodes}
     with (a.output/'trace.jsonl').open('w',buffering=1) as trace,(a.output/'initial-states.jsonl').open('w',buffering=1) as initials:
         for ep in range(a.episodes):
             seed=a.seed+ep;dr=build_randomization_config(get_task(a.task).env_cls,True);dr.speed_range=(a.speed,a.speed)
-            # A fresh official env eliminates previous-episode RNG/state contamination.
+            # This worker owns exactly one official episode and then exits.
             env=make_env(a.task,'panda_wristcam',1,control_mode='pd_joint_pos',randomization=dr,
                          background_pool=pool,platform_style='box',early_fail=True)
             try:

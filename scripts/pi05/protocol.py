@@ -7,7 +7,7 @@ from pathlib import Path
 
 def identity():
     root=Path(__file__).resolve().parents[2]
-    names=('evaluate.py','evaluate.sbatch','evaluate_matrix.sbatch','protocol.py','schedule.py','actions.py','rtc.py',
+    names=('evaluate_isolated.py','evaluate.py','evaluate.sbatch','evaluate_matrix.sbatch','protocol.py','schedule.py','actions.py','rtc.py',
            'pairing.py','render_identity.py','summarize.py','policy_server.py','sweep_config.py','checkpoint_manifest.py','run_python.sh')
     paths=[root/'scripts/pi05'/name for name in names]
     paths+=sorted(p for p in (root/'sweep_bench').rglob('*') if p.suffix in ('.py','.json','.yaml','.yml','.toml') and p.is_file())
@@ -20,6 +20,6 @@ def identity():
     from pairing import PAIRING_RULE
     constants={'initial_comparability':PAIRING_RULE,'native_hz':20,'delay_steps':2,'horizon':10,'action':'absolute_joint7_gripper01',
                'platform_style':'box','early_fail':True,'all_domain_randomization':True,
-               'episode_seed_strategy':'fresh_env_seed_plus_index','timing':'controlled_steps_v1'}
+               'episode_seed_strategy':'fresh_process_per_episode_seed_plus_index','timing':'controlled_steps_v1'}
     payload={'schema':2,'openpi_commit':revision,'files':files,'constants':constants}
     return {**payload,'protocol_id':hashlib.sha256(json.dumps(payload,sort_keys=True).encode()).hexdigest()}
