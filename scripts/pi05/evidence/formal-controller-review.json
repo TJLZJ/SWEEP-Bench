@@ -1,0 +1,64 @@
+{
+  "status": "reviewed_controller_ready_to_wait",
+  "evaluation_protocol_id": "38b1dfb04ce9b5ca9257c9b2bcb7ee520509d38350d85bcfbfdd56873d004c2b",
+  "training_target": 10000,
+  "formal_cells": 234,
+  "formal_episodes": 11700,
+  "first_cell": {
+    "indices": [
+      0
+    ],
+    "episodes": 50,
+    "gpu": "one whole GPU via Slurm",
+    "background_pool": 185,
+    "gate": "full single-cell artifacts, actual RGB binding, videos, raw SyncE3/d2 actions,20Hz timing and sampled resources"
+  },
+  "remaining": {
+    "indices": "1..233",
+    "concurrency": 4,
+    "gpu_per_worker": 1
+  },
+  "resource_limits": {
+    "sample_interval_s": 2,
+    "gpu_peak_fraction": 0.8,
+    "minimum_gpu_headroom_mib": 4096,
+    "maximum_process_tree_rss_bytes": 54975581388,
+    "limitations": "sampled peaks, not strict instantaneous maxima; RSS sum may double-count shared pages"
+  },
+  "source_gate": {
+    "validation_steps": [
+      100,
+      200,
+      1000,
+      2000,
+      3000,
+      4000,
+      5000,
+      6000,
+      7000,
+      8000,
+      9000,
+      10000
+    ],
+    "validation_frames": 1392,
+    "selection": "minimum finite loss across all events; earliest tie",
+    "identity": "original run immutable fields plus export run and complete original SHA256 checkpoint"
+  },
+  "shared_transfer_lock": "/Users/tjlzj/Projects/Dynamic/.locks/pi05-secondary-transfer.lock",
+  "independent_review": {
+    "agent": "/root/review_pi05_training",
+    "status": "no_remaining_P1_P2",
+    "cpu_regressions_passed": 11,
+    "additional_real_cpu_monitor_smokes_passed": 2,
+    "monitor_smokes": [
+      "normal sampled /proc RSS completion",
+      "SIGTERM with TERM-ignoring child: kill/reap without complete receipt"
+    ],
+    "source_gate_live_result": "ready=false; training still waiting for LIBERO GPU7 handoff"
+  },
+  "not_yet_performed": [
+    "SWEEP formal10000 training",
+    "formal first-cell resource gate",
+    "11700-episode final acceptance"
+  ]
+}
