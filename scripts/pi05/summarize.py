@@ -20,7 +20,7 @@ def wilson(successes,n):
 
 
 def aggregate(paths,expected,stage=None):
-    rows=[];pairs={};identities=set();cells=set();checks=[]
+    rows=[];pairs={};identities=set();cells=set();checks=[];pooled={}
     for path in paths:
         value=json.loads(Path(path).read_text());c=value['config'];episodes=value['episodes']
         assert len(episodes)==expected==c['requested_episodes']
@@ -32,6 +32,9 @@ def aggregate(paths,expected,stage=None):
         if stage:
             stats=json.loads((Path(path).parent/'policy-stats.json').read_text())
             assert stats['errors']==0 and stats['resets']==expected
+            assert stats['checkpoint']==c['policy_identity']['checkpoint']
+            assert stats['predictions']>0 and len(stats['latencies_s'])==stats['predictions']
+            assert all(math.isfinite(x) and x>=0 for x in stats['latencies_s'])
             videos=sorted((Path(path).parent/'videos').glob('*.mp4'));assert len(videos)==expected
             for index,(ep,video) in enumerate(zip(episodes,videos)):
                 assert video.name==f'episode_{index:04d}.mp4'
@@ -45,6 +48,8 @@ def aggregate(paths,expected,stage=None):
             assert old==ep['initial_state_sha256'],f'Unpaired initial state: {pair}'
             assert abs(ep['physical_duration_s']-ep['length']/20)<1e-7
             if ep['success']:assert 0<ep['first_success_length']<=ep['length']
+        poolkey=(c['task'],c['speed'],c['inference_mode'],c['replan_steps'],c['background_scope'])
+        pooled.setdefault(poolkey,[]).extend(episodes)
         success=[x['first_success_length'] for x in episodes if x['success']]
         failures=[x for x in episodes if not x['success']]
         rows.append({'task':c['task'],'speed':c['speed'],'seed':c['seed'],'mode':c['inference_mode'],
@@ -65,7 +70,19 @@ def aggregate(paths,expected,stage=None):
         required={('ConveyorAxleSeat-v0',v,s,m,e,scope) for v in speeds for s in seeds for m in ('sync','async','rtc') for e in (3,10)}
         assert cells==required,f'Incomplete or unexpected {stage} matrix: missing={required-cells}, extra={cells-required}'
         assert expected==(20 if stage=='pilot' else 50)
-    return {'checkpoint_id':next(iter(identities)),'stage':stage,'paired_initial_states_verified':bool(stage),'artifact_checks':checks,'cells':rows}
+    combined=[]
+    for (task,speed,mode,execute,scope),eps in sorted(pooled.items()):
+        successful=[x['first_success_length'] for x in eps if x['success']]
+        failed=[x for x in eps if not x['success']]
+        combined.append({'task':task,'speed':speed,'mode':mode,'execute':execute,'background_scope':scope,
+            'n':len(eps),'successes':len(successful),'success_rate':len(successful)/len(eps),
+            'wilson95':wilson(len(successful),len(eps)),
+            'successful_first_length_mean':statistics.mean(successful) if successful else None,
+            'successful_first_seconds_mean':statistics.mean(successful)/20 if successful else None,
+            'successful_first_seconds_median':statistics.median(successful)/20 if successful else None,
+            'successful_first_seconds_p90':percentile(successful,.9)/20 if successful else None,
+            'failure_count':len(failed),'failure_timeout_count':sum(x['end_reason']=='timeout' for x in failed)})
+    return {'combined_seed_batches':combined,'checkpoint_id':next(iter(identities)),'stage':stage,'paired_initial_states_verified':bool(stage),'artifact_checks':checks,'cells':rows}
 
 
 if __name__=='__main__':

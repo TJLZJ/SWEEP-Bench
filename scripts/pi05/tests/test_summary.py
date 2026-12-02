@@ -2,6 +2,7 @@ import json
 from pathlib import Path
 import tempfile
 import unittest
+from unittest.mock import patch
 from summarize import aggregate,wilson
 
 class SummaryTests(unittest.TestCase):
@@ -29,6 +30,24 @@ class SummaryTests(unittest.TestCase):
             paths=[Path(d)/f'{i}.json' for i in range(2)]
             for p,v in zip(paths,[self.cell(),self.cell('rtc','wrong')]):p.write_text(json.dumps(v))
             with self.assertRaises(AssertionError):aggregate(paths,2)
+    def test_strict_matrix_gate_and_artifacts(self):
+        with tempfile.TemporaryDirectory() as d:
+            paths=[]
+            for mode in ('sync','async','rtc'):
+                for execute in (3,10):
+                    root=Path(d)/f'{mode}{execute}';root.mkdir();(root/'videos').mkdir()
+                    cell=self.cell(mode);cell['config']['replan_steps']=execute
+                    cell['config']['requested_episodes']=20;cell['config']['policy_identity']['checkpoint']='/checkpoint'
+                    cell['episodes']=[{**cell['episodes'][0],'episode_seed':10000+i} for i in range(20)]
+                    path=root/'results.json';path.write_text(json.dumps(cell));paths.append(path)
+                    (root/'policy-stats.json').write_text(json.dumps({'errors':0,'resets':20,'checkpoint':'/checkpoint','predictions':1,'latencies_s':[.1]}))
+                    for i in range(20):(root/'videos'/f'episode_{i:04d}.mp4').touch()
+            probe=json.dumps({'streams':[{'nb_read_frames':'25','r_frame_rate':'20/1'}]})
+            with patch('summarize.subprocess.check_output',return_value=probe):
+                self.assertTrue(aggregate(paths,20,'pilot')['paired_initial_states_verified'])
+                with self.assertRaises(AssertionError):aggregate(paths[:-1],20,'pilot')
+                (paths[0].parent/'policy-stats.json').write_text(json.dumps({'errors':1,'resets':20}))
+                with self.assertRaises(AssertionError):aggregate(paths,20,'pilot')
     def test_wilson_extremes(self):
         self.assertAlmostEqual(wilson(0,50)[0],0)
         self.assertAlmostEqual(wilson(50,50)[1],1)

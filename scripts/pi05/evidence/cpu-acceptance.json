@@ -10,7 +10,7 @@
   "train_frames": 12800,
   "validation_log": "/mnt/public/jzc/SWEEP-Bench/logs/validate-pi05-data.log",
   "data_checks": {"all_cache_hashes": true, "all_200_episode_boundaries": true, "per_episode_prompts": true, "train_only_norms": true},
-  "cpu_unit_tests_passed": 11,
+  "cpu_unit_tests_passed": 12,
   "training": "not_started_waiting_for_gpu_allocation",
   "checkpoint_reload": "not_yet_run",
   "simulation_pilot": "not_yet_run",
