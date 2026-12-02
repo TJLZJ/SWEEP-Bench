@@ -19,6 +19,8 @@ from sweep_bench.data.frame_builder import SENSOR_COMPOSITE_LAYOUT,build_sensor_
 from sweep_bench.evaluation import make_env
 from sweep_bench.tasks.registry import build_randomization_config,get_task
 from sweep_bench.collection import episode_provenance
+from pairing import PAIRING_RULE
+from render_identity import snapshot as render_snapshot
 from schedule import ChunkSchedule
 from actions import physical_targets,controller_targets
 from protocol import identity as protocol_identity
@@ -100,8 +102,8 @@ def main():
     assert identity['task']==a.task and identity['action_horizon']==10
     horizon=identity['action_horizon'];schedule=ChunkSchedule(horizon,a.execute,2,a.mode)
     torch.set_num_threads(4);pci=verify_gpu();rows=[];request_id=0
-    (a.output/'videos').mkdir()
-    config={'protocol':protocol,'task':a.task,'action_horizon':horizon,'replan_steps':a.execute,'inference_mode':a.mode,
+    (a.output/'videos').mkdir();(a.output/'initial-images').mkdir()
+    config={'pairing_rule':PAIRING_RULE,'protocol':protocol,'task':a.task,'action_horizon':horizon,'replan_steps':a.execute,'inference_mode':a.mode,
         'timing_protocol':'controlled_steps_v1','delay_steps':2,'control_frequency':20,'seed':a.seed,
         'speed':a.speed,'background_scope':('official_full_185' if a.backgrounds=='passing' else 'official_table_subset'),'background_pool':plain(pool),'policy_identity':identity,
         'platform_style':'box','requested_episodes':a.episodes}
@@ -115,9 +117,11 @@ def main():
                 obs,_=env.reset(seed=seed,options={'reconfigure':True});task=env.unwrapped
                 assert task.backend.render_device.pci_string.lower()==pci and task.control_freq==20
                 prompt=str(getattr(task,'episode_prompts',[task.prompt])[0])
-                initial={'official_provenance':plain(dataclasses.asdict(episode_provenance(task,0,reset_index=0,reconfigure_index=0,prompt=prompt))),'physics':plain(task.get_state_dict()),'prompt':prompt,'background':plain(task.background),
+                initial_images=images_from_obs(obs)
+                initial={'render_identity':render_snapshot(task,obs),'official_provenance':plain(dataclasses.asdict(episode_provenance(task,0,reset_index=0,reconfigure_index=0,prompt=prompt))),'physics':plain(task.get_state_dict()),'prompt':prompt,'background':plain(task.background),
                          'belt_velocity':plain([b.velocity for b in task._velocity_belts]),
-                         'initial_images_sha256':{k:hashlib.sha256(v.tobytes()).hexdigest() for k,v in images_from_obs(obs).items()}}
+                         'initial_images_sha256':{k:hashlib.sha256(v.tobytes()).hexdigest() for k,v in initial_images.items()}}
+                for k,v in initial_images.items():Image.fromarray(v).save(a.output/'initial-images'/f'{seed}-{k}.png')
                 encoded=json.dumps(initial,sort_keys=True,allow_nan=False)
                 initial_hash=hashlib.sha256(encoded.encode()).hexdigest()
                 initials.write(json.dumps({'episode_seed':seed,'initial_state_sha256':initial_hash,'state':initial})+'\n')
@@ -130,8 +134,9 @@ def main():
                         'proprioception':{'joint_positions':[state[:7].tolist()],'gripper_state':[state[7:].tolist()]},
                         'images':{k:[png(v)] for k,v in images.items()}}
                     result=rpc('/predict',request);assert result['episode_id']==seed and result['request_id']==request_id
+                    if step==0:assert result['input_image_sha256']==initial['initial_images_sha256']
                     trace.write(json.dumps({'event':'request','episode_seed':seed,'request_id':request_id,
-                        'observation_step':step,'ready_step':step+2,'wall_latency_s':result['latency_s'],'raw_action_chunk':result['actions'][0]})+'\n')
+                        'observation_step':step,'input_image_sha256':result['input_image_sha256'],'ready_step':step+2,'wall_latency_s':result['latency_s'],'raw_action_chunk':result['actions'][0]})+'\n')
                     chunk=physical_targets(result['actions'][0])
                     for source,target in schedule.cycle(chunk,hold):
                         # Sync holds the previous command while the moving world advances.

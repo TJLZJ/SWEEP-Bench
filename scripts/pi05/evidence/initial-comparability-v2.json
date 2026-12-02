@@ -1,0 +1,53 @@
+{
+  "protocol_id": "d357633d4ccdd628eebe3e0b4d9a2995961990c80c55e737ff74b87885947cde",
+  "rule": {
+    "schema": "strict_scene_bounded_rgb_v2",
+    "max_abs": 4,
+    "mean_abs": 0.001,
+    "changed_pixel_fraction": 0.001,
+    "all_condition_pairs": 15
+  },
+  "cpu_tests": {
+    "all": 28,
+    "passed": 28,
+    "independent_key_tests": 14,
+    "independent_review": "no_remaining_P1_P2"
+  },
+  "snapshot_probe": {
+    "job_id": "159902",
+    "state": "COMPLETED",
+    "exit_code": "0:0",
+    "seeds": [
+      10000,
+      10001,
+      10002,
+      10003
+    ],
+    "two_histories_same_physical_gpu": true,
+    "gpu_uuid": "GPU-ff7d13ac-eefe-afd4-15c8-6c5f23c4feb9",
+    "strict_render_identity_equal": true,
+    "cameras": 5,
+    "lights": 2,
+    "bodies_range": [
+      19,
+      23
+    ],
+    "nonempty_textures": 28,
+    "canonical_json_bytes_range": [
+      83933,
+      89100
+    ],
+    "background_scope": "official_table_subset"
+  },
+  "historical_attempt2": {
+    "job_id": "159810",
+    "episodes": 120,
+    "simulation_cells_completed": 6,
+    "policy_errors": 0,
+    "accepted_paired_pilot": false,
+    "reason": "original exact initial RGB hash gate failed"
+  },
+  "accepted_v2_pilot": false,
+  "formal_185_background_validation": false,
+  "interpretation": "Numerical comparability rule; no unique renderer driver root cause established."
+}

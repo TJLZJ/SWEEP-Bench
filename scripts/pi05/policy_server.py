@@ -3,6 +3,7 @@ import argparse
 import base64
 from http.server import BaseHTTPRequestHandler,HTTPServer
 import io
+import hashlib
 import json
 import os
 from pathlib import Path
@@ -44,7 +45,7 @@ class Runtime:
         self.rtc = nnx_utils.module_jit(RTCPolicy(model).sample)
         self.episode = None
         self.last_request = -1
-        self.stats = {"predictions":0,"errors":0,"resets":0,"checkpoint":str(checkpoint),"latencies_s":[]}
+        self.stats = {"predictions":0,"errors":0,"resets":0,"checkpoint":str(checkpoint),"latencies_s":[],"initial_inputs":[]}
 
     def reset(self,episode):
         self.episode,self.last_request = int(episode),-1
@@ -67,6 +68,10 @@ class Runtime:
             if not isinstance(encoded,str):
                 raise ValueError("This policy uses one current RGB frame per camera")
             sample[camera] = np.asarray(Image.open(io.BytesIO(base64.b64decode(encoded))).convert("RGB"))
+        input_hashes=None
+        if int(data["observation_step"])==0:
+            assert self.last_request==-1,'Only the first request after reset may use observation step zero'
+            input_hashes={k:hashlib.sha256(sample[k].tobytes()).hexdigest() for k in ("fixed_cam","wrist_cam")}
         obs = self.pre(sample)
         obs = jax.tree.map(lambda x:jnp.asarray(x)[None],obs)
         observation = model_api.Observation.from_dict(obs)
@@ -91,10 +96,12 @@ class Runtime:
         actions = self.post({"actions":result,"state":np.asarray(obs["state"][0])})["actions"]
         assert actions.shape == (self.horizon,8) and np.isfinite(actions).all()
         latency = time.perf_counter()-started
+        if input_hashes is not None:
+            self.stats["initial_inputs"].append({"episode_id":episode,"observation_step":0,"image_sha256":input_hashes})
         self.last_request = request
         self.stats["predictions"] += 1
         self.stats["latencies_s"].append(latency)
-        return {"actions":actions[None].tolist(),"latency_s":latency,"episode_id":episode,"request_id":request,
+        return {"input_image_sha256":input_hashes,"actions":actions[None].tolist(),"latency_s":latency,"episode_id":episode,"request_id":request,
                 "preprocess_s":prepared-started,"model_s":inferred-prepared,"postprocess_s":time.perf_counter()-inferred}
 
 
@@ -120,9 +127,10 @@ def main():
     runtime.reset(0)
     warmup_times={}
     for request,mode in enumerate(("sync","rtc")):
+        runtime.reset(0)
         warmup_times[mode]=runtime.predict({**warmup,"request_id":request,"inference_mode":mode})["latency_s"]
     runtime.episode=None;runtime.last_request=-1
-    runtime.stats.update(predictions=0,resets=0,latencies_s=[],warmup_s=warmup_times)
+    runtime.stats.update(predictions=0,resets=0,latencies_s=[],initial_inputs=[],warmup_s=warmup_times)
     info={"protocol_id":protocol_identity()["protocol_id"],"action_dim":8,"action_horizon":runtime.horizon,"control_mode":"joint_pos",
         "control_frequency":20,"model_name":"pi05","task":runtime.task,"prompt":runtime.prompt,"modes":["sync","async","rtc"],
         "run_id":args.run_id,"pid":os.getpid(),"checkpoint":str(runtime.checkpoint.resolve()),

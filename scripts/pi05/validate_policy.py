@@ -37,6 +37,7 @@ def main():
     results={}
     actions={}
     for request,mode in enumerate(('sync','async','rtc')):
+        runtime.reset(1000)
         result=runtime.predict({**payload,'request_id':request,'inference_mode':mode})
         actions[mode]=np.asarray(result['actions'])
         results[mode+'_wall_s']=result['latency_s']
@@ -46,6 +47,7 @@ def main():
     # differences are measured explicitly before accepting no-guidance parity.
     results['rtc_zero_prefix_max_abs_error']=float(np.max(np.abs(actions['sync']-actions['rtc'])))
     np.testing.assert_allclose(actions['sync'],actions['rtc'],atol=0.01,rtol=0.01)
+    runtime.reset(1000)
     guided=runtime.predict({**payload,'request_id':3,'inference_mode':'rtc',
                            'delay_steps':2,'prefix_end':max(2,runtime.horizon-3)})
     assert np.isfinite(guided['actions']).all()

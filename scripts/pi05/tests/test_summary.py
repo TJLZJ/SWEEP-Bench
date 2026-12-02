@@ -4,6 +4,8 @@ import tempfile
 import unittest
 from unittest.mock import patch
 from summarize import aggregate,wilson
+from test_pairing import fixture
+from pairing import PAIRING_RULE
 
 class SummaryTests(unittest.TestCase):
     def cell(self,mode='sync',state='same'):
@@ -40,8 +42,10 @@ class SummaryTests(unittest.TestCase):
                     cell['config']['protocol']={'protocol_id':'test'};cell['config']['policy_identity']['protocol_id']='test'
                     cell['config']['requested_episodes']=20;cell['config']['policy_identity']['checkpoint']='/checkpoint'
                     cell['episodes']=[{**cell['episodes'][0],'episode_seed':10000+i} for i in range(20)]
+                    cell['config']['pairing_rule']=PAIRING_RULE
+                    initial_inputs=fixture(root,cell['episodes'])
                     path=root/'results.json';path.write_text(json.dumps(cell));paths.append(path)
-                    (root/'policy-stats.json').write_text(json.dumps({'errors':0,'resets':20,'checkpoint':'/checkpoint','predictions':1,'latencies_s':[.1]}))
+                    (root/'policy-stats.json').write_text(json.dumps({'errors':0,'resets':20,'checkpoint':'/checkpoint','predictions':1,'latencies_s':[.1],'initial_inputs':initial_inputs}))
                     for i in range(20):(root/'videos'/f'episode_{i:04d}.mp4').touch()
             probe=json.dumps({'streams':[{'nb_read_frames':'25','r_frame_rate':'20/1'}]})
             with patch('summarize.subprocess.check_output',return_value=probe):

@@ -6,6 +6,7 @@ import math
 from pathlib import Path
 import statistics
 import subprocess
+from pairing import PAIRING_RULE,load_cell,compare_group
 
 
 def percentile(values,q):
@@ -20,7 +21,7 @@ def wilson(successes,n):
 
 
 def aggregate(paths,expected,stage=None):
-    rows=[];pairs={};identities=set();protocols=set();cells=set();checks=[];pooled={}
+    rows=[];pairs={};identities=set();protocols=set();cells=set();checks=[];pooled={};image_pairs={};pairing_versions=set()
     for path in paths:
         value=json.loads(Path(path).read_text());c=value['config'];episodes=value['episodes']
         assert len(episodes)==expected==c['requested_episodes']
@@ -29,6 +30,15 @@ def aggregate(paths,expected,stage=None):
         identities.add(c['policy_identity']['checkpoint_id'])
         if stage:assert c['protocol']['protocol_id']==c['policy_identity']['protocol_id']
         protocols.add(c.get('protocol',{}).get('protocol_id','unversioned'))
+        pairing_versions.add(c.get('pairing_rule',{}).get('schema','legacy'))
+        new_pairing=c.get('pairing_rule')==PAIRING_RULE
+        if stage:assert new_pairing,'Strict acceptance requires current scene and bounded RGB protocol'
+        if new_pairing:
+            stats=json.loads((Path(path).parent/'policy-stats.json').read_text())
+            artifacts=load_cell(path,value,stats)
+            for artifact in artifacts:
+                pair=(c['task'],c['speed'],c['background_scope'],artifact['seed'])
+                image_pairs.setdefault(pair,[]).append((f"{c['inference_mode']}-e{c['replan_steps']}",artifact))
         key=(c['task'],c['speed'],c['seed'],c['inference_mode'],c['replan_steps'],c['background_scope'])
         assert key not in cells,'Duplicate experiment cell';cells.add(key)
         if stage:
@@ -46,8 +56,9 @@ def aggregate(paths,expected,stage=None):
         assert [x['episode_seed'] for x in episodes]==list(range(c['seed'],c['seed']+expected))
         for ep in episodes:
             pair=(c['task'],c['speed'],c['background_scope'],ep['episode_seed'])
-            old=pairs.setdefault(pair,ep['initial_state_sha256'])
-            assert old==ep['initial_state_sha256'],f'Unpaired initial state: {pair}'
+            if not new_pairing:
+                old=pairs.setdefault(pair,ep['initial_state_sha256'])
+                assert old==ep['initial_state_sha256'],f'Unpaired initial state: {pair}'
             assert abs(ep['physical_duration_s']-ep['length']/20)<1e-7
             if ep['success']:assert 0<ep['first_success_length']<=ep['length']
         poolkey=(c['task'],c['speed'],c['inference_mode'],c['replan_steps'],c['background_scope'])
@@ -64,6 +75,9 @@ def aggregate(paths,expected,stage=None):
             'failure_count':len(failures),'failure_timeout_count':sum(x['end_reason']=='timeout' for x in failures),
             'failure_seconds_mean':statistics.mean(x['physical_duration_s'] for x in failures) if failures else None,
             'results_path':str(path)})
+    assert len(pairing_versions)==1,'Mixed initial-state comparability protocols'
+    pair_checks=[{'task':k[0],'speed':k[1],'background_scope':k[2],'seed':k[3],
+        'comparisons':compare_group(v,require_six=bool(stage))} for k,v in sorted(image_pairs.items())]
     assert len(identities)==1,'Mixed checkpoint content identities'
     assert len(protocols)==1,'Mixed evaluation implementations'
     if stage:assert 'unversioned' not in protocols
@@ -86,7 +100,7 @@ def aggregate(paths,expected,stage=None):
             'successful_first_seconds_median':statistics.median(successful)/20 if successful else None,
             'successful_first_seconds_p90':percentile(successful,.9)/20 if successful else None,
             'failure_count':len(failed),'failure_timeout_count':sum(x['end_reason']=='timeout' for x in failed)})
-    return {'protocol_id':next(iter(protocols)),'combined_seed_batches':combined,'checkpoint_id':next(iter(identities)),'stage':stage,'paired_initial_states_verified':bool(stage),'artifact_checks':checks,'cells':rows}
+    return {'pairing_rule':PAIRING_RULE if image_pairs else None,'initial_image_comparisons':pair_checks,'protocol_id':next(iter(protocols)),'combined_seed_batches':combined,'checkpoint_id':next(iter(identities)),'stage':stage,'paired_initial_states_verified':bool(stage),'artifact_checks':checks,'cells':rows}
 
 
 if __name__=='__main__':
