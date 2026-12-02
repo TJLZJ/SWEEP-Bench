@@ -1,0 +1,26 @@
+{
+  "sync_wall_s": 12.586801821133122,
+  "sync_model_s": 12.229491282021627,
+  "async_wall_s": 0.09228037879802287,
+  "async_model_s": 0.08076040400192142,
+  "rtc_wall_s": 12.829362177057192,
+  "rtc_model_s": 12.818709240993485,
+  "rtc_zero_prefix_max_abs_error": 0.0037994147648050536,
+  "guided_wall_s": 0.14299916103482246,
+  "checkpoint_id": "47b0dac4488185664f3f49e87123ce1eb5d627754d022b0b1d35306e29f31aad",
+  "training_step": 200,
+  "kind": "held_out_prediction_preflight_not_simulation_success_rate",
+  "checkpoint": "/mnt/public/jzc/SWEEP-Bench/runs/v1/pi05_sweep_ConveyorAxleSeat-v0_h10/seed42/best-step-200",
+  "task": "ConveyorAxleSeat-v0",
+  "horizon": 10,
+  "finite_shape": [
+    1,
+    10,
+    8
+  ],
+  "reset_deterministic": true,
+  "stale_rejected": true,
+  "sync_async_equal": true,
+  "passed": true,
+  "timestamp": 1796228423.3491957
+}
