@@ -1,0 +1,167 @@
+{
+  "status": "accepted_full_pilot",
+  "job_id": "159946",
+  "evaluation_commit": "fc67f29",
+  "protocol_id": "38b1dfb04ce9b5ca9257c9b2bcb7ee520509d38350d85bcfbfdd56873d004c2b",
+  "checkpoint_id": "47b0dac4488185664f3f49e87123ce1eb5d627754d022b0b1d35306e29f31aad",
+  "checkpoint_step": 200,
+  "scope": "ConveyorAxleSeat-v0 H10, official table subset, speed0.25, Sync/Async/RTC x E3/E10 x seeds10000..10019",
+  "summary_path": "/shared/public/jianzhongchen/SWEEP-Bench/pi05/dispatch/pilot-200-47b0dac44881-isolated-v1/pilot-summary.json",
+  "summary_sha256": "1ebefc4c7b97c7ae997e7531a0ad55346b3668e9bece97b79dddac103db24fd8",
+  "episodes": 120,
+  "slurm_cells_completed_exit0": 6,
+  "strict_scene_and_actual_request_input_binding": "passed",
+  "paired_seed_groups": 20,
+  "condition_pairs_per_seed": 15,
+  "view_comparisons": 600,
+  "maximum_initial_rgb_abs_difference": 0,
+  "videos": 120,
+  "video_frame_counts_and_20fps": "independently verified",
+  "server_errors": 0,
+  "server_resets": 120,
+  "unique_simulator_worker_processes_per_cell": 20,
+  "results": [
+    {
+      "task": "ConveyorAxleSeat-v0",
+      "speed": 0.25,
+      "mode": "async",
+      "execute": 3,
+      "background_scope": "official_table_subset",
+      "n": 20,
+      "successes": 0,
+      "success_rate": 0.0,
+      "wilson95": [
+        0.0,
+        0.16112515805281938
+      ],
+      "successful_first_length_mean": null,
+      "successful_first_seconds_mean": null,
+      "successful_first_seconds_median": null,
+      "successful_first_seconds_p90": null,
+      "failure_count": 20,
+      "failure_timeout_count": 0
+    },
+    {
+      "task": "ConveyorAxleSeat-v0",
+      "speed": 0.25,
+      "mode": "async",
+      "execute": 10,
+      "background_scope": "official_table_subset",
+      "n": 20,
+      "successes": 0,
+      "success_rate": 0.0,
+      "wilson95": [
+        0.0,
+        0.16112515805281938
+      ],
+      "successful_first_length_mean": null,
+      "successful_first_seconds_mean": null,
+      "successful_first_seconds_median": null,
+      "successful_first_seconds_p90": null,
+      "failure_count": 20,
+      "failure_timeout_count": 0
+    },
+    {
+      "task": "ConveyorAxleSeat-v0",
+      "speed": 0.25,
+      "mode": "rtc",
+      "execute": 3,
+      "background_scope": "official_table_subset",
+      "n": 20,
+      "successes": 1,
+      "success_rate": 0.05,
+      "wilson95": [
+        0.008881448800795402,
+        0.23613119344674205
+      ],
+      "successful_first_length_mean": 61,
+      "successful_first_seconds_mean": 3.05,
+      "successful_first_seconds_median": 3.05,
+      "successful_first_seconds_p90": 3.05,
+      "failure_count": 19,
+      "failure_timeout_count": 0
+    },
+    {
+      "task": "ConveyorAxleSeat-v0",
+      "speed": 0.25,
+      "mode": "rtc",
+      "execute": 10,
+      "background_scope": "official_table_subset",
+      "n": 20,
+      "successes": 0,
+      "success_rate": 0.0,
+      "wilson95": [
+        0.0,
+        0.16112515805281938
+      ],
+      "successful_first_length_mean": null,
+      "successful_first_seconds_mean": null,
+      "successful_first_seconds_median": null,
+      "successful_first_seconds_p90": null,
+      "failure_count": 20,
+      "failure_timeout_count": 0
+    },
+    {
+      "task": "ConveyorAxleSeat-v0",
+      "speed": 0.25,
+      "mode": "sync",
+      "execute": 3,
+      "background_scope": "official_table_subset",
+      "n": 20,
+      "successes": 0,
+      "success_rate": 0.0,
+      "wilson95": [
+        0.0,
+        0.16112515805281938
+      ],
+      "successful_first_length_mean": null,
+      "successful_first_seconds_mean": null,
+      "successful_first_seconds_median": null,
+      "successful_first_seconds_p90": null,
+      "failure_count": 20,
+      "failure_timeout_count": 0
+    },
+    {
+      "task": "ConveyorAxleSeat-v0",
+      "speed": 0.25,
+      "mode": "sync",
+      "execute": 10,
+      "background_scope": "official_table_subset",
+      "n": 20,
+      "successes": 0,
+      "success_rate": 0.0,
+      "wilson95": [
+        0.0,
+        0.16112515805281938
+      ],
+      "successful_first_length_mean": null,
+      "successful_first_seconds_mean": null,
+      "successful_first_seconds_median": null,
+      "successful_first_seconds_p90": null,
+      "failure_count": 20,
+      "failure_timeout_count": 0
+    }
+  ],
+  "native_failures_included": 119,
+  "timeouts": 0,
+  "independent_review": {
+    "agent": "/root/review_pi05_training",
+    "status": "passed",
+    "strict_aggregate_recomputation": "identical_to_saved_summary",
+    "reconstructed_requests": 3241,
+    "reconstructed_physical_actions": 16776,
+    "verified": "native qpos hold; Sync wait; Async/RTC tail handling; joint clipping and gripper; d2/20Hz; first-success; four successful/failed same-seed video frames",
+    "only_success": {
+      "mode": "rtc",
+      "execute": 3,
+      "episode_seed": 10002,
+      "length": 61,
+      "seconds": 3.05
+    }
+  },
+  "limitations": [
+    "200-step pilot is a pipeline validation, not final trained performance",
+    "Table subset does not validate memory or assets for all185 backgrounds",
+    "Prior failed attempts159784/159810/159910 remain failed and are not pooled into these results"
+  ]
+}
