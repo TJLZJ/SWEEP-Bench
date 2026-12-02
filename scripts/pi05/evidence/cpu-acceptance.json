@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-02",
+  "task": "ConveyorAxleSeat-v0",
+  "official_source_revision": "15c180a50effe97f6a538da3e64197f936c64bab",
+  "raw_pilot_bytes": 1635104174,
+  "episodes": 200,
+  "frames": 14192,
+  "train_episodes": 180,
+  "val_episodes": 20,
+  "train_frames": 12800,
+  "validation_log": "/mnt/public/jzc/SWEEP-Bench/logs/validate-pi05-data.log",
+  "data_checks": {"all_cache_hashes": true, "all_200_episode_boundaries": true, "per_episode_prompts": true, "train_only_norms": true},
+  "cpu_unit_tests_passed": 11,
+  "training": "not_started_waiting_for_gpu_allocation",
+  "checkpoint_reload": "not_yet_run",
+  "simulation_pilot": "not_yet_run",
+  "formal_evaluation": "not_yet_run"
+}

@@ -28,3 +28,5 @@ install-logs/
 third_party/
 installed-requirements.txt
 validation/images/
+external/
+.pi05-venv/
