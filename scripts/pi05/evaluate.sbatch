@@ -22,9 +22,10 @@ export PI05_PYTHON=${PI05_PYTHON:-$HOME/Projects/ReflexBench/.pi05-venv/bin/pyth
 export OPENPI_DATA_HOME="/shared/public/$(id -un)/ReflexBench/pi05/openpi-cache"
 export XLA_PYTHON_CLIENT_PREALLOCATE=false HF_HUB_OFFLINE=1 HF_DATASETS_OFFLINE=1
 export NO_PROXY="127.0.0.1,localhost,${NO_PROXY:-}" no_proxy="127.0.0.1,localhost,${no_proxy:-}"
+lock_root="/shared/public/$(id -un)/.locks/pi05-ports";mkdir -p "$lock_root"
 base_port=$((20000 + ($(id -u) - 2001) * 50));port=''
 for ((offset=3;offset<50;offset++)); do
-  candidate=$((base_port+offset));exec 8>".tmp/pi05-port-$candidate.lock"
+  candidate=$((base_port+offset));exec 8>"$lock_root/$(hostname -s)-$candidate.lock"
   if flock -n 8; then port=$candidate;break;fi
 done
 test -n "$port"

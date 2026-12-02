@@ -20,13 +20,15 @@ def wilson(successes,n):
 
 
 def aggregate(paths,expected,stage=None):
-    rows=[];pairs={};identities=set();cells=set();checks=[];pooled={}
+    rows=[];pairs={};identities=set();protocols=set();cells=set();checks=[];pooled={}
     for path in paths:
         value=json.loads(Path(path).read_text());c=value['config'];episodes=value['episodes']
         assert len(episodes)==expected==c['requested_episodes']
         assert c['control_frequency']==20 and c['delay_steps']==2 and c['action_horizon']==10
         assert c['timing_protocol']=='controlled_steps_v1'
         identities.add(c['policy_identity']['checkpoint_id'])
+        if stage:assert c['protocol']['protocol_id']==c['policy_identity']['protocol_id']
+        protocols.add(c.get('protocol',{}).get('protocol_id','unversioned'))
         key=(c['task'],c['speed'],c['seed'],c['inference_mode'],c['replan_steps'],c['background_scope'])
         assert key not in cells,'Duplicate experiment cell';cells.add(key)
         if stage:
@@ -63,6 +65,8 @@ def aggregate(paths,expected,stage=None):
             'failure_seconds_mean':statistics.mean(x['physical_duration_s'] for x in failures) if failures else None,
             'results_path':str(path)})
     assert len(identities)==1,'Mixed checkpoint content identities'
+    assert len(protocols)==1,'Mixed evaluation implementations'
+    if stage:assert 'unversioned' not in protocols
     if stage:
         speeds=[.25] if stage=='pilot' else [round(.1+.025*i,3) for i in range(13)]
         seeds=[10000] if stage=='pilot' else [10000,20000,30000]
@@ -82,7 +86,7 @@ def aggregate(paths,expected,stage=None):
             'successful_first_seconds_median':statistics.median(successful)/20 if successful else None,
             'successful_first_seconds_p90':percentile(successful,.9)/20 if successful else None,
             'failure_count':len(failed),'failure_timeout_count':sum(x['end_reason']=='timeout' for x in failed)})
-    return {'combined_seed_batches':combined,'checkpoint_id':next(iter(identities)),'stage':stage,'paired_initial_states_verified':bool(stage),'artifact_checks':checks,'cells':rows}
+    return {'protocol_id':next(iter(protocols)),'combined_seed_batches':combined,'checkpoint_id':next(iter(identities)),'stage':stage,'paired_initial_states_verified':bool(stage),'artifact_checks':checks,'cells':rows}
 
 
 if __name__=='__main__':

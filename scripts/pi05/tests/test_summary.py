@@ -37,6 +37,7 @@ class SummaryTests(unittest.TestCase):
                 for execute in (3,10):
                     root=Path(d)/f'{mode}{execute}';root.mkdir();(root/'videos').mkdir()
                     cell=self.cell(mode);cell['config']['replan_steps']=execute
+                    cell['config']['protocol']={'protocol_id':'test'};cell['config']['policy_identity']['protocol_id']='test'
                     cell['config']['requested_episodes']=20;cell['config']['policy_identity']['checkpoint']='/checkpoint'
                     cell['episodes']=[{**cell['episodes'][0],'episode_seed':10000+i} for i in range(20)]
                     path=root/'results.json';path.write_text(json.dumps(cell));paths.append(path)

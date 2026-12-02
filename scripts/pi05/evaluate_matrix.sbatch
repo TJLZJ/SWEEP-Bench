@@ -8,7 +8,12 @@
 #SBATCH --output=/shared/public/%u/SWEEP-Bench/logs/%x-%A_%a.log
 set -euo pipefail
 cd "$HOME/Projects/SWEEP-Bench"
-manifest=${1:?matrix JSON}
+manifest=${1:?matrix JSON};expected_digest=${2:?frozen manifest SHA256}
+actual_digest=$(sha256sum "$manifest" | cut -d" " -f1)
+test "$actual_digest" = "$expected_digest"
+export SWEEP_EVAL_PROTOCOL_ID=$(.venv/bin/python -c 'import json,sys;print(json.load(open(sys.argv[1]))["protocol"]["protocol_id"])' "$manifest")
+export SWEEP_CHECKPOINT_ID=$(.venv/bin/python -c 'import json,sys;print(json.load(open(sys.argv[1]))["checkpoint_id"])' "$manifest")
+.venv/bin/python -c 'import os,sys;sys.path.insert(0,"scripts/pi05");from protocol import identity;assert identity()["protocol_id"]==os.environ["SWEEP_EVAL_PROTOCOL_ID"]'
 mapfile -t args < <(.venv/bin/python - "$manifest" "${SLURM_ARRAY_TASK_ID:?}" <<'PY'
 import json,sys
 x=json.load(open(sys.argv[1]))['cells'][int(sys.argv[2])]

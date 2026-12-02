@@ -20,6 +20,8 @@ from sweep_bench.evaluation import make_env
 from sweep_bench.tasks.registry import build_randomization_config,get_task
 from sweep_bench.collection import episode_provenance
 from schedule import ChunkSchedule
+from actions import physical_targets,controller_targets
+from protocol import identity as protocol_identity
 from sweep_bench.tasks.conveyor_base.placements import resolve_background_pool
 
 
@@ -50,12 +52,7 @@ def png(image):
 
 
 def env_action(target,device):
-    target=np.asarray(target,dtype=np.float32).copy()
-    lo=np.array([-2.8973,-1.7628,-2.8973,-3.0718,-2.8973,-.0175,-2.8973])
-    hi=np.array([2.8973,1.7628,2.8973,-.0698,2.8973,3.7525,2.8973])
-    target[:7]=np.clip(target[:7],lo,hi)
-    target[7]=np.clip(2*target[7]-1,-1,1)
-    return torch.as_tensor(target[None],device=device)
+    return torch.as_tensor(controller_targets(target)[None],device=device)
 
 
 def verify_gpu():
@@ -95,11 +92,16 @@ def main():
         req=urllib.request.Request(a.server_url+path,None if data is None else json.dumps(data).encode(),
                                    headers={'Content-Type':'application/json'})
         with opener.open(req,timeout=180) as response:return json.load(response)
-    identity=rpc('/info');assert identity['task']==a.task and identity['action_horizon']==10
+    protocol=protocol_identity()
+    if os.environ.get('SWEEP_EVAL_PROTOCOL_ID'):assert protocol['protocol_id']==os.environ['SWEEP_EVAL_PROTOCOL_ID']
+    identity=rpc('/info')
+    assert identity['protocol_id']==protocol['protocol_id']
+    if os.environ.get('SWEEP_CHECKPOINT_ID'):assert identity['checkpoint_id']==os.environ['SWEEP_CHECKPOINT_ID']
+    assert identity['task']==a.task and identity['action_horizon']==10
     horizon=identity['action_horizon'];schedule=ChunkSchedule(horizon,a.execute,2,a.mode)
     torch.set_num_threads(4);pci=verify_gpu();rows=[];request_id=0
     (a.output/'videos').mkdir()
-    config={'task':a.task,'action_horizon':horizon,'replan_steps':a.execute,'inference_mode':a.mode,
+    config={'protocol':protocol,'task':a.task,'action_horizon':horizon,'replan_steps':a.execute,'inference_mode':a.mode,
         'timing_protocol':'controlled_steps_v1','delay_steps':2,'control_frequency':20,'seed':a.seed,
         'speed':a.speed,'background_scope':('official_full_185' if a.backgrounds=='passing' else 'official_table_subset'),'background_pool':plain(pool),'policy_identity':identity,
         'platform_style':'box','requested_episodes':a.episodes}
@@ -119,7 +121,7 @@ def main():
                 encoded=json.dumps(initial,sort_keys=True,allow_nan=False)
                 initial_hash=hashlib.sha256(encoded.encode()).hexdigest()
                 initials.write(json.dumps({'episode_seed':seed,'initial_state_sha256':initial_hash,'state':initial})+'\n')
-                rpc('/reset',{'episode_id':seed});schedule.reset();hold=state_from_obs(obs);frames=[];step=0;first=None;done=False
+                rpc('/reset',{'episode_id':seed});schedule.reset();hold=physical_targets(state_from_obs(obs));frames=[];step=0;first=None;done=False
                 while not done:
                     images=images_from_obs(obs);state=state_from_obs(obs);prefix,end=schedule.prefix(hold)
                     request={'control_mode':'joint_pos','num_envs':1,'episode_id':seed,'request_id':request_id,
@@ -129,8 +131,8 @@ def main():
                         'images':{k:[png(v)] for k,v in images.items()}}
                     result=rpc('/predict',request);assert result['episode_id']==seed and result['request_id']==request_id
                     trace.write(json.dumps({'event':'request','episode_seed':seed,'request_id':request_id,
-                        'observation_step':step,'ready_step':step+2,'wall_latency_s':result['latency_s']})+'\n')
-                    chunk=np.asarray(result['actions'][0],dtype=np.float32)
+                        'observation_step':step,'ready_step':step+2,'wall_latency_s':result['latency_s'],'raw_action_chunk':result['actions'][0]})+'\n')
+                    chunk=physical_targets(result['actions'][0])
                     for source,target in schedule.cycle(chunk,hold):
                         # Sync holds the previous command while the moving world advances.
                         if target is not None:hold=np.asarray(target,dtype=np.float32)

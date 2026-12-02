@@ -18,6 +18,7 @@ from openpi.shared import nnx_utils, normalize
 from sweep_config import make_config
 from rtc import RTCPolicy
 from checkpoint_manifest import verify
+from protocol import identity as protocol_identity
 
 
 class Runtime:
@@ -122,7 +123,7 @@ def main():
         warmup_times[mode]=runtime.predict({**warmup,"request_id":request,"inference_mode":mode})["latency_s"]
     runtime.episode=None;runtime.last_request=-1
     runtime.stats.update(predictions=0,resets=0,latencies_s=[],warmup_s=warmup_times)
-    info={"action_dim":8,"action_horizon":runtime.horizon,"control_mode":"joint_pos",
+    info={"protocol_id":protocol_identity()["protocol_id"],"action_dim":8,"action_horizon":runtime.horizon,"control_mode":"joint_pos",
         "control_frequency":20,"model_name":"pi05","task":runtime.task,"prompt":runtime.prompt,"modes":["sync","async","rtc"],
         "run_id":args.run_id,"pid":os.getpid(),"checkpoint":str(runtime.checkpoint.resolve()),
         "checkpoint_id":runtime.identity['checkpoint_id'],"training_step":runtime.identity['training_step']}
