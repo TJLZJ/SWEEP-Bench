@@ -72,8 +72,9 @@ class SlotTests(unittest.TestCase):
         self.assertEqual(d.active_count(rows),4)
 
     def test_uncertain_throttle_stops_and_does_not_submit_on_restart(self):
-        with mock.patch.object(d.subprocess,'run',side_effect=subprocess.TimeoutExpired('scontrol',30)):
-            with self.assertRaises(subprocess.TimeoutExpired):d.run(self.plan)
+        with mock.patch.object(d.subprocess,'run',side_effect=subprocess.TimeoutExpired('scontrol',30)), \
+             mock.patch.object(d,'throttle',side_effect=['verified',AssertionError('unverified')]):
+            with self.assertRaisesRegex(AssertionError,'unverified'):d.run(self.plan)
         with mock.patch.object(d.subprocess,'check_output') as query:
             with self.assertRaisesRegex(AssertionError,'uncertain throttle'):d.run(self.plan)
         query.assert_not_called()
@@ -87,10 +88,13 @@ class SlotTests(unittest.TestCase):
             return '999999|COMPLETED|0:0\n'
         def mutate(cmd,**kwargs):
             if cmd[-1]=='ArrayTaskThrottle=4':raise subprocess.TimeoutExpired(cmd,30)
+        def verify(job,target):
+            if target==4 and calls:raise AssertionError('restore unverified')
+            return 'verified'
         with mock.patch.object(d,'allocation_rows',return_value=self.allocations(3)), \
              mock.patch.object(d.subprocess,'check_output',side_effect=query), \
-             mock.patch.object(d.subprocess,'run',side_effect=mutate):
-            with self.assertRaises(subprocess.TimeoutExpired):d.run(self.plan)
+             mock.patch.object(d.subprocess,'run',side_effect=mutate),mock.patch.object(d,'throttle',side_effect=verify):
+            with self.assertRaisesRegex(AssertionError,'restore unverified'):d.run(self.plan)
         with mock.patch.object(d.subprocess,'check_output',side_effect=query),mock.patch.object(d.subprocess,'run') as resume:
             d.run(self.plan)
         self.assertEqual(sum(x[0]=='sbatch' for x in calls),1)
@@ -152,6 +156,15 @@ class SlotTests(unittest.TestCase):
              mock.patch.object(d.subprocess,'check_output',side_effect=query),mock.patch.object(d.subprocess,'run',side_effect=mutate):
             d.run(self.plan)
         self.assertEqual([x for x in actions if x[0]=='scancel'],[['scancel','999999']])
+
+    def test_finished_array_errors_accept_only_verified_shared_limit(self):
+        error=subprocess.CalledProcessError(1,['scontrol'],stderr='194482_40,42: Job has already finished')
+        with mock.patch.object(d.subprocess,'run',side_effect=error):
+            self.assertEqual(d.update_throttle(self.root,'194482',3,['scontrol']),'verified')
+        evidence=json.loads((self.root/'throttle-3-operation.json').read_text())
+        self.assertEqual(evidence['returncode'],1)
+        with mock.patch.object(d.subprocess,'run',side_effect=error),mock.patch.object(d,'throttle',side_effect=AssertionError('still4')):
+            with self.assertRaisesRegex(AssertionError,'still4'):d.update_throttle(self.root,'194482',3,['scontrol'])
 
 
 if __name__=='__main__':unittest.main()

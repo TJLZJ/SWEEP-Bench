@@ -25,8 +25,23 @@ def restore(state_path, state, array, outcome):
     state.update(status='restore_intent', outcome=outcome,
                  restore_command=['scontrol', 'update', f'JobId={array}', 'ArrayTaskThrottle=4'])
     atomic(state_path, state)
-    subprocess.run(state['restore_command'], check=True, timeout=30)
-    state.update(status='restored', after=throttle(array, 4), finished_at=time.time());atomic(state_path, state)
+    after = update_throttle(state_path.parent, array, 4, state['restore_command'])
+    state.update(status='restored', after=after, finished_at=time.time());atomic(state_path, state)
+
+
+def update_throttle(out, array, target, command):
+    """scontrol may report finished array elements although the shared limit changed."""
+    try:
+        subprocess.run(command, check=True, capture_output=True, text=True, timeout=30)
+        operation = {'returncode': 0}
+    except subprocess.CalledProcessError as exc:
+        operation = {'returncode': exc.returncode, 'stdout': exc.stdout, 'stderr': exc.stderr}
+    except subprocess.TimeoutExpired as exc:
+        operation = {'error': repr(exc)}
+    atomic(out / f'throttle-{target}-operation.json', {**operation, 'command': command, 'time': time.time()})
+    observed = throttle(array, target)  # All extant records, correct owner/array; fail closed if not verified.
+    atomic(out / f'throttle-{target}-readback.json', {'raw': observed, 'time': time.time()})
+    return observed
 
 
 def throttle(job, expected):
@@ -73,8 +88,8 @@ def run(plan_path):
         if state['status'] == 'created':
             command = ['scontrol', 'update', f'JobId={array}', 'ArrayTaskThrottle=3']
             state.update(status='throttle_intent', command=command);atomic(state_path, state)
-            subprocess.run(command, check=True, timeout=30)
-            state.update(status='waiting_slot', throttle_after=throttle(array, 3));atomic(state_path, state)
+            after = update_throttle(out, array, 3, command)
+            state.update(status='waiting_slot', throttle_after=after);atomic(state_path, state)
         assert state['status'] != 'throttle_intent', 'Reconcile uncertain throttle update before restart'
         if state['status'] == 'restore_intent' and 'diagnostic_job_id' not in state:
             assert not (out / 'submission-intent.json').exists() or state['outcome'] == 'submission_rejected'
