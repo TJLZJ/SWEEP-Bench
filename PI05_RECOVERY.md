@@ -161,3 +161,40 @@ After switching observers, retain the incident path and placement path on every
 restart. `placement-completion.json` binds the final strict aggregate to this
 scheduling evidence. This avoids a repeatedly implicated placement; it does not
 prove a hardware or driver root cause has been eliminated.
+
+## Single instrumented diagnostic
+
+`diagnose_render.py` runs one diagnostic-only seed 30022 episode with the same
+checkpoint, Async E3, H10, speed 0.125 and background selection as cell 32.
+It loads the frozen evaluation module before wrapping native step and sensor
+observation calls. Each additional state read and host synchronization has a
+durable before/after marker; actual robot/object states and all camera poses are
+recorded with non-finite locations. Native errors propagate unchanged. The
+existing watchdog ignores these diagnostic logs and still diagnoses and cleans
+the entire process tree if evaluation trace progress stalls.
+
+These reads, host synchronization and fsync change wall-clock execution. A
+successful diagnostic episode cannot prove the original hang has been fixed.
+Its initial scene/images and policy commands must be compared with the original
+cell; its output under `recovery-v1/diagnostic-seed30022/<job>` is never accepted
+as a formal route or a retry attempt.
+
+`diagnostic_slot.py` runs in remote tmux and records an audited throttle change
+from four to three on the existing array. It waits until no more than three
+tasks hold allocations before submitting exactly one one-GPU diagnostic with
+`--exclude=node2 --no-requeue`. Intent is durable before submission; an unknown
+receipt stops without resubmission. After accounting confirms a terminal state
+and the diagnostic is absent from the queue, it restores array throttle four.
+Accounting faults retain the reserved slot and retry reads. Restart follows the
+same receipt; uncertain throttle changes stop for inspection. Existing running
+tasks retain their allocations throughout.
+Waiting for an array slot is bounded to 900 seconds. A diagnostic still pending
+after 600 seconds receives cancellation of that receipted diagnostic ID only;
+the authorized deadline also allows cancelling it if it races to running after
+the pending snapshot. Its partial output is preserved and it is not retried.
+The reservation remains until terminal confirmation and removal from the queue.
+Definitive controller submission rejection restores throttle four immediately.
+An ambiguous submission or throttle acknowledgement remains fail-closed for
+reconciliation, because restoring capacity without knowing whether a job exists
+could exceed the four-GPU limit. The submitted worker verifies its own source
+SHA before loading the frozen experiment.
