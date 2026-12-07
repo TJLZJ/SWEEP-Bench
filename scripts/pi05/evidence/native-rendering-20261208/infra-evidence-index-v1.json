@@ -1,0 +1,362 @@
+{
+  "schema": 1,
+  "time": 1796669690.5806036,
+  "plan_sha256": "8458d86c6144966cfbeb59a0130f0be9f80605ad4d705f708f16091ad862204f",
+  "protocol_id": "38b1dfb04ce9b5ca9257c9b2bcb7ee520509d38350d85bcfbfdd56873d004c2b",
+  "checkpoint_id": "b0cd6733571218855cd26eb16ab05668db670a17cc9a6816d7159f0ae2507c88",
+  "native_incident_count": 7,
+  "device_lost_count": 4,
+  "watchdog_stall_count": 3,
+  "preserved_new_attempt_partial_episodes": 158,
+  "preserved_original_partial_episodes": 135,
+  "incidents": [
+    {
+      "job_id": "194482_21",
+      "index": 21,
+      "condition": {
+        "checkpoint": "/shared/public/jianzhongchen/SWEEP-Bench/pi05/checkpoints/formal/b0cd6733571218855cd26eb16ab05668db670a17cc9a6816d7159f0ae2507c88",
+        "mode": "async",
+        "execute": 10,
+        "seed": 10000,
+        "episodes": 50,
+        "speed": 0.125,
+        "backgrounds": "passing"
+      },
+      "slurm": [
+        "194482_21",
+        "FAILED",
+        "1:0",
+        "node2",
+        "2026-12-07T20:13:48",
+        "2026-12-07T20:34:36",
+        "sweep-recovery-plan-8458d86c6144966cfbeb59a0130f0be9f80605ad4d705f708f16091ad862204f"
+      ],
+      "gpu_uuid": "GPU-9a17672c-2930-2114-4922-a8be782571ad",
+      "watchdog_status": "command_failed",
+      "returncode": 1,
+      "completed_partial_episodes": 36,
+      "episode_seed": 10036,
+      "background": [
+        "ai2thor",
+        2
+      ],
+      "last_completed_step": 103,
+      "last_completed_sim_seconds": 5.15,
+      "next_blocked_or_error_step": 104,
+      "preserved_partial_directory": "/shared/public/jianzhongchen/SWEEP-Bench/pi05/evaluations/194482_21-async-e10-s10000-v0.125/episodes",
+      "progress_file_present": true,
+      "files_sha256": {
+        "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/attempts/194482_21/started.json": "d0aab2f33d43dd422335e55eaf6348a2c0cd5524b66bfd1042199970fffb3742",
+        "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/attempts/194482_21/exit.json": "22b52f1840e3c0970a4e31ff8a1f660921e02a6efc41358270c95c488bbd8d60",
+        "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/attempts/194482_21/resources.jsonl": "a4b6629e259233f1614ffc57a2f6e7d2c0fa854f8bcd9d149feac507042d8e1b",
+        "/shared/public/jianzhongchen/SWEEP-Bench/pi05/evaluations/194482_21-async-e10-s10000-v0.125/episodes/workers/episode_0036/trace.jsonl": "f79c09a8fed72a72962cf0fa3b6cd3e72a64b656f1d7ec504070a4fd73ce4ad3",
+        "/shared/public/jianzhongchen/SWEEP-Bench/pi05/evaluations/194482_21-async-e10-s10000-v0.125/episodes/workers/episode_0036/initial-states.jsonl": "92f51eee4798ea2a49abd7480879a0ba5e51779665f37f131b3cf8eee467008c",
+        "/shared/public/jianzhongchen/SWEEP-Bench/pi05/evaluations/194482_21-async-e10-s10000-v0.125/episodes/workers/episode_0036.log": "2f68fef0cb85fa44b0c95848a9ebc533b9fab808e0184e315922483f59f73cf1",
+        "/shared/public/jianzhongchen/SWEEP-Bench/pi05/evaluations/194482_21-async-e10-s10000-v0.125/episodes/progress.json": "0cdbfe861ad517f294c2f2eed99508839cb1e52adb9560053df47713a52d7ca9",
+        "/shared/public/jianzhongchen/SWEEP-Bench/pi05/evaluations/194482_21-async-e10-s10000-v0.125/episodes/failure.json": "5e88c7a099eef03e1d2c5d851f06deab3da867eb74e74e02537d7458957bfff1",
+        "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/incidents/194482_21/adjudication.json": "8d4baaca1327ad166f556eb0c1162266c4f48214786db511b9dc8c0a06d273ad"
+      }
+    },
+    {
+      "job_id": "194482_32",
+      "index": 32,
+      "condition": {
+        "checkpoint": "/shared/public/jianzhongchen/SWEEP-Bench/pi05/checkpoints/formal/b0cd6733571218855cd26eb16ab05668db670a17cc9a6816d7159f0ae2507c88",
+        "mode": "async",
+        "execute": 3,
+        "seed": 30000,
+        "episodes": 50,
+        "speed": 0.125,
+        "backgrounds": "passing"
+      },
+      "slurm": [
+        "194482_32",
+        "FAILED",
+        "75:0",
+        "node3",
+        "2026-12-07T21:35:53",
+        "2026-12-07T21:58:52",
+        "sweep-recovery-plan-8458d86c6144966cfbeb59a0130f0be9f80605ad4d705f708f16091ad862204f"
+      ],
+      "gpu_uuid": "GPU-f7494991-b325-8720-65d0-c18d7f414e92",
+      "watchdog_status": "stalled",
+      "returncode": 75,
+      "completed_partial_episodes": 22,
+      "episode_seed": 30022,
+      "background": [
+        "ai2thor",
+        2
+      ],
+      "last_completed_step": 37,
+      "last_completed_sim_seconds": 1.85,
+      "next_blocked_or_error_step": 38,
+      "preserved_partial_directory": "/shared/public/jianzhongchen/SWEEP-Bench/pi05/evaluations/194482_32-async-e3-s30000-v0.125/episodes",
+      "progress_file_present": true,
+      "files_sha256": {
+        "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/attempts/194482_32/started.json": "09c60fc950e8085d3db78d168b8d889658daa753ae6d1dcf1f703229eb372e90",
+        "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/attempts/194482_32/exit.json": "379c75778cd09459ff8ab31815f8088d43777f458f7c8c4f13291e3a7c661d43",
+        "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/attempts/194482_32/resources.jsonl": "839f36daa6c2ff5afaac6125b764f9922e3ee9b5afd0cfb805a0d27baa4d6473",
+        "/shared/public/jianzhongchen/SWEEP-Bench/pi05/evaluations/194482_32-async-e3-s30000-v0.125/episodes/workers/episode_0022/trace.jsonl": "6c6fce4d6c6728f49bb79b64323fd74a969e63906e0a13af9376bc2d76f09ab7",
+        "/shared/public/jianzhongchen/SWEEP-Bench/pi05/evaluations/194482_32-async-e3-s30000-v0.125/episodes/workers/episode_0022/initial-states.jsonl": "e5eecf2d45d5d692e2635a656e8c8234d51f886e779ee0f96ee83452138a0bc7",
+        "/shared/public/jianzhongchen/SWEEP-Bench/pi05/evaluations/194482_32-async-e3-s30000-v0.125/episodes/workers/episode_0022.log": "facf23ea4064af48e5884ecf2d38862f6367ae3eecc768f9c99c9aad9a486534",
+        "/shared/public/jianzhongchen/SWEEP-Bench/pi05/evaluations/194482_32-async-e3-s30000-v0.125/episodes/progress.json": "babdba76a5cb84de190b93bc81ef21105660d396cc52e687274454138bd72823",
+        "/shared/public/jianzhongchen/SWEEP-Bench/pi05/evaluations/194482_32-async-e3-s30000-v0.125/episodes/failure.json": "fa860d29b14e69b016323e58999a337807a49e051e652ec67dec7fb41abd49d0",
+        "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/attempts/194482_32/diagnostics/stall.json": "dab2269a1d2f0797a06b8ba4affe23fd010ee08531fbe1364ef4390f8a4c88c8",
+        "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/attempts/194482_32/diagnostics/2496279.stack.log": "4156612679f6e4d77f4b2799006504922b6c11189f278733426f85b527aa2837",
+        "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/attempts/194482_32/diagnostics/2443898.stack.log": "5b99b4beeb8ce88bc0206fe23cbb28a06010770a936d71002d82a4f6ca71dcd1",
+        "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/attempts/194482_32/diagnostics/2440194.stack.log": "44d13caea70ed84aa1fd6db8aab4ee6bf0c0d00dd2feea2032e605e0aedf756e"
+      }
+    },
+    {
+      "job_id": "194482_33",
+      "index": 33,
+      "condition": {
+        "checkpoint": "/shared/public/jianzhongchen/SWEEP-Bench/pi05/checkpoints/formal/b0cd6733571218855cd26eb16ab05668db670a17cc9a6816d7159f0ae2507c88",
+        "mode": "async",
+        "execute": 10,
+        "seed": 30000,
+        "episodes": 50,
+        "speed": 0.125,
+        "backgrounds": "passing"
+      },
+      "slurm": [
+        "194482_33",
+        "FAILED",
+        "75:0",
+        "node2",
+        "2026-12-07T21:37:18",
+        "2026-12-07T21:54:26",
+        "sweep-recovery-plan-8458d86c6144966cfbeb59a0130f0be9f80605ad4d705f708f16091ad862204f"
+      ],
+      "gpu_uuid": "GPU-9a17672c-2930-2114-4922-a8be782571ad",
+      "watchdog_status": "stalled",
+      "returncode": 75,
+      "completed_partial_episodes": 22,
+      "episode_seed": 30022,
+      "background": [
+        "ai2thor",
+        2
+      ],
+      "last_completed_step": 61,
+      "last_completed_sim_seconds": 3.05,
+      "next_blocked_or_error_step": 62,
+      "preserved_partial_directory": "/shared/public/jianzhongchen/SWEEP-Bench/pi05/evaluations/194482_33-async-e10-s30000-v0.125/episodes",
+      "progress_file_present": true,
+      "files_sha256": {
+        "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/attempts/194482_33/started.json": "da5297bd00ca7a0cbbcf240260136ef508b6ed9933968c9bbc697b838cd2feee",
+        "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/attempts/194482_33/exit.json": "c0babbb18c9dcce41f2db60dc97669c5af24947baed8cb0d95a9ea06a4b96477",
+        "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/attempts/194482_33/resources.jsonl": "2979f81f054af35487dd4652803c82bb678345c342cfc98eec27c6f7f8ab8faf",
+        "/shared/public/jianzhongchen/SWEEP-Bench/pi05/evaluations/194482_33-async-e10-s30000-v0.125/episodes/workers/episode_0022/trace.jsonl": "8156450f196d48a0c695c5aae0f13f55efbf664fd5545283c2e70c8f43aab8ad",
+        "/shared/public/jianzhongchen/SWEEP-Bench/pi05/evaluations/194482_33-async-e10-s30000-v0.125/episodes/workers/episode_0022/initial-states.jsonl": "e5eecf2d45d5d692e2635a656e8c8234d51f886e779ee0f96ee83452138a0bc7",
+        "/shared/public/jianzhongchen/SWEEP-Bench/pi05/evaluations/194482_33-async-e10-s30000-v0.125/episodes/workers/episode_0022.log": "ba08718353c17c18fe3aee2d9cf5b95efc1e8cbadda50f5498c6538be0e6a3ed",
+        "/shared/public/jianzhongchen/SWEEP-Bench/pi05/evaluations/194482_33-async-e10-s30000-v0.125/episodes/progress.json": "056819289a385fa3650d00c5a169c68f467adb6b8a3e620ed8806ebf0c381b84",
+        "/shared/public/jianzhongchen/SWEEP-Bench/pi05/evaluations/194482_33-async-e10-s30000-v0.125/episodes/failure.json": "fa860d29b14e69b016323e58999a337807a49e051e652ec67dec7fb41abd49d0",
+        "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/attempts/194482_33/diagnostics/stall.json": "8e31a20bc05aafc736431a58e9337545119635efb82d217b1995066cf6048d40",
+        "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/attempts/194482_33/diagnostics/2906673.stack.log": "e8d0dd804449f549651e72fd1e281cf501b4f85edd3e7a9325843c84ae6313db",
+        "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/attempts/194482_33/diagnostics/2902053.stack.log": "6674d3165c201c888b2d3602d19acd255648f090e96eaec0a971dc30ae7b98bb",
+        "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/attempts/194482_33/diagnostics/2948572.stack.log": "edf7126cb60ebf8b56c2c586ecbe2fd77da9f7a2ae833d6fdbc0d578ba6c339a"
+      }
+    },
+    {
+      "job_id": "194482_42",
+      "index": 42,
+      "condition": {
+        "checkpoint": "/shared/public/jianzhongchen/SWEEP-Bench/pi05/checkpoints/formal/b0cd6733571218855cd26eb16ab05668db670a17cc9a6816d7159f0ae2507c88",
+        "mode": "sync",
+        "execute": 3,
+        "seed": 20000,
+        "episodes": 50,
+        "speed": 0.15,
+        "backgrounds": "passing"
+      },
+      "slurm": [
+        "194482_42",
+        "FAILED",
+        "1:0",
+        "node3",
+        "2026-12-07T22:39:37",
+        "2026-12-07T22:52:19",
+        "sweep-recovery-plan-8458d86c6144966cfbeb59a0130f0be9f80605ad4d705f708f16091ad862204f"
+      ],
+      "gpu_uuid": "GPU-2ea2886e-efdd-a3d5-8070-40da4f2180f3",
+      "watchdog_status": "command_failed",
+      "returncode": 1,
+      "completed_partial_episodes": 21,
+      "episode_seed": 20021,
+      "background": [
+        "ai2thor",
+        8
+      ],
+      "last_completed_step": 88,
+      "last_completed_sim_seconds": 4.4,
+      "next_blocked_or_error_step": 89,
+      "preserved_partial_directory": "/shared/public/jianzhongchen/SWEEP-Bench/pi05/evaluations/194482_42-sync-e3-s20000-v0.15/episodes",
+      "progress_file_present": true,
+      "files_sha256": {
+        "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/attempts/194482_42/started.json": "531b2ad23159012c7cd08c0493644f224cfdd3bcfd118733ba21503bc2b2d392",
+        "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/attempts/194482_42/exit.json": "391ac84c7f58e3a691d70209ffbaab99eb4aba8aa18aafb14405e441e2076444",
+        "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/attempts/194482_42/resources.jsonl": "a4bcd135d7ccf9d45b454cb63283c6c977a2de601ffbf252420feb08c3670d4d",
+        "/shared/public/jianzhongchen/SWEEP-Bench/pi05/evaluations/194482_42-sync-e3-s20000-v0.15/episodes/workers/episode_0021/trace.jsonl": "988c539fa7ef3d226159ae46fba57c144eb2e71e885455b5f720bd52434045df",
+        "/shared/public/jianzhongchen/SWEEP-Bench/pi05/evaluations/194482_42-sync-e3-s20000-v0.15/episodes/workers/episode_0021/initial-states.jsonl": "bf076e58dd627c256810d1c01576cc6ee683c49fd8f56fa89f0fdc79753186c1",
+        "/shared/public/jianzhongchen/SWEEP-Bench/pi05/evaluations/194482_42-sync-e3-s20000-v0.15/episodes/workers/episode_0021.log": "8749cd6436d66d93e1ca631830db068c021df058cc9ad8b2f2db030b3ae4b9c1",
+        "/shared/public/jianzhongchen/SWEEP-Bench/pi05/evaluations/194482_42-sync-e3-s20000-v0.15/episodes/progress.json": "9ef958aea5a0267e1274be84557ccb9f964b53b2ad662b1c73ca902fbb148acc",
+        "/shared/public/jianzhongchen/SWEEP-Bench/pi05/evaluations/194482_42-sync-e3-s20000-v0.15/episodes/failure.json": "8961055fde10c83e270654ce882ae9e085f90d4f24b7ae103e3c856f9de3b9a6",
+        "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/incidents/194482_42/adjudication.json": "103c099c7afd2957057db52766cf676e39b8f2cd1379f4848dc01df0d3edc71a"
+      }
+    },
+    {
+      "job_id": "194482_73",
+      "index": 73,
+      "condition": {
+        "checkpoint": "/shared/public/jianzhongchen/SWEEP-Bench/pi05/checkpoints/formal/b0cd6733571218855cd26eb16ab05668db670a17cc9a6816d7159f0ae2507c88",
+        "mode": "sync",
+        "execute": 10,
+        "seed": 10000,
+        "episodes": 50,
+        "speed": 0.2,
+        "backgrounds": "passing"
+      },
+      "slurm": [
+        "194482_73",
+        "FAILED",
+        "1:0",
+        "node3",
+        "2026-12-08T02:00:10",
+        "2026-12-08T02:02:25",
+        "sweep-recovery-plan-8458d86c6144966cfbeb59a0130f0be9f80605ad4d705f708f16091ad862204f"
+      ],
+      "gpu_uuid": "GPU-2ea2886e-efdd-a3d5-8070-40da4f2180f3",
+      "watchdog_status": "command_failed",
+      "returncode": 1,
+      "completed_partial_episodes": 0,
+      "episode_seed": 10000,
+      "background": [
+        "ai2thor",
+        0
+      ],
+      "last_completed_step": 70,
+      "last_completed_sim_seconds": 3.5,
+      "next_blocked_or_error_step": 71,
+      "preserved_partial_directory": "/shared/public/jianzhongchen/SWEEP-Bench/pi05/evaluations/194482_73-sync-e10-s10000-v0.2/episodes",
+      "progress_file_present": false,
+      "files_sha256": {
+        "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/attempts/194482_73/started.json": "79104de1c27f292854ba5fe5cab48a5cac1a53079a08b2be81203adce3df6222",
+        "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/attempts/194482_73/exit.json": "4b6a8b33bbc5a7a1925400ceb13b0e563a67835ccdf020fde55426b4b294e246",
+        "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/attempts/194482_73/resources.jsonl": "bc911c24aaff35b1e93ffa02eae86f549499104490e12a33bd0fdfd0b945478a",
+        "/shared/public/jianzhongchen/SWEEP-Bench/pi05/evaluations/194482_73-sync-e10-s10000-v0.2/episodes/workers/episode_0000/trace.jsonl": "ea7faa9e534faf632abf910e815c6468f7502ed243369b2f3afb05ccadf744c4",
+        "/shared/public/jianzhongchen/SWEEP-Bench/pi05/evaluations/194482_73-sync-e10-s10000-v0.2/episodes/workers/episode_0000/initial-states.jsonl": "f330ac9621df0d629937e0c4201dbbeed785c1b962427b8420796a44a0e7729c",
+        "/shared/public/jianzhongchen/SWEEP-Bench/pi05/evaluations/194482_73-sync-e10-s10000-v0.2/episodes/workers/episode_0000.log": "49d814cce312306c5b1679af242f040a6f5024d5a84cb1fe47ebd5a8bb2e251e",
+        "/shared/public/jianzhongchen/SWEEP-Bench/pi05/evaluations/194482_73-sync-e10-s10000-v0.2/episodes/failure.json": "6396e807ede1fd651cc8c0b0ca4a016876bba243ffa552c03117594bcdfd8ddb",
+        "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/incidents/194482_73/adjudication.json": "cad2eb17b9bd358714b033ce1a439bd73428b1da42d78aacf27f71859c01f33f"
+      }
+    },
+    {
+      "job_id": "194482_77",
+      "index": 77,
+      "condition": {
+        "checkpoint": "/shared/public/jianzhongchen/SWEEP-Bench/pi05/checkpoints/formal/b0cd6733571218855cd26eb16ab05668db670a17cc9a6816d7159f0ae2507c88",
+        "mode": "rtc",
+        "execute": 10,
+        "seed": 10000,
+        "episodes": 50,
+        "speed": 0.2,
+        "backgrounds": "passing"
+      },
+      "slurm": [
+        "194482_77",
+        "FAILED",
+        "75:0",
+        "node5",
+        "2026-12-08T02:20:41",
+        "2026-12-08T02:43:15",
+        "sweep-recovery-plan-8458d86c6144966cfbeb59a0130f0be9f80605ad4d705f708f16091ad862204f"
+      ],
+      "gpu_uuid": "GPU-ff7d13ac-eefe-afd4-15c8-6c5f23c4feb9",
+      "watchdog_status": "stalled",
+      "returncode": 75,
+      "completed_partial_episodes": 36,
+      "episode_seed": 10036,
+      "background": [
+        "ai2thor",
+        2
+      ],
+      "last_completed_step": 58,
+      "last_completed_sim_seconds": 2.9,
+      "next_blocked_or_error_step": 59,
+      "preserved_partial_directory": "/shared/public/jianzhongchen/SWEEP-Bench/pi05/evaluations/194482_77-rtc-e10-s10000-v0.2/episodes",
+      "progress_file_present": true,
+      "files_sha256": {
+        "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/attempts/194482_77/started.json": "b3876ce510eeec462204794652e8e34be001a46ab4ab07c6682e2b655d409dda",
+        "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/attempts/194482_77/exit.json": "5e6552b1c8a84b86f58b8265767f75de11625a33f4258847a5e91dbb10a5d8f4",
+        "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/attempts/194482_77/resources.jsonl": "5aaa483a3e4092841adcd048241c678db1a02bd761c363c56e24f7a0506b3695",
+        "/shared/public/jianzhongchen/SWEEP-Bench/pi05/evaluations/194482_77-rtc-e10-s10000-v0.2/episodes/workers/episode_0036/trace.jsonl": "33747afd984f3bdc3d902f2dd5c58b838ef85e2fd873c44a277619857cdaec58",
+        "/shared/public/jianzhongchen/SWEEP-Bench/pi05/evaluations/194482_77-rtc-e10-s10000-v0.2/episodes/workers/episode_0036/initial-states.jsonl": "4adce6ee27075645ab81cb01df787f5e1c6ad4d4f05ced97c561cfffa66bc04b",
+        "/shared/public/jianzhongchen/SWEEP-Bench/pi05/evaluations/194482_77-rtc-e10-s10000-v0.2/episodes/workers/episode_0036.log": "7f783e558be9eeda7b087b5016cf613b792864d3ca9c773b2ae8a124df60e2d4",
+        "/shared/public/jianzhongchen/SWEEP-Bench/pi05/evaluations/194482_77-rtc-e10-s10000-v0.2/episodes/progress.json": "7549f28351451accf268edaf80078efb66ca01cd77c9e5b7d2a1c1a10bb65215",
+        "/shared/public/jianzhongchen/SWEEP-Bench/pi05/evaluations/194482_77-rtc-e10-s10000-v0.2/episodes/failure.json": "032637a1f043f4f42dd9e9765d8d6508332420e918ae6f7ccaa0aa0a32305c21",
+        "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/attempts/194482_77/diagnostics/stall.json": "7ee050720432d2fee1a3d61f4d5c3715472233c65c35228360e39e8704c88ed2",
+        "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/attempts/194482_77/diagnostics/1388004.stack.log": "523bb208948c2a9ec2274630d8076391ac86c61c5114252209d26817b519efd1",
+        "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/attempts/194482_77/diagnostics/1381291.stack.log": "9eefa917b14bf91dcd2961e7d0dd63b15c9375827429c662b3f8871e2fcd9a4e",
+        "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/attempts/194482_77/diagnostics/1446514.stack.log": "f828c8d8900102e76ec492e7caf0b62372b4792f2ac0dbb76b486ba735c045f7"
+      }
+    },
+    {
+      "job_id": "194482_79",
+      "index": 79,
+      "condition": {
+        "checkpoint": "/shared/public/jianzhongchen/SWEEP-Bench/pi05/checkpoints/formal/b0cd6733571218855cd26eb16ab05668db670a17cc9a6816d7159f0ae2507c88",
+        "mode": "sync",
+        "execute": 10,
+        "seed": 20000,
+        "episodes": 50,
+        "speed": 0.2,
+        "backgrounds": "passing"
+      },
+      "slurm": [
+        "194482_79",
+        "FAILED",
+        "1:0",
+        "node5",
+        "2026-12-08T02:29:24",
+        "2026-12-08T02:42:06",
+        "sweep-recovery-plan-8458d86c6144966cfbeb59a0130f0be9f80605ad4d705f708f16091ad862204f"
+      ],
+      "gpu_uuid": "GPU-aa000300-0544-a4ac-1e3a-03a11df2905e",
+      "watchdog_status": "command_failed",
+      "returncode": 1,
+      "completed_partial_episodes": 21,
+      "episode_seed": 20021,
+      "background": [
+        "ai2thor",
+        8
+      ],
+      "last_completed_step": 123,
+      "last_completed_sim_seconds": 6.15,
+      "next_blocked_or_error_step": 124,
+      "preserved_partial_directory": "/shared/public/jianzhongchen/SWEEP-Bench/pi05/evaluations/194482_79-sync-e10-s20000-v0.2/episodes",
+      "progress_file_present": true,
+      "files_sha256": {
+        "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/attempts/194482_79/started.json": "8adb88bab5fb8557699b3a8fa56dcc39a60678df1afbfeffb1e7000cdf48316c",
+        "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/attempts/194482_79/exit.json": "4397bbaf4ac49d28a10713de004c7cc42c2abcd082d34ad7024291ca86bc23c4",
+        "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/attempts/194482_79/resources.jsonl": "911d0137b0f6a685eb0a38373ac74b089bfaac4656cb86af7944eebb02db1cc8",
+        "/shared/public/jianzhongchen/SWEEP-Bench/pi05/evaluations/194482_79-sync-e10-s20000-v0.2/episodes/workers/episode_0021/trace.jsonl": "a6de60a89552ee052ab6bb2b69c5fff6f2094d9da597275edaa3bca8a507cfcf",
+        "/shared/public/jianzhongchen/SWEEP-Bench/pi05/evaluations/194482_79-sync-e10-s20000-v0.2/episodes/workers/episode_0021/initial-states.jsonl": "a2d9bbeaa51ada48da7054b3aada4e9c77a1ffe87779caed585428e33db84709",
+        "/shared/public/jianzhongchen/SWEEP-Bench/pi05/evaluations/194482_79-sync-e10-s20000-v0.2/episodes/workers/episode_0021.log": "247e537bb4acbc99183c92c44c7f8962468adb22cb7eb9cf6f98ae976795ee25",
+        "/shared/public/jianzhongchen/SWEEP-Bench/pi05/evaluations/194482_79-sync-e10-s20000-v0.2/episodes/progress.json": "9b81f4a805a0a319c22749dbd0729c7d5f95d8a629479f564fba40f24b5b83e2",
+        "/shared/public/jianzhongchen/SWEEP-Bench/pi05/evaluations/194482_79-sync-e10-s20000-v0.2/episodes/failure.json": "4d2862ab8c7aec872a97839bff160f342616e0d6971e6d187a033ecfd3e6446c",
+        "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/incidents/194482_79/adjudication.json": "2f1529f78c215f77702cc7e4c785de127db6c7694b1d6813aecab2ab41e5bdec"
+      }
+    }
+  ],
+  "reports_sha256": {
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/asset-static-audit-028.json": "cebff3046ebe5f5cd57fcf7b1dc3691cf7cf438926bf7b183ef321005e95f252",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/background-family-controls-72.json": "284c45913a82afdd71be88de4706056d9f596115347723878d3e90ad4a5b878e"
+  },
+  "limits": [
+    "Only complete validated 50-episode cells contribute to final formal results; no low-success-rate retries.",
+    "All seven failures here are native rendering DeviceLost or stalls, not the separately observed Reflex node4 memguard SIGKILL.",
+    "The first-family control report was saved before incident77 and covers six failures; incident77 adds AI2THOR2.",
+    "Static asset checks found no structural/nonfinite problem within their stated scope; no renderer/driver root cause is proven fixed.",
+    "Existing second whole-cell attempt is the only allowed remaining retry; no third attempt."
+  ]
+}

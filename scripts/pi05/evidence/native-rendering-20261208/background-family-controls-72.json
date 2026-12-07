@@ -1,0 +1,338 @@
+{
+  "time": 1796669145.3049955,
+  "state_updated_at": 1796669142.7842033,
+  "accepted_cells": 72,
+  "accepted_episodes": 3600,
+  "family_counts": {
+    "ai2thor": 334,
+    "replicacad": 1783,
+    "robocasa": 1456,
+    "table": 27
+  },
+  "native_failure_backgrounds": [
+    {
+      "job_id": "194482",
+      "index": 21,
+      "seed": 10036,
+      "background": [
+        "ai2thor",
+        2
+      ],
+      "initial_path": "/shared/public/jianzhongchen/SWEEP-Bench/pi05/evaluations/194482_21-async-e10-s10000-v0.125/episodes/workers/episode_0036/initial-states.jsonl",
+      "initial_file_sha256": "92f51eee4798ea2a49abd7480879a0ba5e51779665f37f131b3cf8eee467008c"
+    },
+    {
+      "job_id": "194482",
+      "index": 32,
+      "seed": 30022,
+      "background": [
+        "ai2thor",
+        2
+      ],
+      "initial_path": "/shared/public/jianzhongchen/SWEEP-Bench/pi05/evaluations/194482_32-async-e3-s30000-v0.125/episodes/workers/episode_0022/initial-states.jsonl",
+      "initial_file_sha256": "e5eecf2d45d5d692e2635a656e8c8234d51f886e779ee0f96ee83452138a0bc7"
+    },
+    {
+      "job_id": "194482",
+      "index": 33,
+      "seed": 30022,
+      "background": [
+        "ai2thor",
+        2
+      ],
+      "initial_path": "/shared/public/jianzhongchen/SWEEP-Bench/pi05/evaluations/194482_33-async-e10-s30000-v0.125/episodes/workers/episode_0022/initial-states.jsonl",
+      "initial_file_sha256": "e5eecf2d45d5d692e2635a656e8c8234d51f886e779ee0f96ee83452138a0bc7"
+    },
+    {
+      "job_id": "194482",
+      "index": 42,
+      "seed": 20021,
+      "background": [
+        "ai2thor",
+        8
+      ],
+      "initial_path": "/shared/public/jianzhongchen/SWEEP-Bench/pi05/evaluations/194482_42-sync-e3-s20000-v0.15/episodes/workers/episode_0021/initial-states.jsonl",
+      "initial_file_sha256": "bf076e58dd627c256810d1c01576cc6ee683c49fd8f56fa89f0fdc79753186c1"
+    },
+    {
+      "job_id": "194482",
+      "index": 73,
+      "seed": 10000,
+      "background": [
+        "ai2thor",
+        0
+      ],
+      "initial_path": "/shared/public/jianzhongchen/SWEEP-Bench/pi05/evaluations/194482_73-sync-e10-s10000-v0.2/episodes/workers/episode_0000/initial-states.jsonl",
+      "initial_file_sha256": "f330ac9621df0d629937e0c4201dbbeed785c1b962427b8420796a44a0e7729c"
+    },
+    {
+      "job_id": "194482",
+      "index": 79,
+      "seed": 20021,
+      "background": [
+        "ai2thor",
+        8
+      ],
+      "initial_path": "/shared/public/jianzhongchen/SWEEP-Bench/pi05/evaluations/194482_79-sync-e10-s20000-v0.2/episodes/workers/episode_0021/initial-states.jsonl",
+      "initial_file_sha256": "a2d9bbeaa51ada48da7054b3aada4e9c77a1ffe87779caed585428e33db84709"
+    }
+  ],
+  "seed20021_control_count": 23,
+  "seed20021_control_successes": 6,
+  "seed20021_controls": [
+    {
+      "speed": 0.1,
+      "mode": "sync",
+      "E": 3,
+      "success": false,
+      "length": 300,
+      "background": [
+        "ai2thor",
+        8
+      ]
+    },
+    {
+      "speed": 0.1,
+      "mode": "sync",
+      "E": 10,
+      "success": false,
+      "length": 300,
+      "background": [
+        "ai2thor",
+        8
+      ]
+    },
+    {
+      "speed": 0.1,
+      "mode": "async",
+      "E": 3,
+      "success": false,
+      "length": 300,
+      "background": [
+        "ai2thor",
+        8
+      ]
+    },
+    {
+      "speed": 0.1,
+      "mode": "async",
+      "E": 10,
+      "success": false,
+      "length": 300,
+      "background": [
+        "ai2thor",
+        8
+      ]
+    },
+    {
+      "speed": 0.1,
+      "mode": "rtc",
+      "E": 3,
+      "success": false,
+      "length": 300,
+      "background": [
+        "ai2thor",
+        8
+      ]
+    },
+    {
+      "speed": 0.1,
+      "mode": "rtc",
+      "E": 10,
+      "success": false,
+      "length": 300,
+      "background": [
+        "ai2thor",
+        8
+      ]
+    },
+    {
+      "speed": 0.125,
+      "mode": "sync",
+      "E": 10,
+      "success": false,
+      "length": 273,
+      "background": [
+        "ai2thor",
+        8
+      ]
+    },
+    {
+      "speed": 0.125,
+      "mode": "sync",
+      "E": 3,
+      "success": false,
+      "length": 266,
+      "background": [
+        "ai2thor",
+        8
+      ]
+    },
+    {
+      "speed": 0.125,
+      "mode": "async",
+      "E": 3,
+      "success": true,
+      "length": 87,
+      "background": [
+        "ai2thor",
+        8
+      ]
+    },
+    {
+      "speed": 0.125,
+      "mode": "async",
+      "E": 10,
+      "success": false,
+      "length": 264,
+      "background": [
+        "ai2thor",
+        8
+      ]
+    },
+    {
+      "speed": 0.125,
+      "mode": "rtc",
+      "E": 10,
+      "success": false,
+      "length": 260,
+      "background": [
+        "ai2thor",
+        8
+      ]
+    },
+    {
+      "speed": 0.125,
+      "mode": "rtc",
+      "E": 3,
+      "success": false,
+      "length": 265,
+      "background": [
+        "ai2thor",
+        8
+      ]
+    },
+    {
+      "speed": 0.15,
+      "mode": "sync",
+      "E": 10,
+      "success": true,
+      "length": 84,
+      "background": [
+        "ai2thor",
+        8
+      ]
+    },
+    {
+      "speed": 0.15,
+      "mode": "async",
+      "E": 10,
+      "success": false,
+      "length": 225,
+      "background": [
+        "ai2thor",
+        8
+      ]
+    },
+    {
+      "speed": 0.15,
+      "mode": "async",
+      "E": 3,
+      "success": true,
+      "length": 73,
+      "background": [
+        "ai2thor",
+        8
+      ]
+    },
+    {
+      "speed": 0.15,
+      "mode": "rtc",
+      "E": 3,
+      "success": false,
+      "length": 222,
+      "background": [
+        "ai2thor",
+        8
+      ]
+    },
+    {
+      "speed": 0.15,
+      "mode": "rtc",
+      "E": 10,
+      "success": false,
+      "length": 226,
+      "background": [
+        "ai2thor",
+        8
+      ]
+    },
+    {
+      "speed": 0.175,
+      "mode": "sync",
+      "E": 3,
+      "success": false,
+      "length": 191,
+      "background": [
+        "ai2thor",
+        8
+      ]
+    },
+    {
+      "speed": 0.175,
+      "mode": "sync",
+      "E": 10,
+      "success": true,
+      "length": 79,
+      "background": [
+        "ai2thor",
+        8
+      ]
+    },
+    {
+      "speed": 0.175,
+      "mode": "async",
+      "E": 10,
+      "success": false,
+      "length": 191,
+      "background": [
+        "ai2thor",
+        8
+      ]
+    },
+    {
+      "speed": 0.175,
+      "mode": "async",
+      "E": 3,
+      "success": true,
+      "length": 67,
+      "background": [
+        "ai2thor",
+        8
+      ]
+    },
+    {
+      "speed": 0.175,
+      "mode": "rtc",
+      "E": 3,
+      "success": true,
+      "length": 65,
+      "background": [
+        "ai2thor",
+        8
+      ]
+    },
+    {
+      "speed": 0.175,
+      "mode": "rtc",
+      "E": 10,
+      "success": false,
+      "length": 191,
+      "background": [
+        "ai2thor",
+        8
+      ]
+    }
+  ],
+  "limitations": "Counts describe accepted complete cells and known infrastructure failures, not independent random trials or proof of asset causality. Partial and diagnostic episodes excluded."
+}

@@ -1,0 +1,51 @@
+{
+  "time": 1796669334.7140434,
+  "audit_source_sha256": "e99f9972e0705453918f5b9195e89cb726c7088741046cde3a881b36698cb7ba",
+  "mesh_count": 317,
+  "parsed_mesh_count": 317,
+  "float_values_checked": 5310902,
+  "issues": [],
+  "limitations": [
+    "Local reference/GLB structural checks and numeric finite checks only; no authoritative upstream checksum comparison.",
+    "No renderer, simulator, GPU, texture decoding, BVH construction, or runtime physics was exercised.",
+    "Sparse/compressed or unsupported layouts are reported as issues rather than declared valid.",
+    "Opacity-zero materials can explain existing import warnings but do not establish DeviceLost causality."
+  ],
+  "source_report": {
+    "path": "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/asset-static-audit-028.json",
+    "sha256": "cebff3046ebe5f5cd57fcf7b1dc3691cf7cf438926bf7b183ef321005e95f252"
+  },
+  "scenes": [
+    {
+      "index": 0,
+      "path": "/shared/public/jianzhongchen/SWEEP-Bench/assets/maniskill/data/scene_datasets/ai2thor/ai2thor-hab/configs/scenes/ArchitecTHOR/ArchitecTHOR-Test-03.scene_instance.json",
+      "objects": 117,
+      "quaternion_max_norm_error": 7.416640124269236e-08,
+      "translation_max_abs": 5.151437759399414,
+      "unique_asset_triangles": 141765,
+      "zero_alpha_materials": 14
+    },
+    {
+      "index": 2,
+      "path": "/shared/public/jianzhongchen/SWEEP-Bench/assets/maniskill/data/scene_datasets/ai2thor/ai2thor-hab/configs/scenes/ArchitecTHOR/ArchitecTHOR-Val-01.scene_instance.json",
+      "objects": 149,
+      "quaternion_max_norm_error": 9.510167053861096e-08,
+      "translation_max_abs": 9.277999877929688,
+      "unique_asset_triangles": 148526,
+      "zero_alpha_materials": 18
+    },
+    {
+      "index": 8,
+      "path": "/shared/public/jianzhongchen/SWEEP-Bench/assets/maniskill/data/scene_datasets/ai2thor/ai2thor-hab/configs/scenes/ArchitecTHOR/ArchitecTHOR-Test-04.scene_instance.json",
+      "objects": 124,
+      "quaternion_max_norm_error": 7.90883907253459e-08,
+      "translation_max_abs": 5.849999904632568,
+      "unique_asset_triangles": 157326,
+      "zero_alpha_materials": 10
+    }
+  ],
+  "files_hashed": 635,
+  "distinct_files_bytes": 81535342,
+  "max_abs_vertex_coordinate": 9.347882270812988,
+  "max_node_quaternion_norm_error": 1.3698806378137363e-07
+}
