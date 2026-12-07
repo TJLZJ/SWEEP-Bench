@@ -121,3 +121,43 @@ stop for investigation. On restart, supply all previously adjudicated incident
 paths. A different second-attempt job ID is not covered by an old adjudication,
 so repeated DeviceLost cannot trigger an unlimited retry. The original 36 partial
 episodes and rendering log remain unchanged in their failed directory.
+
+## Audited scheduling exclusion
+
+The same allocated GPU on node2 later stalled at SAPIEN camera observation in
+`194482_33`, seed 30022, after step 61. The watchdog captured the rendering
+stack, terminated the descendant tree, and returned the existing retryable exit
+75. A separate CPU-only Slurm probe verified that all recorded processes had
+exited. GPU health and kernel Xid status could not be established: the CPU-only
+job had no NVML-visible GPUs and lacked system journal permission.
+
+`194482_32` also returned watchdog exit 75 at native camera observation, on
+node3's different GPU `GPU-f7494991-b325-8720-65d0-c18d7f414e92`. Its Async E3
+seed 30022 stopped after step 37, whereas cell 33 used Async E10 and stopped
+after step 61. Native rendering stalls are therefore not isolated to node2;
+the exclusion below is a limited mitigation for the device with repeated
+incidents, not evidence of a single defective GPU or a complete root-cause fix.
+
+`recovery_placement.py` freezes those evidence hashes in `placement-node2.json`.
+Its dispatcher adds explicit `--exclude=node2` only to the already allowed
+second attempt, recording the exact command and placement hash in the durable
+intent and receipt. The existing observer still waits for all first-array tasks
+to finish; concurrency remains four and the total budget remains two attempts.
+No task, seed, inference, scoring, worker code or accepted result changes.
+
+For existing first-array tasks, `pending-plan` records an exact job-ID inventory
+with original and proposed exclusions and unchanged resource requests.
+`pending-apply` changes only `ExcNodeList` after rechecking ownership, array index,
+PENDING state, resources, throttle and previous exclusions. Each mutation has a
+durable intent and read-back receipt; uncertain operations stop for inspection.
+Already running tasks are skipped. A PENDING-to-RUNNING race is rejected by the
+controller: the verified Slurm 23.11.11
+[implementation](https://github.com/SchedMD/slurm/blob/slurm-23-11-11-1/src/slurmctld/job_mgr.c#L13873-L13904)
+allows a changed exclusion list only for pending jobs. Client and controller
+versions are checked before preparing the inventory. The entrypoint never holds,
+cancels, requeues, migrates, or changes `NodeList` for a running task.
+
+After switching observers, retain the incident path and placement path on every
+restart. `placement-completion.json` binds the final strict aggregate to this
+scheduling evidence. This avoids a repeatedly implicated placement; it does not
+prove a hardware or driver root cause has been eliminated.
