@@ -198,3 +198,23 @@ An ambiguous submission or throttle acknowledgement remains fail-closed for
 reconciliation, because restoring capacity without knowing whether a job exists
 could exceed the four-GPU limit. The submitted worker verifies its own source
 SHA before loading the frozen experiment.
+
+The instrumented policy diagnostic job 198486 completed 270 steps with no
+non-finite state records. Its initial scene and RGB matched exactly, but its
+first predicted chunk already differed from the original process. It therefore
+did not replay the original commands. The observed policy key is derived from
+episode seed and observation step, independent of preceding episode count;
+checkpoint and reported configuration matched, while GPU placement differed.
+The cause of the first prediction difference was not established.
+
+`replay_prefix38.py` provides a separate pure-simulator experiment. It binds the
+original trace/prefix by SHA, regenerates commands from the 13 recorded raw
+chunks, verifies all 37 logged commands element-for-element as float32, and
+reconstructs the blocked 38th command. Before any control step it requires the
+original initial-state SHA and exact RGB equality. It then executes only those
+38 commands with the existing diagnostic state hooks and no model server.
+`replay_slot.py` preserves the reviewed capacity policy in a separate durable
+output namespace, leaving the first diagnostic's source and receipts intact.
+Outputs remain diagnostic-only. This experiment can test the original action
+prefix, but cannot exclude interactions between inference and rendering sharing
+a GPU, or the effects of additional state synchronization.
