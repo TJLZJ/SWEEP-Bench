@@ -91,3 +91,33 @@ cancellation during launch, immediate exit, loading grace, real progress versus
 log noise/touch, diagnostic import isolation, durable submission receipts and
 the dispatcher's two-attempt bound. Temporary fixtures live under the project's
 `.tmp/recovery-tests`, never `/tmp`.
+
+## Explicit native infrastructure incident
+
+The first recovery array's `194482_21` failed on node2 with a terminal
+`RuntimeError: vk::Device::waitForFences: ErrorDeviceLost` in SAPIEN's
+`get_picture_cuda`, called by ManiSkill's camera observation during `env.step`.
+The last completed step for seed 10036 was 103 (5.15 simulated seconds); the
+attempt to return observation for step 104 failed. The allocated GPU was
+`GPU-9a17672c-2930-2114-4922-a8be782571ad`. Sampled GPU peak was 10909/49140 MiB
+and sampled process RSS peak was 15641202688 bytes. These samples do not identify
+the driver failure's cause, but the traceback establishes a native rendering
+infrastructure failure rather than a task's ordinary unsuccessful outcome.
+
+The frozen dispatcher correctly stopped for this previously unclassified exit 1
+and left the other array cells running. `recovery_incident.py` provides a separate,
+explicit recovery entrypoint; none of the three code files already bound to
+queued Slurm tasks is changed. Its `record` command accepts only an incomplete
+first recovery attempt with the exact native rendering traceback and Slurm exit.
+It preserves byte-exact copies of the stop/state records and hashes eleven
+evidence files. `dispatch` revalidates that inventory and signature, archives the
+stop evidence before clearing only its matching active flag, and extends the old
+retry predicate for the exact adjudicated job/index/status/exit tuple.
+
+The existing second whole-cell attempt is used after the first array finishes;
+no new retry budget, seed, threshold or score-based selection is introduced.
+Only explicitly supplied incident records are accepted; further exceptions still
+stop for investigation. On restart, supply all previously adjudicated incident
+paths. A different second-attempt job ID is not covered by an old adjudication,
+so repeated DeviceLost cannot trigger an unlimited retry. The original 36 partial
+episodes and rendering log remain unchanged in their failed directory.
