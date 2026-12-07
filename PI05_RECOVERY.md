@@ -218,3 +218,46 @@ output namespace, leaving the first diagnostic's source and receipts intact.
 Outputs remain diagnostic-only. This experiment can test the original action
 prefix, but cannot exclude interactions between inference and rendering sharing
 a GPU, or the effects of additional state synchronization.
+
+## Prepared capacity handoff (disabled until explicitly enabled)
+
+`capacity8.py` is a separate scheduling sidecar. It is not automatically enabled
+when GPUs become idle. Enabling requires an explicit root instruction plus
+Reflex's versioned contract `bec3295041917778fff266e1f69438aaff469e70c108d6c08a10064861dd143f`,
+controller `complete`, all 15 models and 21600 episodes,
+432 accepted complete routes, a 144-group summary, independent final acceptance,
+terminal Slurm accounting and no remaining Reflex jobs in the queue. Both SWEEP
+diagnostics must already be complete and their temporary reservations restored.
+The authorization pins these files and the original SWEEP plan/placement hashes.
+The Reflex root is `recovery-20261208-fk-v2`. Its `final-acceptance.json` must be
+independently produced with `schema=1`, `status=passed`, the contract ID and
+`models=15,cells=432,episodes=21600`. `snapshot_files_sha256` must exactly bind
+`contract.json`, `recovery-state.json`, `summary.json`, `summary.csv`,
+`accepted-routes.json`, and `aggregation-protocols.json`. The gate checks the
+controller's four aggregation hashes, 432 unique resolved result paths, exact
+144 condition groups, immutable inherited routes and the original/new protocol
+split of 288/144 cells (14400/7200 episodes). No task may span protocol revisions.
+The independent `verification` must record `unique_resolved_result_paths=432`,
+the two `protocol_groups` with IDs/cells/episodes, and true values for
+`strict_task_all_h_e_mode_initial_pairing`, `all_artifacts_verified`,
+`parent_and_new_receipts_unambiguous`, and `all_historical_jobs_offqueue`.
+The sidecar binds that review instead of repeating full video/artifact IO. It
+also rechecks every parent and new intent/receipt, current queue and terminal
+accounting; the old parent remains paused and is never mistaken for completion.
+
+The observer never submits or cancels a job. It waits for each original durable
+batch receipt before an audited `ArrayTaskThrottle=8` update and full read-back.
+The original plan continues to describe its baseline concurrency of four; the
+override is separately identified by its authorization and per-array records.
+Uncertain receipts or accounting cause read-only waiting; unexpected allocations
+or identity changes stop the observer. Existing running allocations, per-cell
+resources, exclusions, protocol and the two-attempt limit remain unchanged.
+SIGTERM/INT checks run after queries and immediately before intent/mutation;
+pausing never cancels submitted work. A pause after intent but before mutation
+preserves the intent and requires read-back reconciliation on restart; an
+unverified old throttle is not blindly mutated again.
+
+Completion writes a separate sidecar linking the strict formal aggregate to the
+capacity intervals. Success completion time is native simulation time. Measured
+wall latency and throughput must be reported separately with the applicable
+capacity, rather than treating the handoff as a protocol or model improvement.
