@@ -15,6 +15,10 @@ class CapacityTests(unittest.TestCase):
         base=Path('.tmp/capacity8-tests');base.mkdir(parents=True,exist_ok=True)
         self.temp=tempfile.TemporaryDirectory(dir=base);self.addCleanup(self.temp.cleanup);self.root=Path(self.temp.name)
         self.plan=self.root/'plan.json';self.plan.write_text('{"missing_indices":[1,2]}')
+        # This fixture exercises the unchanged 432-cell/core acceptance contract;
+        # the independent supplemental boundary has realistic fixtures below.
+        patch=mock.patch.object(c,'startup_budget_proof',return_value=[])
+        self.budget_gate=patch.start();self.addCleanup(patch.stop)
 
     def reflex(self):
         root=self.root/'reflex';root.mkdir();(root/'submissions').mkdir()
@@ -77,6 +81,7 @@ class CapacityTests(unittest.TestCase):
 
     def test_requires_fifteen_models_21600_and_independent_acceptance(self):
         root=self.reflex();proof=c.reflex_proof(root);self.assertEqual(proof['episodes'],21600)
+        self.budget_gate.assert_called_once()
         p=root/'recovery-state.json';state=json.loads(p.read_text());state['status']='evaluating';p.write_text(json.dumps(state))
         with self.assertRaises(AssertionError):c.reflex_proof(root)
 

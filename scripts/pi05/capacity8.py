@@ -17,11 +17,67 @@ PARENT_CID = '6c29d2f0ffc488652b9c6c6794f66e8fd02d4409dd37997416c77517b6bfa8e7'
 REFLEX_PROTOCOL = '33864740cc65faade66e8b1fe4dce25fd28c30b059b1c44b46e241ea2c235cb7'
 REFLEX_NEW_PROTOCOL = '36ff69529e7e86a161bb7150d762199ba87e8e0e63da15b64c9c01864ff7cd09'
 REFLEX_GROUPS = {REFLEX_PROTOCOL: (288, 14400), REFLEX_NEW_PROTOCOL: (144, 7200)}
+SUPPLEMENT_PROFILE_SHA = 'cd369526220d4cc4a6810c0d03a4fcaa3fb4b2270de6c9af9d6dd985f66dfb8f'
+SUPPLEMENT_REVIEW_SHA = '0c08af00c28b783adb1a93d1f0513405cc629cdeffd448d97eac5e0ae42eadfa'
 TERMINAL = {'COMPLETED', 'FAILED', 'CANCELLED', 'TIMEOUT', 'NODE_FAIL', 'BOOT_FAIL', 'OUT_OF_MEMORY', 'PREEMPTED'}
 
 
 class AwaitingReceipt(AssertionError):
     pass
+
+
+def startup_budget_proof(root, state, acceptance, receipts):
+    """Only the explicitly reviewed cell454 startup-allocation replacement."""
+    profile_path = root / 'startup-replacement-v2/profile.json'
+    review_path = root / 'startup-replacement-v2/review.json'
+    budget_path = root / 'startup-replacement-budget.json'
+    assert frozen.sha(profile_path) == SUPPLEMENT_PROFILE_SHA
+    assert frozen.sha(review_path) == SUPPLEMENT_REVIEW_SHA
+    profile, review, report = map(read, (profile_path, review_path, budget_path))
+    assert report['schema'] == 1
+    assert all(x['contract_id'] == REFLEX_CID for x in (profile, review, report))
+    assert profile['target_index'] == 454 and profile['max_submissions'] == 3
+    assert profile['max_effective_evaluations'] == 2
+    assert review['status'] == 'passed' and review['profile_sha256'] == SUPPLEMENT_PROFILE_SHA
+    assert review['profile_id'] == report['supplement_id'] == profile['profile_id']
+    assert report['status'] == 'verified' and report['state_status'] == state['status'] == 'complete'
+    assert report['state_sha256'] == frozen.sha(root / 'recovery-state.json'), 'Stale supplemental budget audit'
+    assert report['supplement_sha256'] == SUPPLEMENT_PROFILE_SHA and report['review_sha256'] == SUPPLEMENT_REVIEW_SHA
+    history = state['routes']['454']
+    assert len(history) == report['total_submissions'] == 3
+    assert report['target_index'] == 454 and report['effective_evaluation_attempts_upper_bound'] == 2
+    assert report['zero_start_allocation'] == '202583_454'
+    assert report['other_cells_with_more_than_two_submissions'] == []
+    assert history[:2] == profile['expected_history'], 'Original failures changed'
+    assert report['history'] == history and report['selected_attempt'] == history[-1]
+    assert all(len(items) <= 2 for index, items in state['routes'].items() if index != '454')
+    assert history[-1]['status'] == 'complete' and history[-1]['sequence'] == 3
+    replacement_path = root / 'submissions/003-receipt.json'
+    replacement_intent = root / 'submissions/003-intent.json'
+    replacement = read(replacement_path)
+    assert replacement['job_id'] == history[-1]['job_id'] and replacement['indices'] == [454]
+    assert replacement['startup_replacement_id'] == profile['profile_id']
+    assert replacement['placement_wrapper_sha256'] == profile['wrapper_sha256']
+    assert replacement['placement_exclude_nodes'] == ['node2', 'node4']
+    assert replacement['budget_supplement'] == {'index': 454, 'max_submissions': 3, 'max_effective_evaluations': 2}
+    assert '--exclude=node2,node4' in replacement['command'] and '--array=454%4' in replacement['command']
+    for receipt in receipts:
+        for index in receipt['indices']:
+            matches = [a for a in state['routes'][str(index)] if a['job_id'] == receipt['job_id'] and a['sequence'] == receipt['sequence']]
+            assert len(matches) == 1, 'Submission receipt is not represented exactly once in history'
+        if receipt['sequence'] >= 3:
+            assert receipt['recovery_supplement_sha256'] == SUPPLEMENT_PROFILE_SHA
+            assert receipt['recovery_supplement_review_sha256'] == SUPPLEMENT_REVIEW_SHA
+    submitted_indices = [i for receipt in receipts for i in receipt['indices']]
+    assert submitted_indices.count(454) == 3
+    assert all(submitted_indices.count(i) <= 2 for i in set(submitted_indices) if i != 454)
+    expected = {'target_index': 454, 'max_submissions': 3, 'max_effective_evaluations': 2,
+                'profile_sha256': SUPPLEMENT_PROFILE_SHA, 'review_sha256': SUPPLEMENT_REVIEW_SHA,
+                'budget_report_sha256': frozen.sha(budget_path),
+                'replacement_intent_sha256': frozen.sha(replacement_intent),
+                'replacement_receipt_sha256': frozen.sha(replacement_path), 'verified': True}
+    assert acceptance['budget_supplement'] == expected, 'Independent acceptance omits or mismatches budget supplement'
+    return [profile_path, review_path, budget_path]
 
 
 def reflex_proof(root=REFLEX):
@@ -99,6 +155,7 @@ def reflex_proof(root=REFLEX):
     assert parent_state['contract_id'] == PARENT_CID and parent_state['status'] == 'paused'
     paths.append(parent / 'recovery-state.json')
     jobs.update(str(x['job_id']) for history in parent_state['routes'].values() for x in history)
+    new_receipts = []
     for folder, cid in ((root, REFLEX_CID), (parent, PARENT_CID)):
         journal = folder / 'submissions';pending = set(journal.glob('*-receipt.json'))
         for path in sorted(journal.glob('*-intent.json')):
@@ -108,7 +165,9 @@ def reflex_proof(root=REFLEX):
             receipt = read(receipt_path);assert all(receipt[k] == v for k, v in intent.items())
             assert isinstance(receipt['job_id'], int) and receipt['job_id'] > 0
             jobs.add(str(receipt['job_id']));paths.extend((path, receipt_path));pending.remove(receipt_path)
+            if folder == root:new_receipts.append(receipt)
         assert not pending, 'Orphan Reflex receipt'
+    paths.extend(startup_budget_proof(root, state, acceptance, new_receipts))
     assert jobs and all(x.isdecimal() for x in jobs)
     return {'files_sha256': {str(p): frozen.sha(p) for p in paths}, 'job_ids': sorted(jobs),
             'contract_id': REFLEX_CID, 'protocol_groups': verification['protocol_groups'],
@@ -211,7 +270,7 @@ def enable(plan_path, approval_note):
     queue = queue_rows();budget(queue, set(batches), set(proof['job_ids']))
     accounting = terminal_reflex(proof['job_ids'])
     diagnostics = {}
-    for name in ('diagnostic-seed30022', 'diagnostic-prefix38'):
+    for name in ('diagnostic-seed30022', 'diagnostic-prefix38', 'diagnostic-residency-ab'):
         path = plan_path.parent / name / 'capacity.json';value = read(path)
         assert value['status'] == 'restored'
         assert value['diagnostic_accounting'][0][1:] == ['COMPLETED', '0:0']
