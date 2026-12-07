@@ -54,3 +54,18 @@ Large GPU/process samples, state dumps, initial images and action traces remain
 remote. Formal four-GPU capacity was restored after diagnostic termination and
 queue disappearance. The diagnostic is excluded from all official results and
 does not extend the two-attempt formal recovery budget.
+
+## Subsequently authorized capacity override
+
+After independent final Reflex acceptance of 15 models / 432 cells / 21,600
+episodes, and a fresh check of 19 historical arrays / 474 expanded terminal task
+records with no active Reflex allocation, root explicitly authorized SWEEP's
+same array to move from throttle 4 to 8. `capacity8-runtime-review.json` is the
+independent runtime PASS binding the authorization, original receipt, plan,
+mutation intent/result and source identity. No new overlapping array was created;
+per-job resources and the two-new-attempt formal budget remain unchanged.
+
+This creates a recorded four-GPU period and a later eight-GPU period. Formal
+first-success duration remains native simulation steps divided by 20 under the
+same controlled delay. Wall inference latency and aggregate evaluation throughput
+may depend on capacity and must not be reported as a policy speed improvement.

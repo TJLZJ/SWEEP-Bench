@@ -1,0 +1,867 @@
+{
+  "schema": 1,
+  "status": "passed",
+  "scope": "Independent read-only runtime audit of authorized SWEEP 4-to-8 capacity override; not formal benchmark completion",
+  "reviewer": "libero_final_verify",
+  "time": 1796684930.4417086,
+  "files_sha256": {
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/capacity8/authorized.json": "81f889b80e2a18e4276ad0db41c5d6cd1640e80c09ee4546a79fe62c1747d4d7",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/capacity8/launch-intent.json": "dfa35a56323d4997380a06c26a2f988b64b78795f01dfcf6015ed00d77b7ecc4",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/batch-1/receipt.json": "86d4a91f65919fee374ab8ef278734ad0de705dfef88bdb3ed1058d3c2c045ca",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/capacity8/194482/intent.json": "2a40ccef6c8d7777a9d29208407230707d03507fbfd192b1a05d87b913c9267f",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/capacity8/194482/result.json": "ab386fb620733410dd862a764b9f976db5882c9618445cecd20896f101f3418a",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/plan.json": "8458d86c6144966cfbeb59a0130f0be9f80605ad4d705f708f16091ad862204f",
+    "/shared/home/jianzhongchen/Projects/SWEEP-Bench/scripts/pi05/capacity8.py": "61f78cb735816aaf0c4a42ea667f4668fdbc62bf9e0aeb995832727103a965b5"
+  },
+  "reflex_proof_files_sha256": {
+    "/shared/public/jianzhongchen/ReflexBench/pi05/recovery-20261208-fk-v2/contract.json": "e4f0f7e8920647f1fdfff132ba2fa8653fab211de0ee27549f945fc9e3269f48",
+    "/shared/public/jianzhongchen/ReflexBench/pi05/recovery-20261208-fk-v2/recovery-state.json": "6d74a11a57e8517e0128daa34f0a52febe7b35ca83c595815118caea25be7d5f",
+    "/shared/public/jianzhongchen/ReflexBench/pi05/recovery-20261208-fk-v2/accepted-routes.json": "9755651b170dad29827374979b3fccf06d0a4a4b0a6d5fb8589d1809e6def542",
+    "/shared/public/jianzhongchen/ReflexBench/pi05/recovery-20261208-fk-v2/summary.json": "c70e21d8a825c523dbd8bae6ec7022dd6f151c203d650d1f27358b3c553c33e6",
+    "/shared/public/jianzhongchen/ReflexBench/pi05/recovery-20261208-fk-v2/summary.csv": "d5c0624a859e79d520ada1bc92d829097fd157d0b9da2f720360d5e636dc6ae1",
+    "/shared/public/jianzhongchen/ReflexBench/pi05/recovery-20261208-fk-v2/aggregation-protocols.json": "063a2e600c32007ba5fdedbb58919133ff5e69a66b7eac95872c7b766e9f956b",
+    "/shared/public/jianzhongchen/ReflexBench/pi05/recovery-20261208-fk-v2/final-acceptance.json": "d59dbc034ddb9f5980803c29cde31ee7da2cc9470669d22ea9157f55308d3291",
+    "/shared/public/jianzhongchen/ReflexBench/pi05/recovery-20261208-fk-v2/protocol-groups/33864740cc65faade66e8b1fe4dce25fd28c30b059b1c44b46e241ea2c235cb7/summary.json": "a9f529db2430dc4efa363426d2ec86abae8b7a5dd4ce149d3ca7576fa7511410",
+    "/shared/public/jianzhongchen/ReflexBench/pi05/recovery-20261208-fk-v2/protocol-groups/36ff69529e7e86a161bb7150d762199ba87e8e0e63da15b64c9c01864ff7cd09/summary.json": "6f2e403a7e6c49c087afe2c8fc37733a1f061c52b4d022b6dac7fea1ad361a91",
+    "/shared/public/jianzhongchen/ReflexBench/pi05/recovery-20261207/recovery-state.json": "e6fcb5493f9344bf237e067311af56929ec0ab5ac4559813d4afd874223bb6d5",
+    "/shared/public/jianzhongchen/ReflexBench/pi05/recovery-20261208-fk-v2/submissions/000-intent.json": "6399c47bde339345be7d80549a70458ee1b559eebd7c4d15d70ee43c7ed61c7b",
+    "/shared/public/jianzhongchen/ReflexBench/pi05/recovery-20261208-fk-v2/submissions/000-receipt.json": "a41c0c5abbf4042e98eaa3334234d35342804c70cf231257971c86e0c0120aa1",
+    "/shared/public/jianzhongchen/ReflexBench/pi05/recovery-20261208-fk-v2/submissions/001-intent.json": "b2f7a8a9ceabb461397f4c5a8bec4b541825999ff8e38572d94029d011df690c",
+    "/shared/public/jianzhongchen/ReflexBench/pi05/recovery-20261208-fk-v2/submissions/001-receipt.json": "fbb37ed28180a60af0377ee7b5b1591eca786da1dd1d8e3a3896ef1816cf3c45",
+    "/shared/public/jianzhongchen/ReflexBench/pi05/recovery-20261208-fk-v2/submissions/002-intent.json": "08650feb4d55155e59bb6f3b9ed98d847b8595e4b6918df075699c635e133384",
+    "/shared/public/jianzhongchen/ReflexBench/pi05/recovery-20261208-fk-v2/submissions/002-receipt.json": "b8bdeca60123c36726d0bb2595dbdf0032c71c1ee81f997ff275a33eb9faf908",
+    "/shared/public/jianzhongchen/ReflexBench/pi05/recovery-20261208-fk-v2/submissions/003-intent.json": "14f71f1d3f086f2587b1038c57bfd63d84b2be652e5682ec24b9ccb2fe188d4a",
+    "/shared/public/jianzhongchen/ReflexBench/pi05/recovery-20261208-fk-v2/submissions/003-receipt.json": "4a92cc9fb3024c17604e97256b77fdfd7a042659baa5773526980f554b93d662",
+    "/shared/public/jianzhongchen/ReflexBench/pi05/recovery-20261208-fk-v2/submissions/004-intent.json": "4a4a73c60c46b2b4b5d68506807d7d3008a32eb586222ad58be45a674f0b0abf",
+    "/shared/public/jianzhongchen/ReflexBench/pi05/recovery-20261208-fk-v2/submissions/004-receipt.json": "22c50a64bd9567d157f83150c8163b6ce993ae72ccf37a54e026b88b9f20c8ba",
+    "/shared/public/jianzhongchen/ReflexBench/pi05/recovery-20261208-fk-v2/submissions/005-intent.json": "f22ceda77686e84af0f49c67439a184052f66278ff59b87b93fae819ef03013b",
+    "/shared/public/jianzhongchen/ReflexBench/pi05/recovery-20261208-fk-v2/submissions/005-receipt.json": "9bd55920966ebd35ae5b5ffdf0b30b86f0d0027b1b8527608390baa4e44d5ebc",
+    "/shared/public/jianzhongchen/ReflexBench/pi05/recovery-20261208-fk-v2/submissions/006-intent.json": "4721734f5486bb8181ed8789348625e94b843583fb9c8d75eddce403cdb41d0a",
+    "/shared/public/jianzhongchen/ReflexBench/pi05/recovery-20261208-fk-v2/submissions/006-receipt.json": "8f372d5bc0a95336353e569f97b61bf7262bbeb7ef9edabfd46b750bd621b4fd",
+    "/shared/public/jianzhongchen/ReflexBench/pi05/recovery-20261207/submissions/000-intent.json": "660d115f86fafe58ce52ba12bbdb153d1175043e9275c6ba1b96637042140cb7",
+    "/shared/public/jianzhongchen/ReflexBench/pi05/recovery-20261207/submissions/000-receipt.json": "f5c533c76bb77f3dd4c9a34bc055f790979fe777615e2fca38030c15ed58d12e",
+    "/shared/public/jianzhongchen/ReflexBench/pi05/recovery-20261207/submissions/001-intent.json": "66a0f6067c599988d79cf89b693df9856a9c3d1d3a9d47b762d74286931221a8",
+    "/shared/public/jianzhongchen/ReflexBench/pi05/recovery-20261207/submissions/001-receipt.json": "7454ec7e68dc5ece254ef741bb88436bd07bc359117e392c388a6a6b222dee5f",
+    "/shared/public/jianzhongchen/ReflexBench/pi05/recovery-20261207/submissions/002-intent.json": "5a09d82048b1159e328aa448de8582927ea4e27cff8748549682fd5904dd9dc5",
+    "/shared/public/jianzhongchen/ReflexBench/pi05/recovery-20261207/submissions/002-receipt.json": "e719fb8f793164e91204f80ddb9b85b3c086259289b9ee702c9907471c081d32",
+    "/shared/public/jianzhongchen/ReflexBench/pi05/recovery-20261207/submissions/003-intent.json": "1023d8a3ba0be34f0736362059da0fc2759be6a24e33409782aaaec345dea54d",
+    "/shared/public/jianzhongchen/ReflexBench/pi05/recovery-20261207/submissions/003-receipt.json": "031e64c77dc98f3b949c1babfe1081490b997967aabb0a5f1e61bd36e5fc987f",
+    "/shared/public/jianzhongchen/ReflexBench/pi05/recovery-20261207/submissions/004-intent.json": "1de14d16c81a8613afce28e58462921b42209fa7f835b8b39d073642d2f5eb26",
+    "/shared/public/jianzhongchen/ReflexBench/pi05/recovery-20261207/submissions/004-receipt.json": "dca3ae168a32934a30a74776bb2fb7fd01cb7862dd2e5032f8dc4c0cd0eeb1bb",
+    "/shared/public/jianzhongchen/ReflexBench/pi05/recovery-20261207/submissions/005-intent.json": "9f0735823e533ad9992862e9e5a0f3efe6c7afcf4fb0a73722d19f405104304b",
+    "/shared/public/jianzhongchen/ReflexBench/pi05/recovery-20261207/submissions/005-receipt.json": "d77de55b0d010169dcb1483b4152ebc86c6cf8a86872a6c7ed1ff2c6f73998cc",
+    "/shared/public/jianzhongchen/ReflexBench/pi05/recovery-20261208-fk-v2/startup-replacement-v2/profile.json": "cd369526220d4cc4a6810c0d03a4fcaa3fb4b2270de6c9af9d6dd985f66dfb8f",
+    "/shared/public/jianzhongchen/ReflexBench/pi05/recovery-20261208-fk-v2/startup-replacement-v2/review.json": "0c08af00c28b783adb1a93d1f0513405cc629cdeffd448d97eac5e0ae42eadfa",
+    "/shared/public/jianzhongchen/ReflexBench/pi05/recovery-20261208-fk-v2/startup-replacement-budget.json": "6729a7042397c9478685e153de315e3ef3e94d1044cf03046f455cf6176a3185"
+  },
+  "expanded_historical_accounting": {
+    "arrays": 19,
+    "job_cells": 474,
+    "all_terminal": true,
+    "raw_sha256": "995bfc44c2e0e36fc782d9bad75986bb9d56b5394643a7795ca67321afab61c2",
+    "raw": "159679_0|COMPLETED|0:0\n159679_1|COMPLETED|0:0\n159679_2|COMPLETED|0:0\n159679_3|COMPLETED|0:0\n159679_4|COMPLETED|0:0\n159679_5|COMPLETED|0:0\n159679_6|COMPLETED|0:0\n159679_7|COMPLETED|0:0\n159679_8|COMPLETED|0:0\n159679_9|COMPLETED|0:0\n159679_10|COMPLETED|0:0\n159679_11|COMPLETED|0:0\n159679_12|COMPLETED|0:0\n159679_13|COMPLETED|0:0\n159679_14|COMPLETED|0:0\n159679_15|COMPLETED|0:0\n159679_16|COMPLETED|0:0\n159679_17|COMPLETED|0:0\n159874_18|COMPLETED|0:0\n159874_19|COMPLETED|0:0\n159874_20|COMPLETED|0:0\n159874_21|COMPLETED|0:0\n159874_22|COMPLETED|0:0\n159874_23|COMPLETED|0:0\n159874_24|COMPLETED|0:0\n159874_25|COMPLETED|0:0\n159874_26|COMPLETED|0:0\n159874_27|COMPLETED|0:0\n159874_28|COMPLETED|0:0\n159874_29|COMPLETED|0:0\n159874_30|COMPLETED|0:0\n159874_31|COMPLETED|0:0\n159874_32|COMPLETED|0:0\n159874_33|COMPLETED|0:0\n159874_34|COMPLETED|0:0\n159874_35|COMPLETED|0:0\n159874_36|COMPLETED|0:0\n159874_37|COMPLETED|0:0\n159874_38|COMPLETED|0:0\n159874_39|COMPLETED|0:0\n159874_40|COMPLETED|0:0\n159874_41|COMPLETED|0:0\n159874_42|COMPLETED|0:0\n159874_43|COMPLETED|0:0\n159874_44|COMPLETED|0:0\n159988_45|COMPLETED|0:0\n159988_46|COMPLETED|0:0\n159988_47|COMPLETED|0:0\n159988_48|COMPLETED|0:0\n159988_49|COMPLETED|0:0\n159988_50|COMPLETED|0:0\n159988_51|COMPLETED|0:0\n159988_52|COMPLETED|0:0\n159988_53|COMPLETED|0:0\n159988_54|COMPLETED|0:0\n159988_55|COMPLETED|0:0\n159988_56|COMPLETED|0:0\n159988_57|COMPLETED|0:0\n159988_58|COMPLETED|0:0\n159988_59|COMPLETED|0:0\n159988_60|COMPLETED|0:0\n159988_61|COMPLETED|0:0\n159988_62|COMPLETED|0:0\n159988_63|COMPLETED|0:0\n159988_64|COMPLETED|0:0\n159988_65|COMPLETED|0:0\n159988_66|COMPLETED|0:0\n159988_67|COMPLETED|0:0\n159988_68|COMPLETED|0:0\n159988_69|COMPLETED|0:0\n159988_70|COMPLETED|0:0\n159988_71|COMPLETED|0:0\n159988_72|COMPLETED|0:0\n159988_73|COMPLETED|0:0\n159988_74|COMPLETED|0:0\n159988_75|COMPLETED|0:0\n159988_76|COMPLETED|0:0\n159988_77|COMPLETED|0:0\n159988_78|COMPLETED|0:0\n159988_79|COMPLETED|0:0\n159988_80|COMPLETED|0:0\n160102_81|COMPLETED|0:0\n160102_82|COMPLETED|0:0\n160102_83|COMPLETED|0:0\n160102_84|COMPLETED|0:0\n160102_85|COMPLETED|0:0\n160102_86|COMPLETED|0:0\n160102_87|COMPLETED|0:0\n160102_88|COMPLETED|0:0\n160102_89|COMPLETED|0:0\n160102_90|COMPLETED|0:0\n160102_91|COMPLETED|0:0\n160102_92|COMPLETED|0:0\n160102_93|COMPLETED|0:0\n160102_94|COMPLETED|0:0\n160102_95|COMPLETED|0:0\n160102_96|COMPLETED|0:0\n160102_97|COMPLETED|0:0\n160102_98|COMPLETED|0:0\n160830_99|COMPLETED|0:0\n160830_100|COMPLETED|0:0\n160830_101|COMPLETED|0:0\n160830_102|COMPLETED|0:0\n160830_103|COMPLETED|0:0\n160830_104|COMPLETED|0:0\n160830_105|COMPLETED|0:0\n160830_106|COMPLETED|0:0\n160830_107|COMPLETED|0:0\n160830_108|COMPLETED|0:0\n160830_109|COMPLETED|0:0\n160830_110|COMPLETED|0:0\n160830_111|COMPLETED|0:0\n160830_112|COMPLETED|0:0\n160830_113|COMPLETED|0:0\n160830_114|COMPLETED|0:0\n160830_115|COMPLETED|0:0\n160830_116|COMPLETED|0:0\n160830_117|COMPLETED|0:0\n160830_118|COMPLETED|0:0\n160830_119|COMPLETED|0:0\n160830_120|COMPLETED|0:0\n160830_121|COMPLETED|0:0\n160830_122|COMPLETED|0:0\n160830_123|COMPLETED|0:0\n160830_124|COMPLETED|0:0\n160830_125|COMPLETED|0:0\n169449_126|COMPLETED|0:0\n169449_127|COMPLETED|0:0\n169449_128|COMPLETED|0:0\n169449_129|COMPLETED|0:0\n169449_130|COMPLETED|0:0\n169449_131|COMPLETED|0:0\n169449_132|COMPLETED|0:0\n169449_133|COMPLETED|0:0\n169449_134|COMPLETED|0:0\n169449_135|COMPLETED|0:0\n169449_136|COMPLETED|0:0\n169449_137|COMPLETED|0:0\n169449_138|COMPLETED|0:0\n169449_139|COMPLETED|0:0\n169449_140|COMPLETED|0:0\n169449_141|TIMEOUT|0:0\n169449_142|COMPLETED|0:0\n169449_143|COMPLETED|0:0\n169449_144|COMPLETED|0:0\n169449_145|COMPLETED|0:0\n169449_146|COMPLETED|0:0\n169449_147|COMPLETED|0:0\n169449_148|COMPLETED|0:0\n169449_149|COMPLETED|0:0\n169449_150|COMPLETED|0:0\n169449_151|COMPLETED|0:0\n169449_152|COMPLETED|0:0\n169449_153|COMPLETED|0:0\n169449_154|COMPLETED|0:0\n169449_155|COMPLETED|0:0\n169449_156|COMPLETED|0:0\n169449_157|COMPLETED|0:0\n169449_158|COMPLETED|0:0\n169449_159|COMPLETED|0:0\n169449_160|COMPLETED|0:0\n169449_161|COMPLETED|0:0\n194443_141|COMPLETED|0:0\n195372_369|COMPLETED|0:0\n195372_370|COMPLETED|0:0\n195372_371|COMPLETED|0:0\n195372_372|COMPLETED|0:0\n195372_373|COMPLETED|0:0\n195372_374|COMPLETED|0:0\n195372_375|COMPLETED|0:0\n195372_376|COMPLETED|0:0\n195372_377|COMPLETED|0:0\n195372_378|COMPLETED|0:0\n195372_379|COMPLETED|0:0\n195372_380|COMPLETED|0:0\n195372_381|COMPLETED|0:0\n195372_382|COMPLETED|0:0\n195372_383|COMPLETED|0:0\n195372_384|COMPLETED|0:0\n195372_385|COMPLETED|0:0\n195372_386|COMPLETED|0:0\n195372_387|COMPLETED|0:0\n195372_388|COMPLETED|0:0\n195372_389|COMPLETED|0:0\n195372_390|COMPLETED|0:0\n195372_391|COMPLETED|0:0\n195372_392|COMPLETED|0:0\n195372_393|COMPLETED|0:0\n195372_394|COMPLETED|0:0\n195372_395|COMPLETED|0:0\n195372_396|COMPLETED|0:0\n195372_397|COMPLETED|0:0\n195372_398|COMPLETED|0:0\n195372_399|COMPLETED|0:0\n195372_400|COMPLETED|0:0\n195372_401|COMPLETED|0:0\n195372_402|COMPLETED|0:0\n195372_403|COMPLETED|0:0\n195372_404|COMPLETED|0:0\n196464_342|COMPLETED|0:0\n196464_343|COMPLETED|0:0\n196464_344|COMPLETED|0:0\n196464_345|COMPLETED|0:0\n196464_346|COMPLETED|0:0\n196464_347|COMPLETED|0:0\n196464_348|COMPLETED|0:0\n196464_349|COMPLETED|0:0\n196464_350|COMPLETED|0:0\n196464_351|COMPLETED|0:0\n196464_352|COMPLETED|0:0\n196464_353|COMPLETED|0:0\n196464_354|COMPLETED|0:0\n196464_355|COMPLETED|0:0\n196464_356|COMPLETED|0:0\n196464_357|COMPLETED|0:0\n196464_358|COMPLETED|0:0\n196464_359|COMPLETED|0:0\n196464_360|COMPLETED|0:0\n196464_361|COMPLETED|0:0\n196464_362|COMPLETED|0:0\n196464_363|COMPLETED|0:0\n196464_364|COMPLETED|0:0\n196464_365|COMPLETED|0:0\n196464_366|COMPLETED|0:0\n196464_367|COMPLETED|0:0\n196464_368|COMPLETED|0:0\n197310_261|COMPLETED|0:0\n197310_262|COMPLETED|0:0\n197310_263|COMPLETED|0:0\n197310_264|COMPLETED|0:0\n197310_265|COMPLETED|0:0\n197310_266|COMPLETED|0:0\n197310_267|COMPLETED|0:0\n197310_268|COMPLETED|0:0\n197310_269|COMPLETED|0:0\n197310_270|COMPLETED|0:0\n197310_271|COMPLETED|0:0\n197310_272|COMPLETED|0:0\n197310_273|COMPLETED|0:0\n197310_274|COMPLETED|0:0\n197310_275|COMPLETED|0:0\n197310_276|COMPLETED|0:0\n197310_277|COMPLETED|0:0\n197310_278|COMPLETED|0:0\n197310_279|COMPLETED|0:0\n197310_280|COMPLETED|0:0\n197310_281|COMPLETED|0:0\n197310_282|COMPLETED|0:0\n197310_283|COMPLETED|0:0\n197310_284|COMPLETED|0:0\n197310_285|COMPLETED|0:0\n197310_286|COMPLETED|0:0\n197310_287|COMPLETED|0:0\n198192_288|COMPLETED|0:0\n198192_289|COMPLETED|0:0\n198192_290|COMPLETED|0:0\n198192_291|COMPLETED|0:0\n198192_292|COMPLETED|0:0\n198192_293|COMPLETED|0:0\n198192_294|COMPLETED|0:0\n198192_295|COMPLETED|0:0\n198192_296|COMPLETED|0:0\n198192_297|COMPLETED|0:0\n198192_298|COMPLETED|0:0\n198192_299|COMPLETED|0:0\n198192_300|COMPLETED|0:0\n198192_301|COMPLETED|0:0\n198192_302|COMPLETED|0:0\n198192_303|COMPLETED|0:0\n198192_304|COMPLETED|0:0\n198192_305|COMPLETED|0:0\n198192_306|COMPLETED|0:0\n198192_307|COMPLETED|0:0\n198192_308|COMPLETED|0:0\n198192_309|COMPLETED|0:0\n198192_310|COMPLETED|0:0\n198192_311|COMPLETED|0:0\n198192_312|COMPLETED|0:0\n198192_313|COMPLETED|0:0\n198192_314|COMPLETED|0:0\n198192_315|COMPLETED|0:0\n198192_316|COMPLETED|0:0\n198192_317|COMPLETED|0:0\n198192_318|COMPLETED|0:0\n198192_319|COMPLETED|0:0\n198192_320|COMPLETED|0:0\n198192_321|COMPLETED|0:0\n198192_322|COMPLETED|0:0\n198192_323|COMPLETED|0:0\n198938_423|COMPLETED|0:0\n198938_424|COMPLETED|0:0\n198938_425|COMPLETED|0:0\n198938_426|COMPLETED|0:0\n198938_427|COMPLETED|0:0\n198938_428|COMPLETED|0:0\n198938_429|COMPLETED|0:0\n198938_430|COMPLETED|0:0\n198938_431|COMPLETED|0:0\n198938_432|FAILED|124:0\n198938_433|COMPLETED|0:0\n198938_434|CANCELLED by 2020|0:0\n198938_435|COMPLETED|0:0\n198938_436|CANCELLED by 2020|0:0\n198938_437|CANCELLED by 2020|0:0\n198938_438|CANCELLED by 2020|0:0\n198938_439|CANCELLED by 2020|0:0\n198938_440|CANCELLED by 2020|0:0\n198938_441|CANCELLED by 2020|0:0\n198938_442|CANCELLED by 2020|0:0\n198938_443|CANCELLED by 2020|0:0\n198938_444|CANCELLED by 2020|0:0\n198938_445|CANCELLED by 2020|0:0\n198938_446|CANCELLED by 2020|0:0\n198938_447|CANCELLED by 2020|0:0\n198938_448|CANCELLED by 2020|0:0\n198938_449|CANCELLED by 2020|0:0\n200533_423|COMPLETED|0:0\n200533_424|COMPLETED|0:0\n200533_425|COMPLETED|0:0\n200533_426|COMPLETED|0:0\n200533_427|COMPLETED|0:0\n200533_428|COMPLETED|0:0\n200533_429|COMPLETED|0:0\n200533_430|COMPLETED|0:0\n200533_431|COMPLETED|0:0\n200533_432|COMPLETED|0:0\n200533_433|COMPLETED|0:0\n200533_434|COMPLETED|0:0\n200533_435|COMPLETED|0:0\n200533_436|COMPLETED|0:0\n200533_437|COMPLETED|0:0\n200533_438|COMPLETED|0:0\n200533_439|COMPLETED|0:0\n200533_440|COMPLETED|0:0\n200533_441|COMPLETED|0:0\n200533_442|COMPLETED|0:0\n200533_443|COMPLETED|0:0\n200533_444|COMPLETED|0:0\n200533_445|COMPLETED|0:0\n200533_446|COMPLETED|0:0\n200533_447|COMPLETED|0:0\n200533_448|COMPLETED|0:0\n200533_449|COMPLETED|0:0\n202583_450|COMPLETED|0:0\n202583_451|COMPLETED|0:0\n202583_452|FAILED|0:9\n202583_453|FAILED|0:9\n202583_454|FAILED|0:9\n202583_455|FAILED|0:9\n202583_456|FAILED|0:9\n202583_457|FAILED|0:9\n202583_458|FAILED|0:9\n202583_459|FAILED|0:9\n202583_460|FAILED|0:9\n202583_461|FAILED|0:9\n202583_462|FAILED|0:9\n202583_463|FAILED|0:9\n202583_464|COMPLETED|0:0\n202583_465|COMPLETED|0:0\n202583_466|COMPLETED|0:0\n202583_467|COMPLETED|0:0\n202583_468|COMPLETED|0:0\n202583_469|COMPLETED|0:0\n202583_470|COMPLETED|0:0\n202583_471|COMPLETED|0:0\n202583_472|COMPLETED|0:0\n202583_473|COMPLETED|0:0\n202583_474|COMPLETED|0:0\n202583_475|COMPLETED|0:0\n202583_476|COMPLETED|0:0\n202583_477|COMPLETED|0:0\n202583_478|COMPLETED|0:0\n202583_479|COMPLETED|0:0\n202583_480|COMPLETED|0:0\n202583_481|FAILED|124:0\n202583_482|COMPLETED|0:0\n202583_483|COMPLETED|0:0\n202583_484|COMPLETED|0:0\n202583_485|COMPLETED|0:0\n204843_452|COMPLETED|0:0\n204843_453|COMPLETED|0:0\n204843_454|FAILED|124:0\n204843_455|COMPLETED|0:0\n204843_456|COMPLETED|0:0\n204843_457|COMPLETED|0:0\n204843_458|COMPLETED|0:0\n204843_459|COMPLETED|0:0\n204843_460|COMPLETED|0:0\n204843_461|COMPLETED|0:0\n204843_462|COMPLETED|0:0\n204843_463|COMPLETED|0:0\n204843_481|COMPLETED|0:0\n206477_454|COMPLETED|0:0\n206538_162|COMPLETED|0:0\n206538_163|COMPLETED|0:0\n206538_164|COMPLETED|0:0\n206538_165|COMPLETED|0:0\n206538_166|COMPLETED|0:0\n206538_167|COMPLETED|0:0\n206538_168|COMPLETED|0:0\n206538_169|COMPLETED|0:0\n206538_170|COMPLETED|0:0\n206538_171|COMPLETED|0:0\n206538_172|COMPLETED|0:0\n206538_173|COMPLETED|0:0\n206538_174|COMPLETED|0:0\n206538_175|COMPLETED|0:0\n206538_176|COMPLETED|0:0\n206538_177|COMPLETED|0:0\n206538_178|COMPLETED|0:0\n206538_179|COMPLETED|0:0\n207267_180|COMPLETED|0:0\n207267_181|COMPLETED|0:0\n207267_182|COMPLETED|0:0\n207267_183|COMPLETED|0:0\n207267_184|COMPLETED|0:0\n207267_185|COMPLETED|0:0\n207267_186|COMPLETED|0:0\n207267_187|COMPLETED|0:0\n207267_188|COMPLETED|0:0\n207267_189|COMPLETED|0:0\n207267_190|COMPLETED|0:0\n207267_191|COMPLETED|0:0\n207267_192|COMPLETED|0:0\n207267_193|COMPLETED|0:0\n207267_194|COMPLETED|0:0\n207267_195|COMPLETED|0:0\n207267_196|COMPLETED|0:0\n207267_197|COMPLETED|0:0\n207267_198|COMPLETED|0:0\n207267_199|COMPLETED|0:0\n207267_200|COMPLETED|0:0\n207267_201|COMPLETED|0:0\n207267_202|COMPLETED|0:0\n207267_203|COMPLETED|0:0\n207267_204|COMPLETED|0:0\n207267_205|COMPLETED|0:0\n207267_206|COMPLETED|0:0\n208012_207|COMPLETED|0:0\n208012_208|COMPLETED|0:0\n208012_209|COMPLETED|0:0\n208012_210|COMPLETED|0:0\n208012_211|COMPLETED|0:0\n208012_212|COMPLETED|0:0\n208012_213|COMPLETED|0:0\n208012_214|COMPLETED|0:0\n208012_215|COMPLETED|0:0\n208012_216|COMPLETED|0:0\n208012_217|COMPLETED|0:0\n208012_218|COMPLETED|0:0\n208012_219|COMPLETED|0:0\n208012_220|COMPLETED|0:0\n208012_221|COMPLETED|0:0\n208012_222|COMPLETED|0:0\n208012_223|COMPLETED|0:0\n208012_224|COMPLETED|0:0\n208012_225|COMPLETED|0:0\n208012_226|COMPLETED|0:0\n208012_227|COMPLETED|0:0\n208012_228|COMPLETED|0:0\n208012_229|COMPLETED|0:0\n208012_230|COMPLETED|0:0\n208012_231|COMPLETED|0:0\n208012_232|COMPLETED|0:0\n208012_233|COMPLETED|0:0\n208012_234|COMPLETED|0:0\n208012_235|COMPLETED|0:0\n208012_236|COMPLETED|0:0\n208012_237|COMPLETED|0:0\n208012_238|COMPLETED|0:0\n208012_239|COMPLETED|0:0\n208012_240|COMPLETED|0:0\n208012_241|COMPLETED|0:0\n208012_242|COMPLETED|0:0\n"
+  },
+  "override": {
+    "array_job_id": "194482",
+    "command": [
+      "scontrol",
+      "update",
+      "JobId=194482",
+      "ArrayTaskThrottle=8"
+    ],
+    "baseline_concurrency": 4,
+    "override_concurrency": 8,
+    "total_gpu_budget": 8,
+    "historical_before_records": 111,
+    "historical_after_records": 111,
+    "live_records": 110,
+    "live_all_throttle8": true,
+    "running_placement_unchanged": true,
+    "override_started_at": 1796684780.4402494,
+    "verified_at": 1796684780.5959601
+  },
+  "current_queue": [
+    [
+      "194482_233",
+      "sweep-recovery-8458d86c6144966c-1",
+      "PENDING",
+      "gres/gpu:1",
+      ""
+    ],
+    [
+      "194482_232",
+      "sweep-recovery-8458d86c6144966c-1",
+      "PENDING",
+      "gres/gpu:1",
+      ""
+    ],
+    [
+      "194482_231",
+      "sweep-recovery-8458d86c6144966c-1",
+      "PENDING",
+      "gres/gpu:1",
+      ""
+    ],
+    [
+      "194482_230",
+      "sweep-recovery-8458d86c6144966c-1",
+      "PENDING",
+      "gres/gpu:1",
+      ""
+    ],
+    [
+      "194482_229",
+      "sweep-recovery-8458d86c6144966c-1",
+      "PENDING",
+      "gres/gpu:1",
+      ""
+    ],
+    [
+      "194482_228",
+      "sweep-recovery-8458d86c6144966c-1",
+      "PENDING",
+      "gres/gpu:1",
+      ""
+    ],
+    [
+      "194482_227",
+      "sweep-recovery-8458d86c6144966c-1",
+      "PENDING",
+      "gres/gpu:1",
+      ""
+    ],
+    [
+      "194482_226",
+      "sweep-recovery-8458d86c6144966c-1",
+      "PENDING",
+      "gres/gpu:1",
+      ""
+    ],
+    [
+      "194482_225",
+      "sweep-recovery-8458d86c6144966c-1",
+      "PENDING",
+      "gres/gpu:1",
+      ""
+    ],
+    [
+      "194482_224",
+      "sweep-recovery-8458d86c6144966c-1",
+      "PENDING",
+      "gres/gpu:1",
+      ""
+    ],
+    [
+      "194482_223",
+      "sweep-recovery-8458d86c6144966c-1",
+      "PENDING",
+      "gres/gpu:1",
+      ""
+    ],
+    [
+      "194482_222",
+      "sweep-recovery-8458d86c6144966c-1",
+      "PENDING",
+      "gres/gpu:1",
+      ""
+    ],
+    [
+      "194482_221",
+      "sweep-recovery-8458d86c6144966c-1",
+      "PENDING",
+      "gres/gpu:1",
+      ""
+    ],
+    [
+      "194482_220",
+      "sweep-recovery-8458d86c6144966c-1",
+      "PENDING",
+      "gres/gpu:1",
+      ""
+    ],
+    [
+      "194482_219",
+      "sweep-recovery-8458d86c6144966c-1",
+      "PENDING",
+      "gres/gpu:1",
+      ""
+    ],
+    [
+      "194482_218",
+      "sweep-recovery-8458d86c6144966c-1",
+      "PENDING",
+      "gres/gpu:1",
+      ""
+    ],
+    [
+      "194482_217",
+      "sweep-recovery-8458d86c6144966c-1",
+      "PENDING",
+      "gres/gpu:1",
+      ""
+    ],
+    [
+      "194482_216",
+      "sweep-recovery-8458d86c6144966c-1",
+      "PENDING",
+      "gres/gpu:1",
+      ""
+    ],
+    [
+      "194482_215",
+      "sweep-recovery-8458d86c6144966c-1",
+      "PENDING",
+      "gres/gpu:1",
+      ""
+    ],
+    [
+      "194482_214",
+      "sweep-recovery-8458d86c6144966c-1",
+      "PENDING",
+      "gres/gpu:1",
+      ""
+    ],
+    [
+      "194482_213",
+      "sweep-recovery-8458d86c6144966c-1",
+      "PENDING",
+      "gres/gpu:1",
+      ""
+    ],
+    [
+      "194482_212",
+      "sweep-recovery-8458d86c6144966c-1",
+      "PENDING",
+      "gres/gpu:1",
+      ""
+    ],
+    [
+      "194482_211",
+      "sweep-recovery-8458d86c6144966c-1",
+      "PENDING",
+      "gres/gpu:1",
+      ""
+    ],
+    [
+      "194482_210",
+      "sweep-recovery-8458d86c6144966c-1",
+      "PENDING",
+      "gres/gpu:1",
+      ""
+    ],
+    [
+      "194482_209",
+      "sweep-recovery-8458d86c6144966c-1",
+      "PENDING",
+      "gres/gpu:1",
+      ""
+    ],
+    [
+      "194482_208",
+      "sweep-recovery-8458d86c6144966c-1",
+      "PENDING",
+      "gres/gpu:1",
+      ""
+    ],
+    [
+      "194482_207",
+      "sweep-recovery-8458d86c6144966c-1",
+      "PENDING",
+      "gres/gpu:1",
+      ""
+    ],
+    [
+      "194482_206",
+      "sweep-recovery-8458d86c6144966c-1",
+      "PENDING",
+      "gres/gpu:1",
+      ""
+    ],
+    [
+      "194482_205",
+      "sweep-recovery-8458d86c6144966c-1",
+      "PENDING",
+      "gres/gpu:1",
+      ""
+    ],
+    [
+      "194482_204",
+      "sweep-recovery-8458d86c6144966c-1",
+      "PENDING",
+      "gres/gpu:1",
+      ""
+    ],
+    [
+      "194482_203",
+      "sweep-recovery-8458d86c6144966c-1",
+      "PENDING",
+      "gres/gpu:1",
+      ""
+    ],
+    [
+      "194482_202",
+      "sweep-recovery-8458d86c6144966c-1",
+      "PENDING",
+      "gres/gpu:1",
+      ""
+    ],
+    [
+      "194482_201",
+      "sweep-recovery-8458d86c6144966c-1",
+      "PENDING",
+      "gres/gpu:1",
+      ""
+    ],
+    [
+      "194482_200",
+      "sweep-recovery-8458d86c6144966c-1",
+      "PENDING",
+      "gres/gpu:1",
+      ""
+    ],
+    [
+      "194482_199",
+      "sweep-recovery-8458d86c6144966c-1",
+      "PENDING",
+      "gres/gpu:1",
+      ""
+    ],
+    [
+      "194482_198",
+      "sweep-recovery-8458d86c6144966c-1",
+      "PENDING",
+      "gres/gpu:1",
+      ""
+    ],
+    [
+      "194482_197",
+      "sweep-recovery-8458d86c6144966c-1",
+      "PENDING",
+      "gres/gpu:1",
+      ""
+    ],
+    [
+      "194482_196",
+      "sweep-recovery-8458d86c6144966c-1",
+      "PENDING",
+      "gres/gpu:1",
+      ""
+    ],
+    [
+      "194482_195",
+      "sweep-recovery-8458d86c6144966c-1",
+      "PENDING",
+      "gres/gpu:1",
+      ""
+    ],
+    [
+      "194482_194",
+      "sweep-recovery-8458d86c6144966c-1",
+      "PENDING",
+      "gres/gpu:1",
+      ""
+    ],
+    [
+      "194482_193",
+      "sweep-recovery-8458d86c6144966c-1",
+      "PENDING",
+      "gres/gpu:1",
+      ""
+    ],
+    [
+      "194482_192",
+      "sweep-recovery-8458d86c6144966c-1",
+      "PENDING",
+      "gres/gpu:1",
+      ""
+    ],
+    [
+      "194482_191",
+      "sweep-recovery-8458d86c6144966c-1",
+      "PENDING",
+      "gres/gpu:1",
+      ""
+    ],
+    [
+      "194482_190",
+      "sweep-recovery-8458d86c6144966c-1",
+      "PENDING",
+      "gres/gpu:1",
+      ""
+    ],
+    [
+      "194482_189",
+      "sweep-recovery-8458d86c6144966c-1",
+      "PENDING",
+      "gres/gpu:1",
+      ""
+    ],
+    [
+      "194482_188",
+      "sweep-recovery-8458d86c6144966c-1",
+      "PENDING",
+      "gres/gpu:1",
+      ""
+    ],
+    [
+      "194482_187",
+      "sweep-recovery-8458d86c6144966c-1",
+      "PENDING",
+      "gres/gpu:1",
+      ""
+    ],
+    [
+      "194482_186",
+      "sweep-recovery-8458d86c6144966c-1",
+      "PENDING",
+      "gres/gpu:1",
+      ""
+    ],
+    [
+      "194482_185",
+      "sweep-recovery-8458d86c6144966c-1",
+      "PENDING",
+      "gres/gpu:1",
+      ""
+    ],
+    [
+      "194482_184",
+      "sweep-recovery-8458d86c6144966c-1",
+      "PENDING",
+      "gres/gpu:1",
+      ""
+    ],
+    [
+      "194482_183",
+      "sweep-recovery-8458d86c6144966c-1",
+      "PENDING",
+      "gres/gpu:1",
+      ""
+    ],
+    [
+      "194482_182",
+      "sweep-recovery-8458d86c6144966c-1",
+      "PENDING",
+      "gres/gpu:1",
+      ""
+    ],
+    [
+      "194482_181",
+      "sweep-recovery-8458d86c6144966c-1",
+      "PENDING",
+      "gres/gpu:1",
+      ""
+    ],
+    [
+      "194482_180",
+      "sweep-recovery-8458d86c6144966c-1",
+      "PENDING",
+      "gres/gpu:1",
+      ""
+    ],
+    [
+      "194482_179",
+      "sweep-recovery-8458d86c6144966c-1",
+      "PENDING",
+      "gres/gpu:1",
+      ""
+    ],
+    [
+      "194482_178",
+      "sweep-recovery-8458d86c6144966c-1",
+      "PENDING",
+      "gres/gpu:1",
+      ""
+    ],
+    [
+      "194482_177",
+      "sweep-recovery-8458d86c6144966c-1",
+      "PENDING",
+      "gres/gpu:1",
+      ""
+    ],
+    [
+      "194482_176",
+      "sweep-recovery-8458d86c6144966c-1",
+      "PENDING",
+      "gres/gpu:1",
+      ""
+    ],
+    [
+      "194482_175",
+      "sweep-recovery-8458d86c6144966c-1",
+      "PENDING",
+      "gres/gpu:1",
+      ""
+    ],
+    [
+      "194482_174",
+      "sweep-recovery-8458d86c6144966c-1",
+      "PENDING",
+      "gres/gpu:1",
+      ""
+    ],
+    [
+      "194482_173",
+      "sweep-recovery-8458d86c6144966c-1",
+      "PENDING",
+      "gres/gpu:1",
+      ""
+    ],
+    [
+      "194482_172",
+      "sweep-recovery-8458d86c6144966c-1",
+      "PENDING",
+      "gres/gpu:1",
+      ""
+    ],
+    [
+      "194482_171",
+      "sweep-recovery-8458d86c6144966c-1",
+      "PENDING",
+      "gres/gpu:1",
+      ""
+    ],
+    [
+      "194482_170",
+      "sweep-recovery-8458d86c6144966c-1",
+      "PENDING",
+      "gres/gpu:1",
+      ""
+    ],
+    [
+      "194482_169",
+      "sweep-recovery-8458d86c6144966c-1",
+      "PENDING",
+      "gres/gpu:1",
+      ""
+    ],
+    [
+      "194482_168",
+      "sweep-recovery-8458d86c6144966c-1",
+      "PENDING",
+      "gres/gpu:1",
+      ""
+    ],
+    [
+      "194482_167",
+      "sweep-recovery-8458d86c6144966c-1",
+      "PENDING",
+      "gres/gpu:1",
+      ""
+    ],
+    [
+      "194482_166",
+      "sweep-recovery-8458d86c6144966c-1",
+      "PENDING",
+      "gres/gpu:1",
+      ""
+    ],
+    [
+      "194482_165",
+      "sweep-recovery-8458d86c6144966c-1",
+      "PENDING",
+      "gres/gpu:1",
+      ""
+    ],
+    [
+      "194482_164",
+      "sweep-recovery-8458d86c6144966c-1",
+      "PENDING",
+      "gres/gpu:1",
+      ""
+    ],
+    [
+      "194482_163",
+      "sweep-recovery-8458d86c6144966c-1",
+      "PENDING",
+      "gres/gpu:1",
+      ""
+    ],
+    [
+      "194482_162",
+      "sweep-recovery-8458d86c6144966c-1",
+      "PENDING",
+      "gres/gpu:1",
+      ""
+    ],
+    [
+      "194482_161",
+      "sweep-recovery-8458d86c6144966c-1",
+      "PENDING",
+      "gres/gpu:1",
+      ""
+    ],
+    [
+      "194482_160",
+      "sweep-recovery-8458d86c6144966c-1",
+      "PENDING",
+      "gres/gpu:1",
+      ""
+    ],
+    [
+      "194482_159",
+      "sweep-recovery-8458d86c6144966c-1",
+      "PENDING",
+      "gres/gpu:1",
+      ""
+    ],
+    [
+      "194482_158",
+      "sweep-recovery-8458d86c6144966c-1",
+      "PENDING",
+      "gres/gpu:1",
+      ""
+    ],
+    [
+      "194482_157",
+      "sweep-recovery-8458d86c6144966c-1",
+      "PENDING",
+      "gres/gpu:1",
+      ""
+    ],
+    [
+      "194482_156",
+      "sweep-recovery-8458d86c6144966c-1",
+      "PENDING",
+      "gres/gpu:1",
+      ""
+    ],
+    [
+      "194482_155",
+      "sweep-recovery-8458d86c6144966c-1",
+      "PENDING",
+      "gres/gpu:1",
+      ""
+    ],
+    [
+      "194482_154",
+      "sweep-recovery-8458d86c6144966c-1",
+      "PENDING",
+      "gres/gpu:1",
+      ""
+    ],
+    [
+      "194482_153",
+      "sweep-recovery-8458d86c6144966c-1",
+      "PENDING",
+      "gres/gpu:1",
+      ""
+    ],
+    [
+      "194482_152",
+      "sweep-recovery-8458d86c6144966c-1",
+      "PENDING",
+      "gres/gpu:1",
+      ""
+    ],
+    [
+      "194482_151",
+      "sweep-recovery-8458d86c6144966c-1",
+      "PENDING",
+      "gres/gpu:1",
+      ""
+    ],
+    [
+      "194482_150",
+      "sweep-recovery-8458d86c6144966c-1",
+      "PENDING",
+      "gres/gpu:1",
+      ""
+    ],
+    [
+      "194482_149",
+      "sweep-recovery-8458d86c6144966c-1",
+      "PENDING",
+      "gres/gpu:1",
+      ""
+    ],
+    [
+      "194482_148",
+      "sweep-recovery-8458d86c6144966c-1",
+      "PENDING",
+      "gres/gpu:1",
+      ""
+    ],
+    [
+      "194482_147",
+      "sweep-recovery-8458d86c6144966c-1",
+      "PENDING",
+      "gres/gpu:1",
+      ""
+    ],
+    [
+      "194482_146",
+      "sweep-recovery-8458d86c6144966c-1",
+      "PENDING",
+      "gres/gpu:1",
+      ""
+    ],
+    [
+      "194482_145",
+      "sweep-recovery-8458d86c6144966c-1",
+      "PENDING",
+      "gres/gpu:1",
+      ""
+    ],
+    [
+      "194482_144",
+      "sweep-recovery-8458d86c6144966c-1",
+      "PENDING",
+      "gres/gpu:1",
+      ""
+    ],
+    [
+      "194482_143",
+      "sweep-recovery-8458d86c6144966c-1",
+      "PENDING",
+      "gres/gpu:1",
+      ""
+    ],
+    [
+      "194482_142",
+      "sweep-recovery-8458d86c6144966c-1",
+      "PENDING",
+      "gres/gpu:1",
+      ""
+    ],
+    [
+      "194482_141",
+      "sweep-recovery-8458d86c6144966c-1",
+      "PENDING",
+      "gres/gpu:1",
+      ""
+    ],
+    [
+      "194482_140",
+      "sweep-recovery-8458d86c6144966c-1",
+      "PENDING",
+      "gres/gpu:1",
+      ""
+    ],
+    [
+      "194482_139",
+      "sweep-recovery-8458d86c6144966c-1",
+      "PENDING",
+      "gres/gpu:1",
+      ""
+    ],
+    [
+      "194482_138",
+      "sweep-recovery-8458d86c6144966c-1",
+      "PENDING",
+      "gres/gpu:1",
+      ""
+    ],
+    [
+      "194482_137",
+      "sweep-recovery-8458d86c6144966c-1",
+      "PENDING",
+      "gres/gpu:1",
+      ""
+    ],
+    [
+      "194482_136",
+      "sweep-recovery-8458d86c6144966c-1",
+      "PENDING",
+      "gres/gpu:1",
+      ""
+    ],
+    [
+      "194482_135",
+      "sweep-recovery-8458d86c6144966c-1",
+      "PENDING",
+      "gres/gpu:1",
+      ""
+    ],
+    [
+      "194482_134",
+      "sweep-recovery-8458d86c6144966c-1",
+      "PENDING",
+      "gres/gpu:1",
+      ""
+    ],
+    [
+      "194482_133",
+      "sweep-recovery-8458d86c6144966c-1",
+      "PENDING",
+      "gres/gpu:1",
+      ""
+    ],
+    [
+      "194482_129",
+      "sweep-recovery-8458d86c6144966c-1",
+      "RUNNING",
+      "gres/gpu:1",
+      "node4"
+    ],
+    [
+      "194482_130",
+      "sweep-recovery-8458d86c6144966c-1",
+      "RUNNING",
+      "gres/gpu:1",
+      "node5"
+    ],
+    [
+      "194482_131",
+      "sweep-recovery-8458d86c6144966c-1",
+      "RUNNING",
+      "gres/gpu:1",
+      "node5"
+    ],
+    [
+      "194482_132",
+      "sweep-recovery-8458d86c6144966c-1",
+      "RUNNING",
+      "gres/gpu:1",
+      "node5"
+    ],
+    [
+      "194482_128",
+      "sweep-recovery-8458d86c6144966c-1",
+      "RUNNING",
+      "gres/gpu:1",
+      "node3"
+    ],
+    [
+      "194482_127",
+      "sweep-recovery-8458d86c6144966c-1",
+      "RUNNING",
+      "gres/gpu:1",
+      "node3"
+    ],
+    [
+      "194482_126",
+      "sweep-recovery-8458d86c6144966c-1",
+      "RUNNING",
+      "gres/gpu:1",
+      "node4"
+    ],
+    [
+      "194482_125",
+      "sweep-recovery-8458d86c6144966c-1",
+      "RUNNING",
+      "gres/gpu:1",
+      "node5"
+    ]
+  ],
+  "running_count": 8,
+  "only_active_array": "194482",
+  "observer_state": {
+    "status": "following",
+    "active_arrays": [
+      "194482"
+    ],
+    "time": 1796684901.8837821
+  },
+  "original_plan": {
+    "concurrency": 4,
+    "max_new_attempts": 2,
+    "sha256": "8458d86c6144966cfbeb59a0130f0be9f80605ad4d705f708f16091ad862204f"
+  },
+  "limitations": [
+    "Queue occupancy is a timestamped snapshot; the observer continues enforcing the eight-GPU ceiling.",
+    "Concurrency changes wall-clock throughput; simulation first-success time and benchmark success criteria are unchanged.",
+    "This review makes no claim that native simulator failures were repaired."
+  ]
+}
