@@ -29,3 +29,28 @@ cause is fixed or that any node is immune. Retries retain the original maximum
 of two new whole-cell attempts; valid low-success-rate cells are not retried.
 Only complete, validated50-episode cells contribute to the formal11700 episodes.
 No frozen evaluation worker or asset was changed to create this archive.
+
+## Later exact-prefix residency diagnostic
+
+The following separate snapshot records job **204434**, after an eighth native
+incident had occurred. It does not revise the seven-incident v1 index above.
+
+- `residency-diagnostic-plan.md`: reviewed A/B design and scheduling boundaries.
+- `residency-204434-results.md`: both arms completed the exact 38-action prefix;
+  idle model residency did not reproduce the failure, which is not a repair.
+- `residency-204434-summary.json`: measured resources and **18 SHA references**
+  to key diagnostic artifacts.
+- `residency-204434-review.json`: independent runtime PASS, with **40 diagnostic
+  file hashes**, plus slot/source identities, positive B residency evidence,
+  strict initial/RGB/action checks and historical/current capacity verification.
+- `historical-replay-feasibility.json`: exact actions are recoverable for preceding
+  episodes, but original noninitial model images/proprioception are not saved.
+  Every simulator episode is a separate process; the policy server persists.
+- `review_residency_204434.py`: exact independent CPU verifier. It checks existing
+  artifacts and current Slurm state, never launches GPU work, and exclusively
+  creates `review.json`; rerunning against the existing review cannot overwrite it.
+
+Large GPU/process samples, state dumps, initial images and action traces remain
+remote. Formal four-GPU capacity was restored after diagnostic termination and
+queue disappearance. The diagnostic is excluded from all official results and
+does not extend the two-attempt formal recovery budget.

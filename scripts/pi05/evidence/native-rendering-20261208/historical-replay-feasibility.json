@@ -1,0 +1,437 @@
+{
+  "diagnostic_only": true,
+  "time": 1796672722.2564023,
+  "cells": {
+    "21": {
+      "root": "/shared/public/jianzhongchen/SWEEP-Bench/pi05/evaluations/194482_21-async-e10-s10000-v0.125/episodes",
+      "completed_episodes": 36,
+      "unique_worker_pids": 36,
+      "total_exact_action_rows": 9500,
+      "total_request_rows": 967,
+      "rows": [
+        {
+          "episode": 0,
+          "worker_pid": 2592031,
+          "actions": 273,
+          "requests": 28,
+          "trace_sha256": "d74b21d452b095db977507f17eb3d7a08b9614cd00ce17c44fd49bce7ee3ca40"
+        },
+        {
+          "episode": 1,
+          "worker_pid": 2592965,
+          "actions": 274,
+          "requests": 28,
+          "trace_sha256": "21249be10253c77a9f0ecba93b14c8e0035edeee24315dd8b37a1f05f8e8533c"
+        },
+        {
+          "episode": 2,
+          "worker_pid": 2594079,
+          "actions": 277,
+          "requests": 28,
+          "trace_sha256": "44aa42fb25f9731fe6a42598c546e0dd65e8ad768359858059bd10b0b85560b2"
+        },
+        {
+          "episode": 3,
+          "worker_pid": 2594569,
+          "actions": 281,
+          "requests": 29,
+          "trace_sha256": "85326819a52a9b95b9ce4a8babc7ac3245a6d2084b8b7dd4b614248a3e4dfb8e"
+        },
+        {
+          "episode": 4,
+          "worker_pid": 2595034,
+          "actions": 268,
+          "requests": 27,
+          "trace_sha256": "12c8b6775af505af1524ddca46da37c2b70e98c6567390dedff364c2a6b1cd95"
+        },
+        {
+          "episode": 5,
+          "worker_pid": 2595839,
+          "actions": 273,
+          "requests": 28,
+          "trace_sha256": "1dd637a296d7d137ee28db0e987625d61fd3e6736ea0aab36467c6c5fef214e0"
+        },
+        {
+          "episode": 6,
+          "worker_pid": 2597019,
+          "actions": 98,
+          "requests": 10,
+          "trace_sha256": "6083ab96c536e2c3bc23dfc8b3725e98a9bb9dff8467eb0fb3f45428b869c00c"
+        },
+        {
+          "episode": 7,
+          "worker_pid": 2597604,
+          "actions": 282,
+          "requests": 29,
+          "trace_sha256": "636b4a321ab53ee0e73f3aa451f8adc9e30d88f429e9cc18d05dff45c5c16111"
+        },
+        {
+          "episode": 8,
+          "worker_pid": 2600150,
+          "actions": 275,
+          "requests": 28,
+          "trace_sha256": "b5ab90ae2622f9f2d13725e0f205a47fcfa71e37a1adb2d12f1fb45e5af01979"
+        },
+        {
+          "episode": 9,
+          "worker_pid": 2602671,
+          "actions": 276,
+          "requests": 28,
+          "trace_sha256": "08fd9536ee035525329012447fe4a539e3239ffb002cba9eca15aba77703e740"
+        },
+        {
+          "episode": 10,
+          "worker_pid": 2605862,
+          "actions": 279,
+          "requests": 28,
+          "trace_sha256": "0abe4f9c3910519d6b390da1010af88ff9b32385bcfdbcfc5aeb6ae12536fd3e"
+        },
+        {
+          "episode": 11,
+          "worker_pid": 2607690,
+          "actions": 275,
+          "requests": 28,
+          "trace_sha256": "2c43028e2e83c07ccfbef63f454c8b883a34b46a21df6d2847a54c6a5d053253"
+        },
+        {
+          "episode": 12,
+          "worker_pid": 2609358,
+          "actions": 100,
+          "requests": 10,
+          "trace_sha256": "8d28790e089f6eb15086926176bc6df544e01936af2466f70f639c2d3069ce8f"
+        },
+        {
+          "episode": 13,
+          "worker_pid": 2610798,
+          "actions": 274,
+          "requests": 28,
+          "trace_sha256": "21ed39f9af45b86a62096a0b8bbd99d25467df43f30f5a9af683507adf1437cd"
+        },
+        {
+          "episode": 14,
+          "worker_pid": 2611835,
+          "actions": 272,
+          "requests": 28,
+          "trace_sha256": "9b7ce02acbd1cc291c148b592bde12ac7eb7d9971477e3b57a3527cd094bdc22"
+        },
+        {
+          "episode": 15,
+          "worker_pid": 2613905,
+          "actions": 271,
+          "requests": 28,
+          "trace_sha256": "60caed446e23b518aaa70ecaf7e7467d7862ba0237d578a1aa4f5789fc458a7e"
+        },
+        {
+          "episode": 16,
+          "worker_pid": 2615030,
+          "actions": 278,
+          "requests": 28,
+          "trace_sha256": "83312ed32d750a03e6ac0ae73fd962ec32209946683164c1de1b15f9accd477f"
+        },
+        {
+          "episode": 17,
+          "worker_pid": 2616289,
+          "actions": 278,
+          "requests": 28,
+          "trace_sha256": "660b84cf2d761f106a42c13f7738c51a40d760fd475a0dc4320cada480a8a488"
+        },
+        {
+          "episode": 18,
+          "worker_pid": 2617289,
+          "actions": 270,
+          "requests": 27,
+          "trace_sha256": "9fe915b5d5f0683af1ebd21b4fae148d7e72280104aff2efdea59f272c9a00bb"
+        },
+        {
+          "episode": 19,
+          "worker_pid": 2618926,
+          "actions": 266,
+          "requests": 27,
+          "trace_sha256": "9f01c054c3b03f10a81ecbdd6becdce6afa250d4a86db9a9dcbc6d011df3b9c3"
+        },
+        {
+          "episode": 20,
+          "worker_pid": 2620162,
+          "actions": 275,
+          "requests": 28,
+          "trace_sha256": "3a60f7385f006d016f81673419ff5a7d27287987702de65aae2e6bad74c1fd24"
+        },
+        {
+          "episode": 21,
+          "worker_pid": 2623519,
+          "actions": 263,
+          "requests": 27,
+          "trace_sha256": "f04b99b158e19563d5dbcbfe43398648b2fd6171d2c3a3ff85e775a88463fb68"
+        },
+        {
+          "episode": 22,
+          "worker_pid": 2624178,
+          "actions": 273,
+          "requests": 28,
+          "trace_sha256": "77b544d9d3950e9db1588a93557dbf888110359077314bc74cf675a4e9acaf1e"
+        },
+        {
+          "episode": 23,
+          "worker_pid": 2625439,
+          "actions": 272,
+          "requests": 28,
+          "trace_sha256": "ed755342c6d4ad5fe39d037552d4abe41867efc4b8ee15f850b9afa811df8868"
+        },
+        {
+          "episode": 24,
+          "worker_pid": 2627445,
+          "actions": 270,
+          "requests": 27,
+          "trace_sha256": "7ac9e42166954881055b34d39e20603e1ece75a53c480a6d93f5b7088e901238"
+        },
+        {
+          "episode": 25,
+          "worker_pid": 2628743,
+          "actions": 275,
+          "requests": 28,
+          "trace_sha256": "0e74fc9afdebe16a358e6202de1bc65b408a8f2a17f84b9ddf06cc290281b864"
+        },
+        {
+          "episode": 26,
+          "worker_pid": 2629675,
+          "actions": 282,
+          "requests": 29,
+          "trace_sha256": "17fb515c5d050af52710c29d54becfb03b40c712f3ede68968512360a7881ee4"
+        },
+        {
+          "episode": 27,
+          "worker_pid": 2630983,
+          "actions": 277,
+          "requests": 28,
+          "trace_sha256": "5aa2848f39ce2c581581cf0aaa5332f14665ca1cbd57c6704706e3901d4fae4b"
+        },
+        {
+          "episode": 28,
+          "worker_pid": 2631600,
+          "actions": 264,
+          "requests": 27,
+          "trace_sha256": "76c43483053318745cb4528ec9360e21dfd45970a79257820ceb2f7c520a19a6"
+        },
+        {
+          "episode": 29,
+          "worker_pid": 2632422,
+          "actions": 269,
+          "requests": 27,
+          "trace_sha256": "0578330df552f44f1531209b3ddd572d33e77d48a783005ca3063c7fe874585b"
+        },
+        {
+          "episode": 30,
+          "worker_pid": 2633696,
+          "actions": 269,
+          "requests": 27,
+          "trace_sha256": "487f6be6c322e9f4e9c74780ba860dfc5175db05aff13de6ece74ca914841fdb"
+        },
+        {
+          "episode": 31,
+          "worker_pid": 2635496,
+          "actions": 273,
+          "requests": 28,
+          "trace_sha256": "dc75cda0c30505108a9c275c70ec2ce4cf7086d2eca665a89a074a8a4feda0cf"
+        },
+        {
+          "episode": 32,
+          "worker_pid": 2637092,
+          "actions": 278,
+          "requests": 28,
+          "trace_sha256": "20f73c3251a498cd6898a989903f8340a332e1bf648f487646190220e964b40e"
+        },
+        {
+          "episode": 33,
+          "worker_pid": 2639809,
+          "actions": 274,
+          "requests": 28,
+          "trace_sha256": "e546d99ea79caca330dc8690253d55655e2ec41415999407f76c7fd21d6b556d"
+        },
+        {
+          "episode": 34,
+          "worker_pid": 2642592,
+          "actions": 274,
+          "requests": 28,
+          "trace_sha256": "f8c4b57a2c55f9c74a4094f77c6c7e47f1865f746917c35907c8c57b10854351"
+        },
+        {
+          "episode": 35,
+          "worker_pid": 2645478,
+          "actions": 272,
+          "requests": 28,
+          "trace_sha256": "dfb35213b263849fc836ea23b596e12b68c4fc52bd1ddbd794fb9b5017ea3179"
+        }
+      ]
+    },
+    "32": {
+      "root": "/shared/public/jianzhongchen/SWEEP-Bench/pi05/evaluations/194482_32-async-e3-s30000-v0.125/episodes",
+      "completed_episodes": 22,
+      "unique_worker_pids": 22,
+      "total_exact_action_rows": 5163,
+      "total_request_rows": 1726,
+      "rows": [
+        {
+          "episode": 0,
+          "worker_pid": 2443902,
+          "actions": 285,
+          "requests": 95,
+          "trace_sha256": "4212f33345cf05838515ee9cbefeffd849d05786ed4f348366dc1512dabdce1b"
+        },
+        {
+          "episode": 1,
+          "worker_pid": 2446789,
+          "actions": 268,
+          "requests": 90,
+          "trace_sha256": "0a2591c521b05b5b06e992eeb11637cf5c1864377f286e57034eed5b6fb9270f"
+        },
+        {
+          "episode": 2,
+          "worker_pid": 2449784,
+          "actions": 75,
+          "requests": 25,
+          "trace_sha256": "21bc44bf82fbde58e6ebe9edeb45e1ee2f8956702009a570a3611012dc1264b5"
+        },
+        {
+          "episode": 3,
+          "worker_pid": 2452632,
+          "actions": 282,
+          "requests": 94,
+          "trace_sha256": "18faa9b22b1f8be8592273ce39d30c7536e1d98de9ba897dbae0f323b25b7109"
+        },
+        {
+          "episode": 4,
+          "worker_pid": 2455213,
+          "actions": 285,
+          "requests": 95,
+          "trace_sha256": "3255e93a5ea7b21667b3381e4407aaf8fe211787865f66725c56604fbb11bbea"
+        },
+        {
+          "episode": 5,
+          "worker_pid": 2456552,
+          "actions": 268,
+          "requests": 90,
+          "trace_sha256": "0f393db6be010524547959dce394f619c5a4163089ece59e9c1e8cc9b20e43b9"
+        },
+        {
+          "episode": 6,
+          "worker_pid": 2458171,
+          "actions": 82,
+          "requests": 28,
+          "trace_sha256": "cea1f489b805ccfef4306643cca020adbee0969990e5c87b38ca61dfc4178743"
+        },
+        {
+          "episode": 7,
+          "worker_pid": 2459467,
+          "actions": 111,
+          "requests": 37,
+          "trace_sha256": "7a7f1f912e35f9995957bbd25d147c93400e4923985bd161bce59269500ab557"
+        },
+        {
+          "episode": 8,
+          "worker_pid": 2460075,
+          "actions": 260,
+          "requests": 87,
+          "trace_sha256": "7d406b3d29bb33a784aeba568dd64d4ab6c41bd142ae954c12db42fbeb472848"
+        },
+        {
+          "episode": 9,
+          "worker_pid": 2461307,
+          "actions": 273,
+          "requests": 91,
+          "trace_sha256": "5a0f0a8730abf72b3cd44157ce81fa05b60d58fd697a41297aa6d201cc72ffb5"
+        },
+        {
+          "episode": 10,
+          "worker_pid": 2463032,
+          "actions": 109,
+          "requests": 37,
+          "trace_sha256": "1e2e7e4deea67ef5d2da7fb56bc9f223b85944e8248242eaa9e6acd4a3bc14de"
+        },
+        {
+          "episode": 11,
+          "worker_pid": 2463685,
+          "actions": 269,
+          "requests": 90,
+          "trace_sha256": "cf8942f6d441724a3685915044be3848190bb38e46ccaf370e45f9342122ea0e"
+        },
+        {
+          "episode": 12,
+          "worker_pid": 2466268,
+          "actions": 268,
+          "requests": 90,
+          "trace_sha256": "8c908ace74141e43c96e19ce1dd8a440633b7af6167f94545292de415b31f777"
+        },
+        {
+          "episode": 13,
+          "worker_pid": 2469620,
+          "actions": 300,
+          "requests": 100,
+          "trace_sha256": "57d9b2dc7ece249027ac41ab2ac90492757f517eba41ed5bf6158bbcc7b9ce1e"
+        },
+        {
+          "episode": 14,
+          "worker_pid": 2472513,
+          "actions": 272,
+          "requests": 91,
+          "trace_sha256": "7a7fd24512b594a9f3f6653ccbf01c615cd043ce40a6407a87e11481bb43d04b"
+        },
+        {
+          "episode": 15,
+          "worker_pid": 2474063,
+          "actions": 266,
+          "requests": 89,
+          "trace_sha256": "15efb832b012189fd2af0177f110498aa3bf51931792d32394ebd5b163408f47"
+        },
+        {
+          "episode": 16,
+          "worker_pid": 2476314,
+          "actions": 288,
+          "requests": 96,
+          "trace_sha256": "25fba43a9ae244871f16140f680e84261686b2b9183880a46b3e11d664ef298b"
+        },
+        {
+          "episode": 17,
+          "worker_pid": 2488466,
+          "actions": 300,
+          "requests": 100,
+          "trace_sha256": "47a1234a7a642549bdcc55d3def0d6ed82c7e2003e5ed82a1aef74bce07470ea"
+        },
+        {
+          "episode": 18,
+          "worker_pid": 2490381,
+          "actions": 278,
+          "requests": 93,
+          "trace_sha256": "7815cb40c666035eb56f2994716fdf814426d2dcfb7243dfac8918d31ce14474"
+        },
+        {
+          "episode": 19,
+          "worker_pid": 2492069,
+          "actions": 84,
+          "requests": 28,
+          "trace_sha256": "4aa3b91164f8a23e19a4a257a3e28a942c075d4ab4a5a5ac4b9ec4133ef25210"
+        },
+        {
+          "episode": 20,
+          "worker_pid": 2492873,
+          "actions": 270,
+          "requests": 90,
+          "trace_sha256": "9d8fe8a309c355e424de7d21afe9956b6d946a7365959502427a6809a605d6bd"
+        },
+        {
+          "episode": 21,
+          "worker_pid": 2494801,
+          "actions": 270,
+          "requests": 90,
+          "trace_sha256": "28a2ce0f4312500f9ba6ddc95457a90ea7f5fbf89e77e919623fea144975f985"
+        }
+      ]
+    }
+  },
+  "conclusion": {
+    "simulator_process_history": "One new simulator process per episode; no repeated reset/background switching within one persistent simulator process.",
+    "persistent_history": "One model server per cell plus device/driver history across sequential simulator processes.",
+    "action_replay": "All completed prior episode actions, seeds and initial-state/RGB references are present.",
+    "exact_model_input_replay": "Not recoverable from saved trace alone: noninitial RGB/wrist frames and proprioception are not saved; input_image_sha256 is null after step zero. Fixed-camera MP4 is lossy and does not include wrist/state.",
+    "conditional_future_probe": "Can replay prior exact commands in fresh simulator processes with persistent server; model inputs would be regenerated observations, not byte-verified original inputs. Wall timing and allocator history cannot be claimed exact."
+  }
+}

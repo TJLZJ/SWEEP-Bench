@@ -1,0 +1,141 @@
+{
+  "schema": 1,
+  "status": "passed",
+  "scope": "Independent CPU-only verification of diagnostic 204434 runtime evidence, not formal evaluation acceptance or a bug fix",
+  "reviewer": "libero_final_verify",
+  "time": 1796672935.297957,
+  "job_id": "204434",
+  "identity": {
+    "diagnostic_only": true,
+    "source_sha256": "343503740bc781a595d60b8d0cd437ecae7ed0292700c3b9500dd7f0df25a276",
+    "replay_sha256": "173b8b99d5d99a9b3f47cb07d0b499b786735efa05a46a1295b88b8b1d223134",
+    "hook_sha256": "aea55f50a23f6e0654d9c3649c198282dc4b95ca3878527125c056caa7f43f45",
+    "prefix_sha256": "eff8a47c6621c3ce8db352010708d521f708cf56256db06500a543fc81066512",
+    "gpu_uuid": "GPU-0c0777de-ac39-ee28-a4c5-46997301ddbb",
+    "plan_sha256": "8458d86c6144966cfbeb59a0130f0be9f80605ad4d705f708f16091ad862204f",
+    "node": "node5",
+    "limitation": "Sequential A/B; idle model residency, not concurrent inference. Two passes are not a fix.",
+    "time": 1796672350.13044,
+    "monotonic_ns": 956015081547088
+  },
+  "arms": {
+    "A": {
+      "steps": 38,
+      "exact_initial_state_and_rgb": true,
+      "exact_actions": true,
+      "phase_records": 1848,
+      "nonfinite_records": 0,
+      "resource_samples": 12,
+      "gpu_total_peak_mib": 1918,
+      "host_mem_available_min_gib": 213.6764678955078,
+      "start_monotonic_ns": 956015395805958,
+      "exit_monotonic_ns": 956041864143353
+    },
+    "B": {
+      "steps": 38,
+      "exact_initial_state_and_rgb": true,
+      "exact_actions": true,
+      "phase_records": 1848,
+      "nonfinite_records": 0,
+      "resource_samples": 74,
+      "gpu_total_peak_mib": 10533,
+      "host_mem_available_min_gib": 196.10325241088867,
+      "start_monotonic_ns": 956042252301123,
+      "exit_monotonic_ns": 956210524783017
+    }
+  },
+  "residency": {
+    "pid": 1680551,
+    "process_starttime": 95604226,
+    "gpu_uuid": "GPU-0c0777de-ac39-ee28-a4c5-46997301ddbb",
+    "before_after_memory_mib": 8606,
+    "in_replay_resident_samples": 8,
+    "predictions_resets_errors": 0
+  },
+  "capacity": {
+    "status": "restored",
+    "formal_array": "194482",
+    "submission_formal_active": 3,
+    "historical_readback_records": {
+      "3": 149,
+      "4": 148
+    },
+    "live_readback_records": 146,
+    "live_readback_sha256": "a4542a2bcc77da82b6ca71d5056f20fadf37b2bf28e56a3771713ba2e334784c"
+  },
+  "slurm": "204434|COMPLETED|0:0|00:03:16|node5|sweep-residency-diagnostic-8458d86c6144966c\n",
+  "squeue": "",
+  "formal_isolation": {
+    "routes_checked": 80,
+    "diagnostic_routes": 0,
+    "state_snapshot_sha256": "dbbcb0be938fc3a0956aeaa99b28406512e3240f89e6ebcf8677aa1d77a50b38"
+  },
+  "files_sha256": {
+    "A/diagnostics/1679188.ready.json": "1a32d71ef560be07b6633ca6b9a0af3fbce1a20ae3a3a938f38b7b3e80dccd0e",
+    "A/diagnostics/1679188.stack.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "A/diagnostics/1679197.ready.json": "a9af70f55b8ba7b9c64f00d5d55f450981c26604c79001ab0390376391f1b63d",
+    "A/diagnostics/1679197.stack.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "A/episodes/workers/episode_0000/initial-images/30022-fixed_cam.png": "50500f0b7e61a4d6c11550134c681a34a55266a8f472ce687d638107ab9a6951",
+    "A/episodes/workers/episode_0000/initial-images/30022-wrist_cam.png": "24839b881063af7b6fa4a250653c6ee5f6d8c7b21902ff8dacc93cfa09957673",
+    "A/episodes/workers/episode_0000/initial-states.jsonl": "d3dec81d4f0d3ce4c02e95e23436b114c4f25286fd19d101974e88924f49891d",
+    "A/episodes/workers/episode_0000/results.json": "68e93f98fd3e6936258dacf580503c213fd7c51071e4fb5ab47d3734971aa8ba",
+    "A/episodes/workers/episode_0000/trace.jsonl": "c24b8d692ee47219e7cdd06b2851e01305a1398807af9db8fa2942ef2073327c",
+    "A/exit.json": "5c24d49c1cde8884a23b4194db2d839d1d669ed837c4cfb09020e2659cf4af92",
+    "A/initial-gate.json": "0156faed022ea6cc4dda1576c04521c8303bf5542db9ff58e8ee40e18a60264d",
+    "A/process-resources.jsonl": "e3f4902b7b8e397edc0bbd16e9f2d2ec508b39e0a01e7793c84aab225c3dae5d",
+    "A/session.json": "e60eed45f03067333d7561125b6a05cc6938fb9d32890cbababe94bfc70cdd56",
+    "A/state-phases.jsonl": "9a45e4dbc65418947a08dbfb14a9db3cadd70e058be5fb433eeec76927ac4489",
+    "A/verification.json": "485c409fa0b0d4a45de12f9e99f5ee1f31b566aebddcb8751880a19454ae463f",
+    "B/diagnostics/1680541.ready.json": "6175712541f5f1b620237e1562ae44afb2833c0dd080b5d26830d776703a6b43",
+    "B/diagnostics/1680541.stack.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "B/diagnostics/1680551.ready.json": "5c53bf304e029f49f2ac70507fb6a0945e804e9834bdc425552f7cd7912f9a0b",
+    "B/diagnostics/1680551.stack.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "B/diagnostics/1686663.ready.json": "674f5885d1c2df750358c21e318cef6a36df7593a4183890ab4545290a2c99c6",
+    "B/diagnostics/1686663.stack.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "B/episodes/workers/episode_0000/initial-images/30022-fixed_cam.png": "50500f0b7e61a4d6c11550134c681a34a55266a8f472ce687d638107ab9a6951",
+    "B/episodes/workers/episode_0000/initial-images/30022-wrist_cam.png": "24839b881063af7b6fa4a250653c6ee5f6d8c7b21902ff8dacc93cfa09957673",
+    "B/episodes/workers/episode_0000/initial-states.jsonl": "d3dec81d4f0d3ce4c02e95e23436b114c4f25286fd19d101974e88924f49891d",
+    "B/episodes/workers/episode_0000/results.json": "f3624a5d23e1f5ab24031fe7e7556d3437efc246a09c28a3227f61a5aa279c8e",
+    "B/episodes/workers/episode_0000/trace.jsonl": "c24b8d692ee47219e7cdd06b2851e01305a1398807af9db8fa2942ef2073327c",
+    "B/exit.json": "e93f212d99f52b9f2d429250adb45146c636373404d2c4c313c5f42c3402a8c0",
+    "B/initial-gate.json": "303f36a98840c4950b363a653c6cd1c81df1e8abc27625691d3bbe73e322e944",
+    "B/process-resources.jsonl": "ac81a46954b422a05ae33478f2c1c75324bfaa73f02cf72ea797fe50e268df99",
+    "B/server-after.json": "e7d5b03ef9ecc1f7b00c60e79ce29d636318cf6b954adc2c60f0f20dcc5d4e1b",
+    "B/server-before.json": "6c725e4c50c1f70e98d6dc3b36495a0128de1fe46c52109722be8019d37467fb",
+    "B/server-intent.json": "1a7b7b603590b43565f43bd5f7727d025d26dd652b39c259b9230ba5f4de8d75",
+    "B/server-ready.json": "bc41a80c04edebe3e1d545aea6c0f2b2148aec2a270f2bf291aa3342b8b34ed6",
+    "B/server.log": "387905d6f842480618cf7be0485541e6aa6cd1a1ef76a23ee8ead1b5b25db82b",
+    "B/session.json": "1408bd75db5e41451459c64e9c48d3c218cee5b84233696338fc00bbe1df9db6",
+    "B/state-phases.jsonl": "03ac5a255affc2565cd32eb4b8c93c250157df96deee1d87107838e244cb369d",
+    "B/verification.json": "dc6deba560d47dca8fd45d5474b1eaa2693324d70783d1453950145b5cf7dacf",
+    "comparison.json": "909b71c606842ad847100444b61c636d5f3d1acaeafb1d28a0ae8095ef679a3d",
+    "evidence-summary.json": "66b66eee57cd5560c32d485d21ce0287c8442b64c39c1edaafe13921278030f2",
+    "identity.json": "729b15c11752b3089408437b77a3c969188af36596e14c7597ecb4d4f7e9d8aa"
+  },
+  "slot_files_sha256": {
+    "allocation-check.json": "0b5cad0c375df98c73c54ecd1fa735e1a1ec5e21504529a61247ef8c7c5adc3e",
+    "capacity.json": "8c00e35e4e24950063a45bce0d94cfd84e7344ea4f3ae285fd0b747dab46152b",
+    "submission-intent.json": "96bd23d1f874825a5d5a24c53ba1c60f288d2738a4b82428271443b7e4f3bb59",
+    "submission-receipt.json": "bb21f73321dc956037d42a0320bb8d14c38c1d25bbe4679c0d4174b44b8eb0e0",
+    "throttle-3-operation.json": "d8fd55a8d6a750767bf5ac16393a5a95fa7d80c45ee71e36053cecfc7195e586",
+    "throttle-3-readback.json": "7910977c7304dbd04b6b4a217575044d5547efe96fe3e81f99cedcf2e04cfa0b",
+    "throttle-4-operation.json": "16dd5e81051ccb27422dfc23a8723e5f67b0133062becde369a00204c4d093f8",
+    "throttle-4-readback.json": "07ceb1f2d1335cf7d4f1539ac03dac7d1e71094250600bd717d2e07ff7ea4e8a"
+  },
+  "prefix_sha256": "eff8a47c6621c3ce8db352010708d521f708cf56256db06500a543fc81066512",
+  "source_trace_sha256": "6c6fce4d6c6728f49bb79b64323fd74a969e63906e0a13af9376bc2d76f09ab7",
+  "source_files_sha256": {
+    "replay_residency.py": "343503740bc781a595d60b8d0cd437ecae7ed0292700c3b9500dd7f0df25a276",
+    "replay_prefix38.py": "173b8b99d5d99a9b3f47cb07d0b499b786735efa05a46a1295b88b8b1d223134",
+    "diagnose_render.py": "aea55f50a23f6e0654d9c3649c198282dc4b95ca3878527125c056caa7f43f45",
+    "residency_slot.py": "caaf6be66168e92ee440c0950ab6ee5fe268648b423a2e4028eb133d66071593"
+  },
+  "verifier_sha256": "2c8021d2c4794c7eb6f18b4dc088672c224074f9ab44892f2a662e0c2fc2d797",
+  "conclusion": "The original 38-step prefix did not reproduce the native rendering failure in either arm. This is not evidence that the root cause has been repaired.",
+  "limitations": [
+    "Sequential A/B, one replay per arm, with state-read hooks and resource sampling.",
+    "B is a freshly warmed idle model server with zero real predictions; previous multi-episode model input history, concurrent inference, timing and transient node load were not reconstructed.",
+    "Resource measurements are sampled, not a proof of unsampled instantaneous peaks.",
+    "Only diagnostic outputs and current formal route isolation were verified; no official result was reclassified."
+  ]
+}
