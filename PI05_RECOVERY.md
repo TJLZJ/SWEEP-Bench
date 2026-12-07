@@ -261,3 +261,23 @@ Completion writes a separate sidecar linking the strict formal aggregate to the
 capacity intervals. Success completion time is native simulation time. Measured
 wall latency and throughput must be reported separately with the applicable
 capacity, rather than treating the handoff as a protocol or model improvement.
+
+## First-episode DeviceLost without progress
+
+`recovery_initial_incident.py` handles the exact zero-complete-episode case: the
+frozen isolated runner writes `progress.json` only after its first successful
+worker exit, so a native failure during episode0 legitimately has no progress
+file. The new entry requires its absence, `failure.completed_episodes=0`,
+`requested_episodes=50`, the exact existing terminal DeviceLost stack, continuous
+action trace beginning at step1, matching seed/worker path, first-batch receipt,
+FAILED/1:0 accounting, and no complete cell/worker result. It never creates a
+progress file. Schema2 adjudications bind ten existing evidence files, exact
+absence path, both incident-entry identities, and byte-preserved stop/state.
+
+The wrapper validates schema1 records through the unchanged original validator
+and schema2 through its narrow validator, then delegates to the original node2
+placement dispatcher. No queued worker, plan, receipt, successful route,
+concurrency4, or two-new-attempt budget changes. A complete run additionally
+writes `initial-incident-completion.json` binding the strict final aggregate and
+all adjudications. The first supported live incident is194482_73, seed10000,
+step70 complete/71 DeviceLost on node3 GPU2ea2886e-efdd-a3d5-8070-40da4f2180f3.
