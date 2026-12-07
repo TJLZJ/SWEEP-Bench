@@ -1,0 +1,60 @@
+{
+  "diagnostic_only": true,
+  "job_id": "204434",
+  "arms": {
+    "A": {
+      "steps": 38,
+      "state_phases": 1848,
+      "nonfinite_records": 0,
+      "resource_samples": 12,
+      "gpu_query_unavailable": 0,
+      "gpu_peak_mib": 1918,
+      "host_memavailable_min_gib": 213.6764678955078,
+      "gpu_process_types": [
+        "C+G"
+      ],
+      "cgroup_v2_process_samples": 23,
+      "step38_render_returned": true
+    },
+    "B": {
+      "steps": 38,
+      "state_phases": 1848,
+      "nonfinite_records": 0,
+      "resource_samples": 74,
+      "gpu_query_unavailable": 0,
+      "gpu_peak_mib": 10533,
+      "host_memavailable_min_gib": 196.10325241088867,
+      "gpu_process_types": [
+        "C",
+        "C+G"
+      ],
+      "cgroup_v2_process_samples": 244,
+      "step38_render_returned": true
+    }
+  },
+  "time": 1796672618.9251275,
+  "files_sha256": {
+    "A/state-phases.jsonl": "9a45e4dbc65418947a08dbfb14a9db3cadd70e058be5fb433eeec76927ac4489",
+    "A/process-resources.jsonl": "e3f4902b7b8e397edc0bbd16e9f2d2ec508b39e0a01e7793c84aab225c3dae5d",
+    "A/initial-gate.json": "0156faed022ea6cc4dda1576c04521c8303bf5542db9ff58e8ee40e18a60264d",
+    "A/verification.json": "485c409fa0b0d4a45de12f9e99f5ee1f31b566aebddcb8751880a19454ae463f",
+    "A/exit.json": "5c24d49c1cde8884a23b4194db2d839d1d669ed837c4cfb09020e2659cf4af92",
+    "A/episodes/workers/episode_0000/trace.jsonl": "c24b8d692ee47219e7cdd06b2851e01305a1398807af9db8fa2942ef2073327c",
+    "A/episodes/workers/episode_0000/initial-states.jsonl": "d3dec81d4f0d3ce4c02e95e23436b114c4f25286fd19d101974e88924f49891d",
+    "B/state-phases.jsonl": "03ac5a255affc2565cd32eb4b8c93c250157df96deee1d87107838e244cb369d",
+    "B/process-resources.jsonl": "ac81a46954b422a05ae33478f2c1c75324bfaa73f02cf72ea797fe50e268df99",
+    "B/initial-gate.json": "303f36a98840c4950b363a653c6cd1c81df1e8abc27625691d3bbe73e322e944",
+    "B/verification.json": "dc6deba560d47dca8fd45d5474b1eaa2693324d70783d1453950145b5cf7dacf",
+    "B/exit.json": "e93f212d99f52b9f2d429250adb45146c636373404d2c4c313c5f42c3402a8c0",
+    "B/episodes/workers/episode_0000/trace.jsonl": "c24b8d692ee47219e7cdd06b2851e01305a1398807af9db8fa2942ef2073327c",
+    "B/episodes/workers/episode_0000/initial-states.jsonl": "d3dec81d4f0d3ce4c02e95e23436b114c4f25286fd19d101974e88924f49891d",
+    "identity.json": "729b15c11752b3089408437b77a3c969188af36596e14c7597ecb4d4f7e9d8aa",
+    "comparison.json": "909b71c606842ad847100444b61c636d5f3d1acaeafb1d28a0ae8095ef679a3d",
+    "B/server-before.json": "6c725e4c50c1f70e98d6dc3b36495a0128de1fe46c52109722be8019d37467fb",
+    "B/server-after.json": "e7d5b03ef9ecc1f7b00c60e79ce29d636318cf6b954adc2c60f0f20dcc5d4e1b"
+  },
+  "slurm": "204434|COMPLETED|0:0|00:03:16|node5|sweep-residency-diagnostic-8458d86c6144966c\n",
+  "squeue": "",
+  "capacity_status": "restored",
+  "interpretation": "Both exact-prefix arms passed on the same GPU. Idle warmed model residency did not reproduce this prefix hang. No repair or exclusion of timing/history/driver causes is established."
+}
