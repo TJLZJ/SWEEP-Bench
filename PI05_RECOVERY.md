@@ -281,3 +281,23 @@ concurrency4, or two-new-attempt budget changes. A complete run additionally
 writes `initial-incident-completion.json` binding the strict final aggregate and
 all adjudications. The first supported live incident is194482_73, seed10000,
 step70 complete/71 DeviceLost on node3 GPU2ea2886e-efdd-a3d5-8070-40da4f2180f3.
+
+## Second-attempt node4/5 placement
+
+`recovery_retry_placement.py` adds a separate `retry-placement-node45.json`
+sidecar, binding the independently adjudicated incidents42 and73 on the same
+node3 GPU UUID plus the original plan/node2 placement. Configuration must hold
+the observer lock and precede any batch2 intent or receipt. It does not update
+any extant RUNNING or PENDING job. At second-batch submission it verifies the
+`gpu` partition still consists exactly of node2–5, requests `--partition=gpu`
+and `--exclude=node2,node3`, and retains one GPU/job, concurrency4, no requeue,
+and the two-new-attempt budget. It never uses a multi-node required nodelist.
+
+The canonical batch2 intent/receipt truthfully add `partition=gpu`,
+`exclude_nodes=[node2,node3]`, `retry_placement_sha256`, and
+`retry_placement_entry_sha256`, while retaining the original baseline placement
+SHA. A lost receipt is never blindly resubmitted. The capacity8 prepared entry
+recognizes only this bound new receipt shape or the original node2 shape; all
+Reflex acceptance and explicit enable gates remain identical. Final acceptance
+also binds `retry-placement-completion.json`. This mitigates observed placement
+risk; it does not prove node4/5 immune to the native rendering failure.

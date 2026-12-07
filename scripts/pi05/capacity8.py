@@ -159,7 +159,15 @@ def receipts(plan_path):
         assert set(value['indices']).issubset(read(plan_path)['missing_indices'])
         if attempt == 2:
             assert value['placement_sha256'] == frozen.sha(plan_path.parent / 'placement-node2.json')
-            assert value['exclude_nodes'] == ['node2']
+            if 'retry_placement_sha256' in value:
+                import recovery_retry_placement as retry_placement
+                sidecar = plan_path.parent / 'retry-placement-node45.json'
+                retry_placement.validate(sidecar, plan_path)
+                assert value['retry_placement_sha256'] == frozen.sha(sidecar)
+                assert value['retry_placement_entry_sha256'] == retry_placement.identity()
+                assert value['exclude_nodes'] == ['node2', 'node3'] and value['partition'] == 'gpu'
+            else:
+                assert value['exclude_nodes'] == ['node2']
         result[value['job_id']] = {'attempt': attempt, 'path': str(path), 'sha256': frozen.sha(path), 'receipt': value}
     assert result
     return result
@@ -189,8 +197,9 @@ def array_snapshot(job, receipt, plan_path):
         assert all(x.get(k) == v for k, v in fixed.items())
         assert x['ArrayTaskThrottle'] in ('4', '8')
         expected_comment = 'sweep-recovery-plan-' + frozen.sha(plan_path)
-        if 'placement_sha256' in receipt:expected_comment += ';exclude=node2'
+        if 'placement_sha256' in receipt:expected_comment += ';exclude=' + ','.join(receipt['exclude_nodes'])
         assert x['Comment'] == expected_comment
+        if 'retry_placement_sha256' in receipt:assert x['Partition'] == receipt['partition'] == 'gpu'
     return {'raw': raw, 'rows': rows}
 
 

@@ -148,6 +148,22 @@ class CapacityTests(unittest.TestCase):
         with self.assertRaises(c.AwaitingReceipt):
             c.budget([['21_1','sweep-recovery-token-2','RUNNING','gres/gpu:1','node3']],{'20'},{'10'})
 
+    def test_second_receipt_new_placement_requires_bound_sidecar(self):
+        import recovery_retry_placement as retry
+        self.binding();old=self.root/'placement-node2.json';old.write_text('{}')
+        sidecar=self.root/'retry-placement-node45.json';sidecar.write_text('{}')
+        path=self.root/'batch-2';path.mkdir()
+        receipt={'job_id':'21','indices':[1],'plan_sha256':c.frozen.sha(self.plan),
+                 'placement_sha256':c.frozen.sha(old),'exclude_nodes':['node2','node3'],'partition':'gpu',
+                 'retry_placement_sha256':c.frozen.sha(sidecar),'retry_placement_entry_sha256':retry.identity()}
+        target=path/'receipt.json';target.write_text(json.dumps(receipt))
+        with mock.patch.object(retry,'validate') as validate:
+            self.assertEqual(set(c.receipts(self.plan)),{'20','21'})
+            validate.assert_called_once_with(sidecar,self.plan)
+            for key,value in [('retry_placement_sha256','wrong'),('retry_placement_entry_sha256','wrong'),('exclude_nodes',['node2'])]:
+                target.write_text(json.dumps({**receipt,key:value}))
+                with self.assertRaises(AssertionError):c.receipts(self.plan)
+
     def binding(self):
         path=self.root/'batch-1';path.mkdir();receipt={'job_id':'20','indices':[1,2],'plan_sha256':c.frozen.sha(self.plan)}
         p=path/'receipt.json';p.write_text(json.dumps(receipt))
