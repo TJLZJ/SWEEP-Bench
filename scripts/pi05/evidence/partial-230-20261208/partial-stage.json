@@ -1,0 +1,116 @@
+{
+  "schema": 1,
+  "status": "validated_partial",
+  "full_formal_complete": false,
+  "time": 1796706999.300136,
+  "cells": 230,
+  "episodes": 11500,
+  "complete_pooled_conditions": 74,
+  "partial_pooled_conditions": 4,
+  "missing_indices": [
+    32,
+    33,
+    73,
+    221
+  ],
+  "incomplete_conditions": [
+    {
+      "task": "ConveyorAxleSeat-v0",
+      "speed": 0.125,
+      "mode": "async",
+      "execute": 3,
+      "background_scope": "official_full_185",
+      "n": 100,
+      "successes": 29,
+      "success_rate": 0.29,
+      "wilson95": [
+        0.2101483574912227,
+        0.3853889117557111
+      ],
+      "successful_first_length_mean": 95.13793103448276,
+      "successful_first_seconds_mean": 4.756896551724138,
+      "successful_first_seconds_median": 4.75,
+      "successful_first_seconds_p90": 5.4799999999999995,
+      "failure_count": 71,
+      "failure_timeout_count": 0
+    },
+    {
+      "task": "ConveyorAxleSeat-v0",
+      "speed": 0.125,
+      "mode": "async",
+      "execute": 10,
+      "background_scope": "official_full_185",
+      "n": 100,
+      "successes": 7,
+      "success_rate": 0.07,
+      "wilson95": [
+        0.03431926106727268,
+        0.137495147390735
+      ],
+      "successful_first_length_mean": 100.57142857142857,
+      "successful_first_seconds_mean": 5.0285714285714285,
+      "successful_first_seconds_median": 5.15,
+      "successful_first_seconds_p90": 5.49,
+      "failure_count": 93,
+      "failure_timeout_count": 0
+    },
+    {
+      "task": "ConveyorAxleSeat-v0",
+      "speed": 0.2,
+      "mode": "sync",
+      "execute": 10,
+      "background_scope": "official_full_185",
+      "n": 100,
+      "successes": 36,
+      "success_rate": 0.36,
+      "wilson95": [
+        0.2727122040140433,
+        0.4576459754839126
+      ],
+      "successful_first_length_mean": 73.80555555555556,
+      "successful_first_seconds_mean": 3.6902777777777778,
+      "successful_first_seconds_median": 3.675,
+      "successful_first_seconds_p90": 3.8,
+      "failure_count": 64,
+      "failure_timeout_count": 1
+    },
+    {
+      "task": "ConveyorAxleSeat-v0",
+      "speed": 0.4,
+      "mode": "rtc",
+      "execute": 10,
+      "background_scope": "official_full_185",
+      "n": 100,
+      "successes": 1,
+      "success_rate": 0.01,
+      "wilson95": [
+        0.0017674320641406505,
+        0.054486196178705315
+      ],
+      "successful_first_length_mean": 59,
+      "successful_first_seconds_mean": 2.95,
+      "successful_first_seconds_median": 2.95,
+      "successful_first_seconds_p90": 2.95,
+      "failure_count": 99,
+      "failure_timeout_count": 2
+    }
+  ],
+  "protocol_id": "38b1dfb04ce9b5ca9257c9b2bcb7ee520509d38350d85bcfbfdd56873d004c2b",
+  "checkpoint_id": "b0cd6733571218855cd26eb16ab05668db670a17cc9a6816d7159f0ae2507c88",
+  "source_sha256": {
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/plan.json": "8458d86c6144966cfbeb59a0130f0be9f80605ad4d705f708f16091ad862204f",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/state.json": "be7f5f35ff11722352f62312fed6debb474b884d82c6a8b2444f412cb69e3a58",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/batch1-terminal-audit.json": "3e083e6faf453473e7a7eb278134aa0bf6edfe7ab9223b9f964e313393ddd602",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/batch2-terminal-results-audit.json": "314e84bbb833ca41e38637744d3aa0155a62c7ab50178e46d78af0bdde6dbffd",
+    "/shared/home/jianzhongchen/Projects/SWEEP-Bench/.tmp/recovery-debug/save_partial_stage.py": "1e696cea274e687e8865060da7d090de46feed6b3a9ad5ffdfd316dbb479b8f5",
+    "/shared/home/jianzhongchen/Projects/SWEEP-Bench/scripts/pi05/summarize.py": "b4a6d48600ecc5727aa0a2a1d7b41519339049138f9b5fef9fa97debbc4e19af"
+  },
+  "files_sha256": {
+    "routes.json": "640db077b99faf6790f8ed158d8e1dd75bbb667b39468753631e5a8c18325f50",
+    "summary.json": "60144e54b251ce9e8de270d0e2c359172227d06992d50c0d720ae5b72ae79157",
+    "cells.csv": "b936166a6595bf6fcb845f837c46aa238cd19efb2abef444f22b6deacca13707",
+    "pooled-conditions.csv": "26ae42d9bb76c3f6f6b1f31add6f43748598027e405dc4e4460e12d9b6e44f60"
+  },
+  "validation_scope": "210 previously accepted immutable routes plus 20 complete validate_cell outputs. All available initial/RGB pairs compared by frozen aggregator; six-way full matrix not complete. No failed partial episodes or diagnostic episodes included. Formal state and complete.json unchanged.",
+  "time_metric": "Native simulation first success length divided by 20 Hz, successes only; wall throughput differs across capacity periods."
+}

@@ -1,0 +1,9 @@
+{
+  "pairs": 28300,
+  "views": 56600,
+  "maximum_rgb_abs": 0,
+  "maximum_rgb_mean_abs": 0.0,
+  "maximum_changed_fraction": 0.0,
+  "full_six_condition_episode_groups": 1800,
+  "partial_episode_groups": 150
+}

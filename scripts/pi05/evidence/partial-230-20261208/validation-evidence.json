@@ -1,0 +1,345 @@
+{
+  "schema": 1,
+  "status": "validated_partial_not_full_formal_acceptance",
+  "cells": 230,
+  "episodes": 11500,
+  "missing_indices": [
+    32,
+    33,
+    73,
+    221
+  ],
+  "original15_unchanged": true,
+  "original15": {
+    "0": {
+      "job_id": "169457",
+      "index": 0,
+      "result": "/shared/public/jianzhongchen/SWEEP-Bench/pi05/evaluations/169457_0-sync-e3-s10000-v0.1/episodes/results.json",
+      "episodes": 50,
+      "artifact_count": 154,
+      "results_sha256": "d12f55c49eac119cee8a759f99358486c02392c8d1ef2cbb58205db44150cdfc",
+      "artifact_inventory_sha256": "a94011e49a6824cec79737a86fd45b897d216af2a4bb3be6619387d220b6039e"
+    },
+    "2": {
+      "job_id": "169476",
+      "index": 2,
+      "result": "/shared/public/jianzhongchen/SWEEP-Bench/pi05/evaluations/169476_2-async-e3-s10000-v0.1/episodes/results.json",
+      "episodes": 50,
+      "artifact_count": 154,
+      "results_sha256": "4647ab1b4c4b64bfbadc225da77334e31e5dc9a742ca8245dec24b1aac280994",
+      "artifact_inventory_sha256": "7ccc0b07e1eab2f698de3e48aa50c8bec9077b563e6e5879bcd0bef57e6dce9f"
+    },
+    "3": {
+      "job_id": "169476",
+      "index": 3,
+      "result": "/shared/public/jianzhongchen/SWEEP-Bench/pi05/evaluations/169476_3-async-e10-s10000-v0.1/episodes/results.json",
+      "episodes": 50,
+      "artifact_count": 154,
+      "results_sha256": "d76303850b8e341038cf52d7796f5b4cd44f08ca2a3b28169c8ca1fb04ac390c",
+      "artifact_inventory_sha256": "1351ccc3d540db86671127a1f4167df2f0977d0525e982793c1a5ce8f24a76d0"
+    },
+    "4": {
+      "job_id": "169476",
+      "index": 4,
+      "result": "/shared/public/jianzhongchen/SWEEP-Bench/pi05/evaluations/169476_4-rtc-e3-s10000-v0.1/episodes/results.json",
+      "episodes": 50,
+      "artifact_count": 154,
+      "results_sha256": "92ed5ea63987d9de03b8a97d941129a72595e88672ff18867320a1334de812cd",
+      "artifact_inventory_sha256": "c33147811fcf46ae7ae4d643ebef74ca746841486387cc6a2f2ee8e760b9f0d1"
+    },
+    "6": {
+      "job_id": "169476",
+      "index": 6,
+      "result": "/shared/public/jianzhongchen/SWEEP-Bench/pi05/evaluations/169476_6-sync-e3-s20000-v0.1/episodes/results.json",
+      "episodes": 50,
+      "artifact_count": 154,
+      "results_sha256": "8cbfdd49c109666c5922d6012f6019d59a55e14494d639189b53aa7fa755d807",
+      "artifact_inventory_sha256": "6cad067d0d15b85d209b6480aa452e7b77fc9945fdda37a17ae75f9ba5ddb27f"
+    },
+    "7": {
+      "job_id": "169476",
+      "index": 7,
+      "result": "/shared/public/jianzhongchen/SWEEP-Bench/pi05/evaluations/169476_7-sync-e10-s20000-v0.1/episodes/results.json",
+      "episodes": 50,
+      "artifact_count": 154,
+      "results_sha256": "3efaf865ddcda0f0853a2c1cb9c1306f2c5e072c898da300beba9bc29127262c",
+      "artifact_inventory_sha256": "8d383c9d502a9f6ed7d2a5a72e3841b2770412c9b3da2f6b6a623d034758a4c9"
+    },
+    "8": {
+      "job_id": "169476",
+      "index": 8,
+      "result": "/shared/public/jianzhongchen/SWEEP-Bench/pi05/evaluations/169476_8-async-e3-s20000-v0.1/episodes/results.json",
+      "episodes": 50,
+      "artifact_count": 154,
+      "results_sha256": "62091b5160cf0c566c3192edf6ca48f94dbfc1fa778e14848e92c5435e4f3621",
+      "artifact_inventory_sha256": "886926b82c9d63926d17ec3091a7038dd881366a3b73a7c642e0a8d56e2fe130"
+    },
+    "9": {
+      "job_id": "169476",
+      "index": 9,
+      "result": "/shared/public/jianzhongchen/SWEEP-Bench/pi05/evaluations/169476_9-async-e10-s20000-v0.1/episodes/results.json",
+      "episodes": 50,
+      "artifact_count": 154,
+      "results_sha256": "92993b2b6acd6caa1945091a62b5ce28b78e6100d329404fc2b45955b8e257f9",
+      "artifact_inventory_sha256": "668a24a6f6578587dfd8ab3e6ee710fc6c3c6a2765d73dbba39422b76ebcf3ba"
+    },
+    "10": {
+      "job_id": "169476",
+      "index": 10,
+      "result": "/shared/public/jianzhongchen/SWEEP-Bench/pi05/evaluations/169476_10-rtc-e3-s20000-v0.1/episodes/results.json",
+      "episodes": 50,
+      "artifact_count": 154,
+      "results_sha256": "4209bf40b49cdec144a0837066537d62a24fafd1ff051b684a50aa9d604d37df",
+      "artifact_inventory_sha256": "3dd735d4f7b228e4a46a6ca82110a8ade7ae01ba092a287b5f58fc639ce53870"
+    },
+    "11": {
+      "job_id": "169476",
+      "index": 11,
+      "result": "/shared/public/jianzhongchen/SWEEP-Bench/pi05/evaluations/169476_11-rtc-e10-s20000-v0.1/episodes/results.json",
+      "episodes": 50,
+      "artifact_count": 154,
+      "results_sha256": "ff883091932b572e619346615bf719d4a41a13a2cec61cedd0f63126c466cce7",
+      "artifact_inventory_sha256": "4a0d32284e4b87354c408cd69ece0ca2f97ebc56825cec5c55b1b914e87a53c3"
+    },
+    "12": {
+      "job_id": "169476",
+      "index": 12,
+      "result": "/shared/public/jianzhongchen/SWEEP-Bench/pi05/evaluations/169476_12-sync-e3-s30000-v0.1/episodes/results.json",
+      "episodes": 50,
+      "artifact_count": 154,
+      "results_sha256": "a7d3c2e3ecc9b9d68ae5cc60c90beffeb4c3951d08c0d80afe09bea5a7be76ec",
+      "artifact_inventory_sha256": "adad1ca68a1fb3a0fc4d6c22e4a66deb90ca0a988ac714eff350868af00f8837"
+    },
+    "13": {
+      "job_id": "169476",
+      "index": 13,
+      "result": "/shared/public/jianzhongchen/SWEEP-Bench/pi05/evaluations/169476_13-sync-e10-s30000-v0.1/episodes/results.json",
+      "episodes": 50,
+      "artifact_count": 154,
+      "results_sha256": "1df56ebb766b0aef504553740e91b85fda462c4e1cff307b485289b2b4167d30",
+      "artifact_inventory_sha256": "b248acdbbd4a04082e135efa7933b7147086f3dc333e620c8353cdf0a3d50986"
+    },
+    "15": {
+      "job_id": "169476",
+      "index": 15,
+      "result": "/shared/public/jianzhongchen/SWEEP-Bench/pi05/evaluations/169476_15-async-e10-s30000-v0.1/episodes/results.json",
+      "episodes": 50,
+      "artifact_count": 154,
+      "results_sha256": "75092e76f1b5806229b81551f137e6b1847286b1f304fd7b7287f69b5ed6f290",
+      "artifact_inventory_sha256": "1c251989a8f373b31f18c6d38eb0c9f82d77c221b74ef7a22210a30f62c0a4c1"
+    },
+    "16": {
+      "job_id": "169476",
+      "index": 16,
+      "result": "/shared/public/jianzhongchen/SWEEP-Bench/pi05/evaluations/169476_16-rtc-e3-s30000-v0.1/episodes/results.json",
+      "episodes": 50,
+      "artifact_count": 154,
+      "results_sha256": "c1c7826025df8f2ac0ce87794c10777d554e59e3f28a2950bf282f9b5cec694a",
+      "artifact_inventory_sha256": "4e45316954a3be436499a19a17f6f349666f3586e0461eac597c919cdee2ff74"
+    },
+    "17": {
+      "job_id": "169476",
+      "index": 17,
+      "result": "/shared/public/jianzhongchen/SWEEP-Bench/pi05/evaluations/169476_17-rtc-e10-s30000-v0.1/episodes/results.json",
+      "episodes": 50,
+      "artifact_count": 154,
+      "results_sha256": "ba2b0f6650ab341ccd901df9b39260a60cb16c32043a46bbf78b77091130d147",
+      "artifact_inventory_sha256": "de81ae53a2e9b64027180e02b9af580a9b82e1f941a6a4efe78a0295a1d630e1"
+    }
+  },
+  "new20_validate_cell_passed": true,
+  "new20": {
+    "21": {
+      "job_id": "211976",
+      "index": 21,
+      "result": "/shared/public/jianzhongchen/SWEEP-Bench/pi05/evaluations/211976_21-async-e10-s10000-v0.125/episodes/results.json",
+      "episodes": 50,
+      "artifact_count": 154,
+      "results_sha256": "3568cbb230bdf139e9b33eaeb604445e201000619118a567b3b2ca428dac8282",
+      "artifact_inventory_sha256": "a7cd05b5353358ebb66f0ff10028b771f1bf92d8447333d587c28d46096efa20"
+    },
+    "42": {
+      "job_id": "211976",
+      "index": 42,
+      "result": "/shared/public/jianzhongchen/SWEEP-Bench/pi05/evaluations/211976_42-sync-e3-s20000-v0.15/episodes/results.json",
+      "episodes": 50,
+      "artifact_count": 154,
+      "results_sha256": "21e8b54dcad191c42f562202a28988399c2230ff7fa7d915bafb62d6b7a1bb45",
+      "artifact_inventory_sha256": "88d08c59e007671e9bb74a1a6f6da8b74154992e044c4021f942329c829b647c"
+    },
+    "77": {
+      "job_id": "211976",
+      "index": 77,
+      "result": "/shared/public/jianzhongchen/SWEEP-Bench/pi05/evaluations/211976_77-rtc-e10-s10000-v0.2/episodes/results.json",
+      "episodes": 50,
+      "artifact_count": 154,
+      "results_sha256": "f3719736a569aa4774706a80d2c87d2dd1fc1491cd8010c1e727aa86fec787b7",
+      "artifact_inventory_sha256": "944fc811ae9bba9d8bd833f19a7ce67e800a45eb4f777e0c89d8557167180307"
+    },
+    "79": {
+      "job_id": "211976",
+      "index": 79,
+      "result": "/shared/public/jianzhongchen/SWEEP-Bench/pi05/evaluations/211976_79-sync-e10-s20000-v0.2/episodes/results.json",
+      "episodes": 50,
+      "artifact_count": 154,
+      "results_sha256": "dd21235e86a28e4cec27a08bfca00182dca5e50550e65267c14ff749a00b121c",
+      "artifact_inventory_sha256": "ca90fea4f921e669c2c6df1ff9e7db94a48ced6c44ba69e284f8ca58fe0bcf73"
+    },
+    "84": {
+      "job_id": "211976",
+      "index": 84,
+      "result": "/shared/public/jianzhongchen/SWEEP-Bench/pi05/evaluations/211976_84-sync-e3-s30000-v0.2/episodes/results.json",
+      "episodes": 50,
+      "artifact_count": 154,
+      "results_sha256": "aba37a8031fd1d3e361387283e10c66a9ab17f7a09a951736b030224277b803a",
+      "artifact_inventory_sha256": "d53292a28fa10da21c31110887db5d5988daf244ea4a686f12c2b13e120d622b"
+    },
+    "89": {
+      "job_id": "211976",
+      "index": 89,
+      "result": "/shared/public/jianzhongchen/SWEEP-Bench/pi05/evaluations/211976_89-rtc-e10-s30000-v0.2/episodes/results.json",
+      "episodes": 50,
+      "artifact_count": 154,
+      "results_sha256": "ee65e651d08271ea00f06270aa55aa41d6ce838257e789ff3d360e8a9498bf45",
+      "artifact_inventory_sha256": "935c30aba7fedbf7ac773602c6a4bf6a8371e38a68be940ea8e316cfc6a9b2d1"
+    },
+    "107": {
+      "job_id": "211976",
+      "index": 107,
+      "result": "/shared/public/jianzhongchen/SWEEP-Bench/pi05/evaluations/211976_107-rtc-e10-s30000-v0.225/episodes/results.json",
+      "episodes": 50,
+      "artifact_count": 154,
+      "results_sha256": "200d6f7bb6f420023f38795bd07612e1373b706affb556af3ed1e1e33b4369c9",
+      "artifact_inventory_sha256": "ac6bc7d5233b17a66f6fa3fa98e70c16b162894489d97189d345310a73bfe7d3"
+    },
+    "109": {
+      "job_id": "211976",
+      "index": 109,
+      "result": "/shared/public/jianzhongchen/SWEEP-Bench/pi05/evaluations/211976_109-sync-e10-s10000-v0.25/episodes/results.json",
+      "episodes": 50,
+      "artifact_count": 154,
+      "results_sha256": "3ac7fbc51914b277f8226d5ba3a3a653f36d362ece29ebdec1e0ab4dd0c148c0",
+      "artifact_inventory_sha256": "191c0a73cc5ccbc336d0fd55aac9c589fb370908c56b673f993cc6034965d2fb"
+    },
+    "135": {
+      "job_id": "211976",
+      "index": 135,
+      "result": "/shared/public/jianzhongchen/SWEEP-Bench/pi05/evaluations/211976_135-async-e10-s20000-v0.275/episodes/results.json",
+      "episodes": 50,
+      "artifact_count": 154,
+      "results_sha256": "8de4ce80dd386dc37eedbee45565dcafa7595a2e8e01a3fe4263fbcee96c3741",
+      "artifact_inventory_sha256": "051641ead825ee049cd167df586bdb30cccacd8182fc1c70bb5a80d46c8a97f7"
+    },
+    "142": {
+      "job_id": "211976",
+      "index": 142,
+      "result": "/shared/public/jianzhongchen/SWEEP-Bench/pi05/evaluations/211976_142-rtc-e3-s30000-v0.275/episodes/results.json",
+      "episodes": 50,
+      "artifact_count": 154,
+      "results_sha256": "471a93b8ef846140e637208709567538645373f63f901ed7e41379a6118023ab",
+      "artifact_inventory_sha256": "2daefee3dc9c89db0656783fb1406e6ee0e0b5f481071b99308042d90fe2b5d7"
+    },
+    "144": {
+      "job_id": "211976",
+      "index": 144,
+      "result": "/shared/public/jianzhongchen/SWEEP-Bench/pi05/evaluations/211976_144-sync-e3-s10000-v0.3/episodes/results.json",
+      "episodes": 50,
+      "artifact_count": 154,
+      "results_sha256": "321cdd71328ec78e66b536ac555036247f08a69d1757963584db12b690bf012a",
+      "artifact_inventory_sha256": "a014014914dd7ce81a6627b70c63cfff749a4b0b816ece9293bc69cadf02665d"
+    },
+    "148": {
+      "job_id": "211976",
+      "index": 148,
+      "result": "/shared/public/jianzhongchen/SWEEP-Bench/pi05/evaluations/211976_148-rtc-e3-s10000-v0.3/episodes/results.json",
+      "episodes": 50,
+      "artifact_count": 154,
+      "results_sha256": "54aa7cfcb1fff787a865e4ce7cd9a54d4e363adb77e3807d7b7e452b7b160cac",
+      "artifact_inventory_sha256": "0884ef792206407617b1cfcbd3341351f470a28651131b969014f9d0e9a8067a"
+    },
+    "161": {
+      "job_id": "211976",
+      "index": 161,
+      "result": "/shared/public/jianzhongchen/SWEEP-Bench/pi05/evaluations/211976_161-rtc-e10-s30000-v0.3/episodes/results.json",
+      "episodes": 50,
+      "artifact_count": 154,
+      "results_sha256": "2390b7af9b1e12cd71258a5dc6869362ac02efee409c051cf5746d33877ceb43",
+      "artifact_inventory_sha256": "766ed97fb34e3c2128c7f9cc3519ed836c978baa22fcb0b62cda693e3e7d6516"
+    },
+    "171": {
+      "job_id": "211976",
+      "index": 171,
+      "result": "/shared/public/jianzhongchen/SWEEP-Bench/pi05/evaluations/211976_171-async-e10-s20000-v0.325/episodes/results.json",
+      "episodes": 50,
+      "artifact_count": 154,
+      "results_sha256": "754d4e296630f6e43596e66f81daaa9d038b8e38e8c9fa7d73e1914ce54bce56",
+      "artifact_inventory_sha256": "683e6ce184ec97e70358da02cb1204a8ac5d9434b3a804776838bfdece67cb2a"
+    },
+    "184": {
+      "job_id": "211976",
+      "index": 184,
+      "result": "/shared/public/jianzhongchen/SWEEP-Bench/pi05/evaluations/211976_184-rtc-e3-s10000-v0.35/episodes/results.json",
+      "episodes": 50,
+      "artifact_count": 154,
+      "results_sha256": "1d67a6f3ea3b2ff4e1bf10652a26a212b70b9afbac70279a25b3ee7e1b7d66fa",
+      "artifact_inventory_sha256": "fe775e06768763a258a8d9b8e119fdbc735e10a2bcfe84012ab35f98d7e1c11a"
+    },
+    "189": {
+      "job_id": "211976",
+      "index": 189,
+      "result": "/shared/public/jianzhongchen/SWEEP-Bench/pi05/evaluations/211976_189-async-e10-s20000-v0.35/episodes/results.json",
+      "episodes": 50,
+      "artifact_count": 154,
+      "results_sha256": "98c6b778d958a0fdb02da5e4a80613c2acde9e74dd775a0c218cb9661a5913cd",
+      "artifact_inventory_sha256": "fdc86a6effa7d77496062568f12ce88357a0b82f12d667a46f997f1d269f3581"
+    },
+    "192": {
+      "job_id": "211976",
+      "index": 192,
+      "result": "/shared/public/jianzhongchen/SWEEP-Bench/pi05/evaluations/211976_192-sync-e3-s30000-v0.35/episodes/results.json",
+      "episodes": 50,
+      "artifact_count": 154,
+      "results_sha256": "3eb9cf08cffb86b2c321d78eb7f1dac648753c3a7310dce63ab4135d21bddef5",
+      "artifact_inventory_sha256": "9d386cf18df98c1084ad05e921940a4e77c6ce95a71d146d2eac01a8772ffa03"
+    },
+    "206": {
+      "job_id": "211976",
+      "index": 206,
+      "result": "/shared/public/jianzhongchen/SWEEP-Bench/pi05/evaluations/211976_206-async-e3-s20000-v0.375/episodes/results.json",
+      "episodes": 50,
+      "artifact_count": 154,
+      "results_sha256": "095456e89225441dcea6e554461b94c0402b7b747b72225c7b56c7322d15467f",
+      "artifact_inventory_sha256": "f4a99fccf4da212943cba801bf12953f6e6329747b0b9910dca29b17fe802703"
+    },
+    "213": {
+      "job_id": "211976",
+      "index": 213,
+      "result": "/shared/public/jianzhongchen/SWEEP-Bench/pi05/evaluations/211976_213-async-e10-s30000-v0.375/episodes/results.json",
+      "episodes": 50,
+      "artifact_count": 154,
+      "results_sha256": "90430b0ce8596bc90458c38e3f5778e4212e5e64e920640dd7a0a6f3d4758cdd",
+      "artifact_inventory_sha256": "c131a7147fa7f32efc9a22f4b6f7ade385617ab82a078289c76ce02f196404b9"
+    },
+    "217": {
+      "job_id": "211976",
+      "index": 217,
+      "result": "/shared/public/jianzhongchen/SWEEP-Bench/pi05/evaluations/211976_217-sync-e10-s10000-v0.4/episodes/results.json",
+      "episodes": 50,
+      "artifact_count": 154,
+      "results_sha256": "bad85b1f32978944816c1933bbae95bea2e97af33986efb418ce4b8038c6af8e",
+      "artifact_inventory_sha256": "35bfa091e6410ab14341eaff1c68b5ac94ae1939978b85485dae4b39794ac0b6"
+    }
+  },
+  "source_sha256": {
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/plan.json": "8458d86c6144966cfbeb59a0130f0be9f80605ad4d705f708f16091ad862204f",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/state.json": "be7f5f35ff11722352f62312fed6debb474b884d82c6a8b2444f412cb69e3a58",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/batch1-terminal-audit.json": "3e083e6faf453473e7a7eb278134aa0bf6edfe7ab9223b9f964e313393ddd602",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/batch2-terminal-results-audit.json": "314e84bbb833ca41e38637744d3aa0155a62c7ab50178e46d78af0bdde6dbffd",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/partial-230-v1/routes.json": "640db077b99faf6790f8ed158d8e1dd75bbb667b39468753631e5a8c18325f50",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/partial-230-v1/summary.json": "60144e54b251ce9e8de270d0e2c359172227d06992d50c0d720ae5b72ae79157",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/partial-230-v1/partial-stage.json": "728e0c6a3e7b74ed37a9a05c334fd03e699bd7669053dcd7a73df59c493a5e3d",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/partial-230-v1/pairing-readback.json": "4b1553b3c7e951506c90c720f847d30fa32998b42f247bcb6064489a8d257a93"
+  },
+  "validation": "Original15 full artifact hash check in batch1-terminal-audit; new20 complete validate_cell with each episode video frames/20Hz, 154 artifacts/cell, task/checkpoint/protocol/seed and trace/initial validity. Remaining accepted routes bound to original formal210 state. Independent reviewer stage230 audit is not asserted by this file.",
+  "formal_state": "needs_attention,210 routes; no formal complete.json; failed partials and diagnostics excluded"
+}
