@@ -1,0 +1,60 @@
+{
+  "absent_paths": [
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/pilot/claims",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/pilot/attempts",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/pilot/evaluations",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/launcher-v1/pilot/workers"
+  ],
+  "accounting": {
+    "raw": "212583_0|FAILED|1:0\n212583_1|FAILED|1:0\n212583_2|FAILED|1:0\n212583_3|FAILED|1:0\n212583_4|FAILED|1:0\n212583_5|FAILED|1:0\n",
+    "rows": {
+      "212583_0": {
+        "exit": "1:0",
+        "state": "FAILED"
+      },
+      "212583_1": {
+        "exit": "1:0",
+        "state": "FAILED"
+      },
+      "212583_2": {
+        "exit": "1:0",
+        "state": "FAILED"
+      },
+      "212583_3": {
+        "exit": "1:0",
+        "state": "FAILED"
+      },
+      "212583_4": {
+        "exit": "1:0",
+        "state": "FAILED"
+      },
+      "212583_5": {
+        "exit": "1:0",
+        "state": "FAILED"
+      }
+    }
+  },
+  "independent_review_sha256": "bbd30cbe73a30bd96b9bc00f72b03b611571a34a6db3a6a960d1c5382d681f34",
+  "old_receipt_sha256": "ee9d9a59fad5a96f1121daf8bf1018e1d425db9078e75b936fd8fd7aae9f5de4",
+  "queue": {
+    "raw": "212521|212521|RUNNING\n212276|212276|RUNNING\n",
+    "scope_active": [],
+    "unrelated_jobs_untouched": true
+  },
+  "replacement": {
+    "additional_startup_submissions_per_cell": 1,
+    "automatic_retry": false,
+    "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "job_id": "212583",
+    "max_effective_core_claims_per_cell": 1,
+    "max_total_pilot_slurm_submissions_per_cell": 2,
+    "zero_evaluation_startup_replacement": true
+  }
+}

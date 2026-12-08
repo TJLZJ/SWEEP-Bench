@@ -1,0 +1,325 @@
+{
+  "files": {
+    "contracts/formal.json": {
+      "bytes": 82165,
+      "remote": "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/contracts/formal.json",
+      "sha256": "3421e91459a5f01c3752fd3c11dbd6abce33e5bda4a757c018b84314d3f0c45a"
+    },
+    "contracts/pilot.json": {
+      "bytes": 78184,
+      "remote": "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/contracts/pilot.json",
+      "sha256": "83e5fe9759113ac505c2347ea2ff6da75f4a1f7c5079cb3d76d0d0f4b702f43b"
+    },
+    "launcher-v1/pilot/authorization.json": {
+      "bytes": 820,
+      "remote": "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/launcher-v1/pilot/authorization.json",
+      "sha256": "e92281a89230390797006266730e2318901d4fd443f517876ec39ed2aeda3e97"
+    },
+    "launcher-v1/pilot/intent.json": {
+      "bytes": 59868,
+      "remote": "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/launcher-v1/pilot/intent.json",
+      "sha256": "cfb672fd0da0b4999991efb902bbae9ef822804c027f9bcef5c53638ae976885"
+    },
+    "launcher-v1/pilot/observer.log": {
+      "bytes": 1566,
+      "remote": "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/launcher-v1/pilot/observer.log",
+      "sha256": "9f44fc3fe4a205b7f59e1862e2ae2e6ee3eedb9a27dd21ad4e22710514755808"
+    },
+    "launcher-v1/pilot/receipt.json": {
+      "bytes": 580,
+      "remote": "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/launcher-v1/pilot/receipt.json",
+      "sha256": "ee9d9a59fad5a96f1121daf8bf1018e1d425db9078e75b936fd8fd7aae9f5de4"
+    },
+    "launcher-v1/pilot/response.json": {
+      "bytes": 61,
+      "remote": "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/launcher-v1/pilot/response.json",
+      "sha256": "215780425af16f3297e43e75a4648296d2d41f1860b6abbcbd535d1751a8e21b"
+    },
+    "launcher-v1/pilot/slurm-212583_0.log": {
+      "bytes": 1131,
+      "remote": "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/launcher-v1/pilot/slurm-212583_0.log",
+      "sha256": "b23ccfbe70bda49a1263dc1e05ed2599be9e8218ba462bccb1ba414a27b9c6fe"
+    },
+    "launcher-v1/pilot/slurm-212583_1.log": {
+      "bytes": 1131,
+      "remote": "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/launcher-v1/pilot/slurm-212583_1.log",
+      "sha256": "b23ccfbe70bda49a1263dc1e05ed2599be9e8218ba462bccb1ba414a27b9c6fe"
+    },
+    "launcher-v1/pilot/slurm-212583_2.log": {
+      "bytes": 1131,
+      "remote": "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/launcher-v1/pilot/slurm-212583_2.log",
+      "sha256": "b23ccfbe70bda49a1263dc1e05ed2599be9e8218ba462bccb1ba414a27b9c6fe"
+    },
+    "launcher-v1/pilot/slurm-212583_3.log": {
+      "bytes": 1131,
+      "remote": "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/launcher-v1/pilot/slurm-212583_3.log",
+      "sha256": "b23ccfbe70bda49a1263dc1e05ed2599be9e8218ba462bccb1ba414a27b9c6fe"
+    },
+    "launcher-v1/pilot/slurm-212583_4.log": {
+      "bytes": 1131,
+      "remote": "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/launcher-v1/pilot/slurm-212583_4.log",
+      "sha256": "b23ccfbe70bda49a1263dc1e05ed2599be9e8218ba462bccb1ba414a27b9c6fe"
+    },
+    "launcher-v1/pilot/slurm-212583_5.log": {
+      "bytes": 1131,
+      "remote": "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/launcher-v1/pilot/slurm-212583_5.log",
+      "sha256": "b23ccfbe70bda49a1263dc1e05ed2599be9e8218ba462bccb1ba414a27b9c6fe"
+    },
+    "launcher-v1/pilot/state.json": {
+      "bytes": 147,
+      "remote": "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/launcher-v1/pilot/state.json",
+      "sha256": "320035b25812a86b10c381d80ce18c42a46ef978d129e106da6e69eb194f3fee"
+    },
+    "launcher-v1/pilot/zero-start-independent-review.json": {
+      "bytes": 10677,
+      "remote": "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/launcher-v1/pilot/zero-start-independent-review.json",
+      "sha256": "bbd30cbe73a30bd96b9bc00f72b03b611571a34a6db3a6a960d1c5382d681f34"
+    },
+    "launcher-v1/preparation-gate.json": {
+      "bytes": 54722,
+      "remote": "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/launcher-v1/preparation-gate.json",
+      "sha256": "9e08b7d506e82c3b4a8f4c8bc1da72adc6ba0036f4fccba71673fa5fec4d75b3"
+    },
+    "launcher-v1/profile.json": {
+      "bytes": 122569,
+      "remote": "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/launcher-v1/profile.json",
+      "sha256": "48335f977760e8913a55242e70ef0d084e667c4d2f3436be11eca19412fd37d8"
+    },
+    "launcher-v1/review.json": {
+      "bytes": 71368,
+      "remote": "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/launcher-v1/review.json",
+      "sha256": "bc8fb0ab0f1b41e66309cc9ca2370a201de2830b448041979ff1179ca6a5e52c"
+    },
+    "launcher-v2/formal/authorization.json": {
+      "bytes": 1059,
+      "remote": "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/launcher-v2/formal/authorization.json",
+      "sha256": "39045b2ca6dfd6d8807982b2bfe2b6b115b9ceca4ebe1d7713d60a5514433624"
+    },
+    "launcher-v2/formal/intent.json": {
+      "bytes": 60514,
+      "remote": "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/launcher-v2/formal/intent.json",
+      "sha256": "b063cfad3f20a5a62f5b513bfbd32c6ba14977eb564071f10708d9e95cbf3a59"
+    },
+    "launcher-v2/formal/receipt.json": {
+      "bytes": 673,
+      "remote": "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/launcher-v2/formal/receipt.json",
+      "sha256": "b231cf068746b31b954d52f107c99761dc402c8eb6c1152700d9166a9404849f"
+    },
+    "launcher-v2/formal/resource-readback.json": {
+      "bytes": 21418,
+      "remote": "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/launcher-v2/formal/resource-readback.json",
+      "sha256": "ed60be3ca23dc95a05395cad37b33646cc3086c831e105614c8a468e812d1b9d"
+    },
+    "launcher-v2/formal/response.json": {
+      "bytes": 61,
+      "remote": "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/launcher-v2/formal/response.json",
+      "sha256": "7a78a1979aaf85141ae12ff9f118e6b15d645f2509bba5d2764c4d652ef687b8"
+    },
+    "launcher-v2/pilot/authorization.json": {
+      "bytes": 1017,
+      "remote": "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/launcher-v2/pilot/authorization.json",
+      "sha256": "a7f310ec5273f30d937abcb805ec05ab12ce061e10c34b5b75238c47b5957f18"
+    },
+    "launcher-v2/pilot/complete.json": {
+      "bytes": 1717,
+      "remote": "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/launcher-v2/pilot/complete.json",
+      "sha256": "6313774590ac9faaa7085b8bb6e8ea476f6560a927d56b2c63ef8807100b9adb"
+    },
+    "launcher-v2/pilot/intent.json": {
+      "bytes": 60487,
+      "remote": "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/launcher-v2/pilot/intent.json",
+      "sha256": "57292671f9b656b9ecc671fcc055dd456a27745ffddfb55f7f85b0fcb2603b66"
+    },
+    "launcher-v2/pilot/observer.log": {
+      "bytes": 75,
+      "remote": "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/launcher-v2/pilot/observer.log",
+      "sha256": "b18a7a017c0b322829f9262d01549d8f358718315c39f191058cbc6a45e11f73"
+    },
+    "launcher-v2/pilot/receipt.json": {
+      "bytes": 580,
+      "remote": "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/launcher-v2/pilot/receipt.json",
+      "sha256": "6809b1f6ea2e968ee144673c3e9b15bae16981d4de45fae68d713618c7d379df"
+    },
+    "launcher-v2/pilot/resource-readback.json": {
+      "bytes": 20157,
+      "remote": "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/launcher-v2/pilot/resource-readback.json",
+      "sha256": "3f03c92c908e0a3a6a37cd98f7cf6b813a21ac1a88a3662f0b96c1628033fe1b"
+    },
+    "launcher-v2/pilot/response.json": {
+      "bytes": 61,
+      "remote": "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/launcher-v2/pilot/response.json",
+      "sha256": "2e679d5636698fff3aeebd797ed826ae695190915c6bb349222bbc745a0f33b2"
+    },
+    "launcher-v2/pilot/slurm-213536_0.log": {
+      "bytes": 384,
+      "remote": "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/launcher-v2/pilot/slurm-213536_0.log",
+      "sha256": "bd25ac136b52507617073702394ca051ba7ba2e7aba73a7b1381bdfb6b84092b"
+    },
+    "launcher-v2/pilot/slurm-213536_1.log": {
+      "bytes": 384,
+      "remote": "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/launcher-v2/pilot/slurm-213536_1.log",
+      "sha256": "df39c4110a3028483d2a59a71eb5343a603a7f3fdb5a2950f0c9f58a99d55595"
+    },
+    "launcher-v2/pilot/slurm-213536_2.log": {
+      "bytes": 384,
+      "remote": "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/launcher-v2/pilot/slurm-213536_2.log",
+      "sha256": "b1b3b8df32ce47e333a60f52d62cf907499cb93bc689cc60f9d71fc93d5fa119"
+    },
+    "launcher-v2/pilot/slurm-213536_3.log": {
+      "bytes": 384,
+      "remote": "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/launcher-v2/pilot/slurm-213536_3.log",
+      "sha256": "1eac971cd9f1a624e94d0c16edf6013c68cc9ac22e6299036aa57dab9534b19f"
+    },
+    "launcher-v2/pilot/slurm-213536_4.log": {
+      "bytes": 384,
+      "remote": "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/launcher-v2/pilot/slurm-213536_4.log",
+      "sha256": "9d0aeda464dd79d046786129f012692db19d0af28402877db4b9ed900b5c28b5"
+    },
+    "launcher-v2/pilot/slurm-213536_5.log": {
+      "bytes": 384,
+      "remote": "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/launcher-v2/pilot/slurm-213536_5.log",
+      "sha256": "ec48c145e5efe0177d8232c5d6733861e52dd961be0179a8742db7e29c226574"
+    },
+    "launcher-v2/pilot/state.json": {
+      "bytes": 1717,
+      "remote": "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/launcher-v2/pilot/state.json",
+      "sha256": "6313774590ac9faaa7085b8bb6e8ea476f6560a927d56b2c63ef8807100b9adb"
+    },
+    "launcher-v2/pilot/terminal.json": {
+      "bytes": 947,
+      "remote": "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/launcher-v2/pilot/terminal.json",
+      "sha256": "e85e2d85d1c671dda9e201aa7aaa87a69fb9a344d6b50798ff00d671c52f204c"
+    },
+    "launcher-v2/pilot/workers/213536_0.json": {
+      "bytes": 2002,
+      "remote": "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/launcher-v2/pilot/workers/213536_0.json",
+      "sha256": "5cc2c33b9b1b3cafc1704eca5e1016c6a50252b196014c2108e8ede41e1feb47"
+    },
+    "launcher-v2/pilot/workers/213536_1.json": {
+      "bytes": 2003,
+      "remote": "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/launcher-v2/pilot/workers/213536_1.json",
+      "sha256": "761d6b7f83329dfd60fac1d6f2e0453b1507019cbcfa6ddc49825e0993f599e9"
+    },
+    "launcher-v2/pilot/workers/213536_2.json": {
+      "bytes": 2003,
+      "remote": "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/launcher-v2/pilot/workers/213536_2.json",
+      "sha256": "de0f4c43a5be4d373a27e122e8c6b8aa54e166e574590da24702418dcf0b207f"
+    },
+    "launcher-v2/pilot/workers/213536_3.json": {
+      "bytes": 2003,
+      "remote": "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/launcher-v2/pilot/workers/213536_3.json",
+      "sha256": "e06815c8de024a03d7ae2ec04c662daf5ffbb86f5cbaba689bd3b9810a049db8"
+    },
+    "launcher-v2/pilot/workers/213536_4.json": {
+      "bytes": 2003,
+      "remote": "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/launcher-v2/pilot/workers/213536_4.json",
+      "sha256": "d9eb67bbf0674637f8445e0dc14d32b71698ecc3fda91e5880ed9f00a320da92"
+    },
+    "launcher-v2/pilot/workers/213536_5.json": {
+      "bytes": 2002,
+      "remote": "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/launcher-v2/pilot/workers/213536_5.json",
+      "sha256": "c588e86f4f91d2bfacdfa4733b73ff44d6d1dc37f7db6472975848cda9e5b67c"
+    },
+    "launcher-v2/preparation-gate.json": {
+      "bytes": 55316,
+      "remote": "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/launcher-v2/preparation-gate.json",
+      "sha256": "988109bb0bae2b90c3d2e3382c8f911d5c4f474222bcaba4d1293d02039ff348"
+    },
+    "launcher-v2/profile.json": {
+      "bytes": 126025,
+      "remote": "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/launcher-v2/profile.json",
+      "sha256": "2bddd969c432fd18a4d9a9dadfcbae2e91e01ad5182335947b112961269dfb65"
+    },
+    "launcher-v2/review.json": {
+      "bytes": 76577,
+      "remote": "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/launcher-v2/review.json",
+      "sha256": "e0989ef8e7c6562187807d9994022d0b7607a71860d56ca6d5144815a36ccc5e"
+    },
+    "launcher-v2/scontrol-212583.txt": {
+      "bytes": 9264,
+      "remote": "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/launcher-v2/scontrol-212583.txt",
+      "sha256": "9aeb8727f8a5a3b5758f1b66cbdf39528ce2f4051ce57d31fa32047379c117e1"
+    },
+    "launcher-v2/startup-zero-evaluation.json": {
+      "bytes": 1707,
+      "remote": "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/launcher-v2/startup-zero-evaluation.json",
+      "sha256": "0846fefebd2c1a0e9dd38192db027508867da692203747a8a3989a9e267493dc"
+    },
+    "pilot/claims/0.json": {
+      "bytes": 363,
+      "remote": "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/pilot/claims/0.json",
+      "sha256": "eb26d790e993f5e69179c2adb01d1661d4ea8564329edb13babc736292b41172"
+    },
+    "pilot/claims/1.json": {
+      "bytes": 363,
+      "remote": "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/pilot/claims/1.json",
+      "sha256": "5fce513260e8f1e001ed6b69459c48c5176b9b3087ea03c93b28bf23b8722df4"
+    },
+    "pilot/claims/2.json": {
+      "bytes": 363,
+      "remote": "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/pilot/claims/2.json",
+      "sha256": "1dc097f5aab2697b353eb73a765f31b391e530b48a1d937039ac963cf5ac90a0"
+    },
+    "pilot/claims/3.json": {
+      "bytes": 363,
+      "remote": "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/pilot/claims/3.json",
+      "sha256": "f315d4729a234b2bbc29e03d0bb4ff99708e90ecfac80bbc8f392bbdf8583738"
+    },
+    "pilot/claims/4.json": {
+      "bytes": 363,
+      "remote": "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/pilot/claims/4.json",
+      "sha256": "8346f52971095fa9eb30054e83bc4127c732f343c610f5ec1d1eea0b00d59fb5"
+    },
+    "pilot/claims/5.json": {
+      "bytes": 363,
+      "remote": "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/pilot/claims/5.json",
+      "sha256": "93004b95ff68bf653214f43f814f60aa3c363551a1210f5c36b7bded7dc87099"
+    },
+    "pilot/review.json": {
+      "bytes": 317578,
+      "remote": "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/pilot/review.json",
+      "sha256": "3964b85397e6b10d671da99cce422c8d597b8c890b2a76911a8df1ff213a77f5"
+    },
+    "pilot/routes.json": {
+      "bytes": 165806,
+      "remote": "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/pilot/routes.json",
+      "sha256": "6b0b797fdcf1b4d6f12493a4a307393ec47f8faabaa636bc7896c34dd68a5269"
+    },
+    "pilot/summary.json": {
+      "bytes": 61344,
+      "remote": "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/pilot/summary.json",
+      "sha256": "cee74f2ad1edfca1dcafb6b92ea14e0eeefcda541d7b7ee7f38ed4017985fe59"
+    }
+  },
+  "formal_complete": false,
+  "formal_job": "213952",
+  "queries": {
+    "formal_accounting": {
+      "argv": [
+        "sacct",
+        "--array",
+        "-X",
+        "-n",
+        "-P",
+        "-j",
+        "213952",
+        "-o",
+        "JobID%64,State%40,ExitCode"
+      ],
+      "stdout": "213952_0|RUNNING|0:0\n213952_1|RUNNING|0:0\n213952_2|RUNNING|0:0\n213952_3|RUNNING|0:0\n213952_4|PENDING|0:0\n213952_5|PENDING|0:0\n213952_6|PENDING|0:0\n213952_7|PENDING|0:0\n213952_8|PENDING|0:0\n213952_9|PENDING|0:0\n213952_10|PENDING|0:0\n213952_11|PENDING|0:0\n213952_12|PENDING|0:0\n213952_13|PENDING|0:0\n213952_14|PENDING|0:0\n213952_15|PENDING|0:0\n213952_16|PENDING|0:0\n213952_17|PENDING|0:0\n"
+    },
+    "formal_active": {
+      "argv": [
+        "squeue",
+        "-r",
+        "-h",
+        "-j",
+        "213952",
+        "-o",
+        "%A|%i|%T"
+      ],
+      "stdout": "213952|213952_4|PENDING\n213952|213952_5|PENDING\n213952|213952_6|PENDING\n213952|213952_7|PENDING\n213952|213952_8|PENDING\n213952|213952_9|PENDING\n213952|213952_10|PENDING\n213952|213952_11|PENDING\n213952|213952_12|PENDING\n213952|213952_13|PENDING\n213952|213952_14|PENDING\n213952|213952_15|PENDING\n213952|213952_16|PENDING\n213952|213952_17|PENDING\n213956|213952_3|RUNNING\n213955|213952_2|RUNNING\n213954|213952_1|RUNNING\n213953|213952_0|RUNNING\n"
+    }
+  },
+  "snapshot_time_unix": 1796725798.8290048
+}

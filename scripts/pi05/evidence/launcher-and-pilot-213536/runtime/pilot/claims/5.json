@@ -1,0 +1,8 @@
+{
+  "authorization": "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/launcher-v2/pilot/authorization.json",
+  "authorization_sha256": "a7f310ec5273f30d937abcb805ec05ab12ce061e10c34b5b75238c47b5957f18",
+  "index": 5,
+  "job": "213536_5",
+  "matrix_sha256": "83e5fe9759113ac505c2347ea2ff6da75f4a1f7c5079cb3d76d0d0f4b702f43b",
+  "max_submissions": 1
+}

@@ -1,0 +1,14 @@
+{
+  "launcher_profile_sha256": "2bddd969c432fd18a4d9a9dadfcbae2e91e01ad5182335947b112961269dfb65",
+  "launcher_review_sha256": "e0989ef8e7c6562187807d9994022d0b7607a71860d56ca6d5144815a36ccc5e",
+  "matrix_sha256": "3421e91459a5f01c3752fd3c11dbd6abce33e5bda4a757c018b84314d3f0c45a",
+  "pilot_review": "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/pilot/review.json",
+  "pilot_review_sha256": "3964b85397e6b10d671da99cce422c8d597b8c890b2a76911a8df1ff213a77f5",
+  "preparation_review": "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/preparation/review.json",
+  "preparation_review_sha256": "edca913b7f1d33773f9417c1bdb8577657e0b1e31bb79ef531f58ced6b076827",
+  "protocol_id": "e57c7c687ae7aecf154f638d6cc76bc034036f27bb1f19153b0a91358bf0734e",
+  "root_authorized": true,
+  "scope": "User selected independent v0.4 full18 cells900 episodes after candidate validation. Preserve old233/11650; inherit no old cells. Max4 concurrent, one submission per formal cell, no automatic retry.",
+  "stage": "formal",
+  "status": "authorized"
+}

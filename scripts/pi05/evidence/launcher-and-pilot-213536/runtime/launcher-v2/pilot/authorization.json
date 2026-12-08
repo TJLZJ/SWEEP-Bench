@@ -1,0 +1,14 @@
+{
+  "launcher_profile_sha256": "2bddd969c432fd18a4d9a9dadfcbae2e91e01ad5182335947b112961269dfb65",
+  "launcher_review_sha256": "e0989ef8e7c6562187807d9994022d0b7607a71860d56ca6d5144815a36ccc5e",
+  "matrix_sha256": "83e5fe9759113ac505c2347ea2ff6da75f4a1f7c5079cb3d76d0d0f4b702f43b",
+  "preparation_review": "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/preparation/review.json",
+  "preparation_review_sha256": "edca913b7f1d33773f9417c1bdb8577657e0b1e31bb79ef531f58ced6b076827",
+  "protocol_id": "e57c7c687ae7aecf154f638d6cc76bc034036f27bb1f19153b0a91358bf0734e",
+  "root_authorized": true,
+  "scope": "One replacement startup after all6 tasks212583 failed before core; preserve all attempts. Six cells36 episodes, max4 concurrent, at most2 Slurm startups and1 effective core claim per cell. Formal not activated.",
+  "stage": "pilot",
+  "startup_replacement_authorized": true,
+  "status": "authorized",
+  "zero_start_review_sha256": "bbd30cbe73a30bd96b9bc00f72b03b611571a34a6db3a6a960d1c5382d681f34"
+}

@@ -1,0 +1,6 @@
+{
+  "error": "Slurm resource/identity mismatch: Partition",
+  "no_retry": true,
+  "status": "needs_attention",
+  "submitted_jobs_preserved": true
+}

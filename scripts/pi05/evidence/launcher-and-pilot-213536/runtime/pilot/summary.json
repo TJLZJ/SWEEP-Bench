@@ -1,0 +1,2227 @@
+{
+  "artifact_checks": [
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/pilot/evaluations/213536_0-sync-e3-s10036-v0.4/episodes/results.json",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/pilot/evaluations/213536_1-sync-e10-s10036-v0.4/episodes/results.json",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/pilot/evaluations/213536_2-async-e3-s10036-v0.4/episodes/results.json",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/pilot/evaluations/213536_3-async-e10-s10036-v0.4/episodes/results.json",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/pilot/evaluations/213536_4-rtc-e3-s10036-v0.4/episodes/results.json",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/pilot/evaluations/213536_5-rtc-e10-s10036-v0.4/episodes/results.json"
+  ],
+  "cells": [
+    {
+      "background_scope": "official_full_185",
+      "execute": 3,
+      "failure_count": 6,
+      "failure_seconds_mean": 4.333333333333333,
+      "failure_timeout_count": 0,
+      "mode": "sync",
+      "n": 6,
+      "results_path": "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/pilot/evaluations/213536_0-sync-e3-s10036-v0.4/episodes/results.json",
+      "seed": 10036,
+      "speed": 0.4,
+      "success_rate": 0.0,
+      "successes": 0,
+      "successful_first_length_mean": null,
+      "successful_first_seconds_mean": null,
+      "successful_first_seconds_median": null,
+      "successful_first_seconds_p90": null,
+      "task": "ConveyorAxleSeat-v0",
+      "wilson95": [
+        2.7755575615628914e-17,
+        0.3903342879021653
+      ]
+    },
+    {
+      "background_scope": "official_full_185",
+      "execute": 10,
+      "failure_count": 6,
+      "failure_seconds_mean": 4.325,
+      "failure_timeout_count": 0,
+      "mode": "sync",
+      "n": 6,
+      "results_path": "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/pilot/evaluations/213536_1-sync-e10-s10036-v0.4/episodes/results.json",
+      "seed": 10036,
+      "speed": 0.4,
+      "success_rate": 0.0,
+      "successes": 0,
+      "successful_first_length_mean": null,
+      "successful_first_seconds_mean": null,
+      "successful_first_seconds_median": null,
+      "successful_first_seconds_p90": null,
+      "task": "ConveyorAxleSeat-v0",
+      "wilson95": [
+        2.7755575615628914e-17,
+        0.3903342879021653
+      ]
+    },
+    {
+      "background_scope": "official_full_185",
+      "execute": 3,
+      "failure_count": 6,
+      "failure_seconds_mean": 4.458333333333333,
+      "failure_timeout_count": 0,
+      "mode": "async",
+      "n": 6,
+      "results_path": "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/pilot/evaluations/213536_2-async-e3-s10036-v0.4/episodes/results.json",
+      "seed": 10036,
+      "speed": 0.4,
+      "success_rate": 0.0,
+      "successes": 0,
+      "successful_first_length_mean": null,
+      "successful_first_seconds_mean": null,
+      "successful_first_seconds_median": null,
+      "successful_first_seconds_p90": null,
+      "task": "ConveyorAxleSeat-v0",
+      "wilson95": [
+        2.7755575615628914e-17,
+        0.3903342879021653
+      ]
+    },
+    {
+      "background_scope": "official_full_185",
+      "execute": 10,
+      "failure_count": 6,
+      "failure_seconds_mean": 4.325,
+      "failure_timeout_count": 0,
+      "mode": "async",
+      "n": 6,
+      "results_path": "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/pilot/evaluations/213536_3-async-e10-s10036-v0.4/episodes/results.json",
+      "seed": 10036,
+      "speed": 0.4,
+      "success_rate": 0.0,
+      "successes": 0,
+      "successful_first_length_mean": null,
+      "successful_first_seconds_mean": null,
+      "successful_first_seconds_median": null,
+      "successful_first_seconds_p90": null,
+      "task": "ConveyorAxleSeat-v0",
+      "wilson95": [
+        2.7755575615628914e-17,
+        0.3903342879021653
+      ]
+    },
+    {
+      "background_scope": "official_full_185",
+      "execute": 3,
+      "failure_count": 6,
+      "failure_seconds_mean": 4.591666666666667,
+      "failure_timeout_count": 0,
+      "mode": "rtc",
+      "n": 6,
+      "results_path": "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/pilot/evaluations/213536_4-rtc-e3-s10036-v0.4/episodes/results.json",
+      "seed": 10036,
+      "speed": 0.4,
+      "success_rate": 0.0,
+      "successes": 0,
+      "successful_first_length_mean": null,
+      "successful_first_seconds_mean": null,
+      "successful_first_seconds_median": null,
+      "successful_first_seconds_p90": null,
+      "task": "ConveyorAxleSeat-v0",
+      "wilson95": [
+        2.7755575615628914e-17,
+        0.3903342879021653
+      ]
+    },
+    {
+      "background_scope": "official_full_185",
+      "execute": 10,
+      "failure_count": 6,
+      "failure_seconds_mean": 4.325,
+      "failure_timeout_count": 0,
+      "mode": "rtc",
+      "n": 6,
+      "results_path": "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/pilot/evaluations/213536_5-rtc-e10-s10036-v0.4/episodes/results.json",
+      "seed": 10036,
+      "speed": 0.4,
+      "success_rate": 0.0,
+      "successes": 0,
+      "successful_first_length_mean": null,
+      "successful_first_seconds_mean": null,
+      "successful_first_seconds_median": null,
+      "successful_first_seconds_p90": null,
+      "task": "ConveyorAxleSeat-v0",
+      "wilson95": [
+        2.7755575615628914e-17,
+        0.3903342879021653
+      ]
+    }
+  ],
+  "checkpoint_id": "b0cd6733571218855cd26eb16ab05668db670a17cc9a6816d7159f0ae2507c88",
+  "combined_seed_batches": [
+    {
+      "background_scope": "official_full_185",
+      "execute": 3,
+      "failure_count": 6,
+      "failure_timeout_count": 0,
+      "mode": "async",
+      "n": 6,
+      "speed": 0.4,
+      "success_rate": 0.0,
+      "successes": 0,
+      "successful_first_length_mean": null,
+      "successful_first_seconds_mean": null,
+      "successful_first_seconds_median": null,
+      "successful_first_seconds_p90": null,
+      "task": "ConveyorAxleSeat-v0",
+      "wilson95": [
+        2.7755575615628914e-17,
+        0.3903342879021653
+      ]
+    },
+    {
+      "background_scope": "official_full_185",
+      "execute": 10,
+      "failure_count": 6,
+      "failure_timeout_count": 0,
+      "mode": "async",
+      "n": 6,
+      "speed": 0.4,
+      "success_rate": 0.0,
+      "successes": 0,
+      "successful_first_length_mean": null,
+      "successful_first_seconds_mean": null,
+      "successful_first_seconds_median": null,
+      "successful_first_seconds_p90": null,
+      "task": "ConveyorAxleSeat-v0",
+      "wilson95": [
+        2.7755575615628914e-17,
+        0.3903342879021653
+      ]
+    },
+    {
+      "background_scope": "official_full_185",
+      "execute": 3,
+      "failure_count": 6,
+      "failure_timeout_count": 0,
+      "mode": "rtc",
+      "n": 6,
+      "speed": 0.4,
+      "success_rate": 0.0,
+      "successes": 0,
+      "successful_first_length_mean": null,
+      "successful_first_seconds_mean": null,
+      "successful_first_seconds_median": null,
+      "successful_first_seconds_p90": null,
+      "task": "ConveyorAxleSeat-v0",
+      "wilson95": [
+        2.7755575615628914e-17,
+        0.3903342879021653
+      ]
+    },
+    {
+      "background_scope": "official_full_185",
+      "execute": 10,
+      "failure_count": 6,
+      "failure_timeout_count": 0,
+      "mode": "rtc",
+      "n": 6,
+      "speed": 0.4,
+      "success_rate": 0.0,
+      "successes": 0,
+      "successful_first_length_mean": null,
+      "successful_first_seconds_mean": null,
+      "successful_first_seconds_median": null,
+      "successful_first_seconds_p90": null,
+      "task": "ConveyorAxleSeat-v0",
+      "wilson95": [
+        2.7755575615628914e-17,
+        0.3903342879021653
+      ]
+    },
+    {
+      "background_scope": "official_full_185",
+      "execute": 3,
+      "failure_count": 6,
+      "failure_timeout_count": 0,
+      "mode": "sync",
+      "n": 6,
+      "speed": 0.4,
+      "success_rate": 0.0,
+      "successes": 0,
+      "successful_first_length_mean": null,
+      "successful_first_seconds_mean": null,
+      "successful_first_seconds_median": null,
+      "successful_first_seconds_p90": null,
+      "task": "ConveyorAxleSeat-v0",
+      "wilson95": [
+        2.7755575615628914e-17,
+        0.3903342879021653
+      ]
+    },
+    {
+      "background_scope": "official_full_185",
+      "execute": 10,
+      "failure_count": 6,
+      "failure_timeout_count": 0,
+      "mode": "sync",
+      "n": 6,
+      "speed": 0.4,
+      "success_rate": 0.0,
+      "successes": 0,
+      "successful_first_length_mean": null,
+      "successful_first_seconds_mean": null,
+      "successful_first_seconds_median": null,
+      "successful_first_seconds_p90": null,
+      "task": "ConveyorAxleSeat-v0",
+      "wilson95": [
+        2.7755575615628914e-17,
+        0.3903342879021653
+      ]
+    }
+  ],
+  "initial_image_comparisons": [
+    {
+      "background_scope": "official_full_185",
+      "comparisons": [
+        {
+          "left": "sync-e3",
+          "right": "sync-e10",
+          "total_sha256_equal": true,
+          "views": {
+            "fixed_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            },
+            "wrist_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            }
+          }
+        },
+        {
+          "left": "sync-e3",
+          "right": "async-e3",
+          "total_sha256_equal": true,
+          "views": {
+            "fixed_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            },
+            "wrist_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            }
+          }
+        },
+        {
+          "left": "sync-e3",
+          "right": "async-e10",
+          "total_sha256_equal": true,
+          "views": {
+            "fixed_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            },
+            "wrist_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            }
+          }
+        },
+        {
+          "left": "sync-e3",
+          "right": "rtc-e3",
+          "total_sha256_equal": true,
+          "views": {
+            "fixed_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            },
+            "wrist_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            }
+          }
+        },
+        {
+          "left": "sync-e3",
+          "right": "rtc-e10",
+          "total_sha256_equal": true,
+          "views": {
+            "fixed_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            },
+            "wrist_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            }
+          }
+        },
+        {
+          "left": "sync-e10",
+          "right": "async-e3",
+          "total_sha256_equal": true,
+          "views": {
+            "fixed_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            },
+            "wrist_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            }
+          }
+        },
+        {
+          "left": "sync-e10",
+          "right": "async-e10",
+          "total_sha256_equal": true,
+          "views": {
+            "fixed_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            },
+            "wrist_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            }
+          }
+        },
+        {
+          "left": "sync-e10",
+          "right": "rtc-e3",
+          "total_sha256_equal": true,
+          "views": {
+            "fixed_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            },
+            "wrist_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            }
+          }
+        },
+        {
+          "left": "sync-e10",
+          "right": "rtc-e10",
+          "total_sha256_equal": true,
+          "views": {
+            "fixed_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            },
+            "wrist_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            }
+          }
+        },
+        {
+          "left": "async-e3",
+          "right": "async-e10",
+          "total_sha256_equal": true,
+          "views": {
+            "fixed_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            },
+            "wrist_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            }
+          }
+        },
+        {
+          "left": "async-e3",
+          "right": "rtc-e3",
+          "total_sha256_equal": true,
+          "views": {
+            "fixed_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            },
+            "wrist_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            }
+          }
+        },
+        {
+          "left": "async-e3",
+          "right": "rtc-e10",
+          "total_sha256_equal": true,
+          "views": {
+            "fixed_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            },
+            "wrist_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            }
+          }
+        },
+        {
+          "left": "async-e10",
+          "right": "rtc-e3",
+          "total_sha256_equal": true,
+          "views": {
+            "fixed_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            },
+            "wrist_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            }
+          }
+        },
+        {
+          "left": "async-e10",
+          "right": "rtc-e10",
+          "total_sha256_equal": true,
+          "views": {
+            "fixed_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            },
+            "wrist_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            }
+          }
+        },
+        {
+          "left": "rtc-e3",
+          "right": "rtc-e10",
+          "total_sha256_equal": true,
+          "views": {
+            "fixed_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            },
+            "wrist_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            }
+          }
+        }
+      ],
+      "seed": 10036,
+      "speed": 0.4,
+      "task": "ConveyorAxleSeat-v0"
+    },
+    {
+      "background_scope": "official_full_185",
+      "comparisons": [
+        {
+          "left": "sync-e3",
+          "right": "sync-e10",
+          "total_sha256_equal": true,
+          "views": {
+            "fixed_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            },
+            "wrist_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            }
+          }
+        },
+        {
+          "left": "sync-e3",
+          "right": "async-e3",
+          "total_sha256_equal": true,
+          "views": {
+            "fixed_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            },
+            "wrist_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            }
+          }
+        },
+        {
+          "left": "sync-e3",
+          "right": "async-e10",
+          "total_sha256_equal": true,
+          "views": {
+            "fixed_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            },
+            "wrist_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            }
+          }
+        },
+        {
+          "left": "sync-e3",
+          "right": "rtc-e3",
+          "total_sha256_equal": true,
+          "views": {
+            "fixed_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            },
+            "wrist_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            }
+          }
+        },
+        {
+          "left": "sync-e3",
+          "right": "rtc-e10",
+          "total_sha256_equal": true,
+          "views": {
+            "fixed_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            },
+            "wrist_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            }
+          }
+        },
+        {
+          "left": "sync-e10",
+          "right": "async-e3",
+          "total_sha256_equal": true,
+          "views": {
+            "fixed_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            },
+            "wrist_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            }
+          }
+        },
+        {
+          "left": "sync-e10",
+          "right": "async-e10",
+          "total_sha256_equal": true,
+          "views": {
+            "fixed_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            },
+            "wrist_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            }
+          }
+        },
+        {
+          "left": "sync-e10",
+          "right": "rtc-e3",
+          "total_sha256_equal": true,
+          "views": {
+            "fixed_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            },
+            "wrist_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            }
+          }
+        },
+        {
+          "left": "sync-e10",
+          "right": "rtc-e10",
+          "total_sha256_equal": true,
+          "views": {
+            "fixed_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            },
+            "wrist_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            }
+          }
+        },
+        {
+          "left": "async-e3",
+          "right": "async-e10",
+          "total_sha256_equal": true,
+          "views": {
+            "fixed_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            },
+            "wrist_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            }
+          }
+        },
+        {
+          "left": "async-e3",
+          "right": "rtc-e3",
+          "total_sha256_equal": true,
+          "views": {
+            "fixed_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            },
+            "wrist_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            }
+          }
+        },
+        {
+          "left": "async-e3",
+          "right": "rtc-e10",
+          "total_sha256_equal": true,
+          "views": {
+            "fixed_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            },
+            "wrist_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            }
+          }
+        },
+        {
+          "left": "async-e10",
+          "right": "rtc-e3",
+          "total_sha256_equal": true,
+          "views": {
+            "fixed_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            },
+            "wrist_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            }
+          }
+        },
+        {
+          "left": "async-e10",
+          "right": "rtc-e10",
+          "total_sha256_equal": true,
+          "views": {
+            "fixed_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            },
+            "wrist_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            }
+          }
+        },
+        {
+          "left": "rtc-e3",
+          "right": "rtc-e10",
+          "total_sha256_equal": true,
+          "views": {
+            "fixed_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            },
+            "wrist_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            }
+          }
+        }
+      ],
+      "seed": 10037,
+      "speed": 0.4,
+      "task": "ConveyorAxleSeat-v0"
+    },
+    {
+      "background_scope": "official_full_185",
+      "comparisons": [
+        {
+          "left": "sync-e3",
+          "right": "sync-e10",
+          "total_sha256_equal": true,
+          "views": {
+            "fixed_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            },
+            "wrist_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            }
+          }
+        },
+        {
+          "left": "sync-e3",
+          "right": "async-e3",
+          "total_sha256_equal": true,
+          "views": {
+            "fixed_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            },
+            "wrist_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            }
+          }
+        },
+        {
+          "left": "sync-e3",
+          "right": "async-e10",
+          "total_sha256_equal": true,
+          "views": {
+            "fixed_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            },
+            "wrist_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            }
+          }
+        },
+        {
+          "left": "sync-e3",
+          "right": "rtc-e3",
+          "total_sha256_equal": true,
+          "views": {
+            "fixed_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            },
+            "wrist_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            }
+          }
+        },
+        {
+          "left": "sync-e3",
+          "right": "rtc-e10",
+          "total_sha256_equal": true,
+          "views": {
+            "fixed_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            },
+            "wrist_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            }
+          }
+        },
+        {
+          "left": "sync-e10",
+          "right": "async-e3",
+          "total_sha256_equal": true,
+          "views": {
+            "fixed_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            },
+            "wrist_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            }
+          }
+        },
+        {
+          "left": "sync-e10",
+          "right": "async-e10",
+          "total_sha256_equal": true,
+          "views": {
+            "fixed_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            },
+            "wrist_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            }
+          }
+        },
+        {
+          "left": "sync-e10",
+          "right": "rtc-e3",
+          "total_sha256_equal": true,
+          "views": {
+            "fixed_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            },
+            "wrist_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            }
+          }
+        },
+        {
+          "left": "sync-e10",
+          "right": "rtc-e10",
+          "total_sha256_equal": true,
+          "views": {
+            "fixed_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            },
+            "wrist_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            }
+          }
+        },
+        {
+          "left": "async-e3",
+          "right": "async-e10",
+          "total_sha256_equal": true,
+          "views": {
+            "fixed_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            },
+            "wrist_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            }
+          }
+        },
+        {
+          "left": "async-e3",
+          "right": "rtc-e3",
+          "total_sha256_equal": true,
+          "views": {
+            "fixed_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            },
+            "wrist_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            }
+          }
+        },
+        {
+          "left": "async-e3",
+          "right": "rtc-e10",
+          "total_sha256_equal": true,
+          "views": {
+            "fixed_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            },
+            "wrist_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            }
+          }
+        },
+        {
+          "left": "async-e10",
+          "right": "rtc-e3",
+          "total_sha256_equal": true,
+          "views": {
+            "fixed_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            },
+            "wrist_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            }
+          }
+        },
+        {
+          "left": "async-e10",
+          "right": "rtc-e10",
+          "total_sha256_equal": true,
+          "views": {
+            "fixed_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            },
+            "wrist_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            }
+          }
+        },
+        {
+          "left": "rtc-e3",
+          "right": "rtc-e10",
+          "total_sha256_equal": true,
+          "views": {
+            "fixed_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            },
+            "wrist_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            }
+          }
+        }
+      ],
+      "seed": 10038,
+      "speed": 0.4,
+      "task": "ConveyorAxleSeat-v0"
+    },
+    {
+      "background_scope": "official_full_185",
+      "comparisons": [
+        {
+          "left": "sync-e3",
+          "right": "sync-e10",
+          "total_sha256_equal": true,
+          "views": {
+            "fixed_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            },
+            "wrist_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            }
+          }
+        },
+        {
+          "left": "sync-e3",
+          "right": "async-e3",
+          "total_sha256_equal": true,
+          "views": {
+            "fixed_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            },
+            "wrist_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            }
+          }
+        },
+        {
+          "left": "sync-e3",
+          "right": "async-e10",
+          "total_sha256_equal": true,
+          "views": {
+            "fixed_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            },
+            "wrist_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            }
+          }
+        },
+        {
+          "left": "sync-e3",
+          "right": "rtc-e3",
+          "total_sha256_equal": true,
+          "views": {
+            "fixed_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            },
+            "wrist_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            }
+          }
+        },
+        {
+          "left": "sync-e3",
+          "right": "rtc-e10",
+          "total_sha256_equal": true,
+          "views": {
+            "fixed_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            },
+            "wrist_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            }
+          }
+        },
+        {
+          "left": "sync-e10",
+          "right": "async-e3",
+          "total_sha256_equal": true,
+          "views": {
+            "fixed_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            },
+            "wrist_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            }
+          }
+        },
+        {
+          "left": "sync-e10",
+          "right": "async-e10",
+          "total_sha256_equal": true,
+          "views": {
+            "fixed_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            },
+            "wrist_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            }
+          }
+        },
+        {
+          "left": "sync-e10",
+          "right": "rtc-e3",
+          "total_sha256_equal": true,
+          "views": {
+            "fixed_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            },
+            "wrist_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            }
+          }
+        },
+        {
+          "left": "sync-e10",
+          "right": "rtc-e10",
+          "total_sha256_equal": true,
+          "views": {
+            "fixed_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            },
+            "wrist_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            }
+          }
+        },
+        {
+          "left": "async-e3",
+          "right": "async-e10",
+          "total_sha256_equal": true,
+          "views": {
+            "fixed_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            },
+            "wrist_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            }
+          }
+        },
+        {
+          "left": "async-e3",
+          "right": "rtc-e3",
+          "total_sha256_equal": true,
+          "views": {
+            "fixed_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            },
+            "wrist_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            }
+          }
+        },
+        {
+          "left": "async-e3",
+          "right": "rtc-e10",
+          "total_sha256_equal": true,
+          "views": {
+            "fixed_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            },
+            "wrist_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            }
+          }
+        },
+        {
+          "left": "async-e10",
+          "right": "rtc-e3",
+          "total_sha256_equal": true,
+          "views": {
+            "fixed_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            },
+            "wrist_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            }
+          }
+        },
+        {
+          "left": "async-e10",
+          "right": "rtc-e10",
+          "total_sha256_equal": true,
+          "views": {
+            "fixed_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            },
+            "wrist_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            }
+          }
+        },
+        {
+          "left": "rtc-e3",
+          "right": "rtc-e10",
+          "total_sha256_equal": true,
+          "views": {
+            "fixed_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            },
+            "wrist_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            }
+          }
+        }
+      ],
+      "seed": 10039,
+      "speed": 0.4,
+      "task": "ConveyorAxleSeat-v0"
+    },
+    {
+      "background_scope": "official_full_185",
+      "comparisons": [
+        {
+          "left": "sync-e3",
+          "right": "sync-e10",
+          "total_sha256_equal": true,
+          "views": {
+            "fixed_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            },
+            "wrist_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            }
+          }
+        },
+        {
+          "left": "sync-e3",
+          "right": "async-e3",
+          "total_sha256_equal": true,
+          "views": {
+            "fixed_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            },
+            "wrist_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            }
+          }
+        },
+        {
+          "left": "sync-e3",
+          "right": "async-e10",
+          "total_sha256_equal": true,
+          "views": {
+            "fixed_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            },
+            "wrist_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            }
+          }
+        },
+        {
+          "left": "sync-e3",
+          "right": "rtc-e3",
+          "total_sha256_equal": true,
+          "views": {
+            "fixed_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            },
+            "wrist_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            }
+          }
+        },
+        {
+          "left": "sync-e3",
+          "right": "rtc-e10",
+          "total_sha256_equal": true,
+          "views": {
+            "fixed_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            },
+            "wrist_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            }
+          }
+        },
+        {
+          "left": "sync-e10",
+          "right": "async-e3",
+          "total_sha256_equal": true,
+          "views": {
+            "fixed_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            },
+            "wrist_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            }
+          }
+        },
+        {
+          "left": "sync-e10",
+          "right": "async-e10",
+          "total_sha256_equal": true,
+          "views": {
+            "fixed_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            },
+            "wrist_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            }
+          }
+        },
+        {
+          "left": "sync-e10",
+          "right": "rtc-e3",
+          "total_sha256_equal": true,
+          "views": {
+            "fixed_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            },
+            "wrist_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            }
+          }
+        },
+        {
+          "left": "sync-e10",
+          "right": "rtc-e10",
+          "total_sha256_equal": true,
+          "views": {
+            "fixed_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            },
+            "wrist_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            }
+          }
+        },
+        {
+          "left": "async-e3",
+          "right": "async-e10",
+          "total_sha256_equal": true,
+          "views": {
+            "fixed_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            },
+            "wrist_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            }
+          }
+        },
+        {
+          "left": "async-e3",
+          "right": "rtc-e3",
+          "total_sha256_equal": true,
+          "views": {
+            "fixed_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            },
+            "wrist_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            }
+          }
+        },
+        {
+          "left": "async-e3",
+          "right": "rtc-e10",
+          "total_sha256_equal": true,
+          "views": {
+            "fixed_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            },
+            "wrist_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            }
+          }
+        },
+        {
+          "left": "async-e10",
+          "right": "rtc-e3",
+          "total_sha256_equal": true,
+          "views": {
+            "fixed_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            },
+            "wrist_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            }
+          }
+        },
+        {
+          "left": "async-e10",
+          "right": "rtc-e10",
+          "total_sha256_equal": true,
+          "views": {
+            "fixed_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            },
+            "wrist_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            }
+          }
+        },
+        {
+          "left": "rtc-e3",
+          "right": "rtc-e10",
+          "total_sha256_equal": true,
+          "views": {
+            "fixed_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            },
+            "wrist_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            }
+          }
+        }
+      ],
+      "seed": 10040,
+      "speed": 0.4,
+      "task": "ConveyorAxleSeat-v0"
+    },
+    {
+      "background_scope": "official_full_185",
+      "comparisons": [
+        {
+          "left": "sync-e3",
+          "right": "sync-e10",
+          "total_sha256_equal": true,
+          "views": {
+            "fixed_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            },
+            "wrist_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            }
+          }
+        },
+        {
+          "left": "sync-e3",
+          "right": "async-e3",
+          "total_sha256_equal": true,
+          "views": {
+            "fixed_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            },
+            "wrist_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            }
+          }
+        },
+        {
+          "left": "sync-e3",
+          "right": "async-e10",
+          "total_sha256_equal": true,
+          "views": {
+            "fixed_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            },
+            "wrist_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            }
+          }
+        },
+        {
+          "left": "sync-e3",
+          "right": "rtc-e3",
+          "total_sha256_equal": true,
+          "views": {
+            "fixed_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            },
+            "wrist_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            }
+          }
+        },
+        {
+          "left": "sync-e3",
+          "right": "rtc-e10",
+          "total_sha256_equal": true,
+          "views": {
+            "fixed_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            },
+            "wrist_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            }
+          }
+        },
+        {
+          "left": "sync-e10",
+          "right": "async-e3",
+          "total_sha256_equal": true,
+          "views": {
+            "fixed_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            },
+            "wrist_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            }
+          }
+        },
+        {
+          "left": "sync-e10",
+          "right": "async-e10",
+          "total_sha256_equal": true,
+          "views": {
+            "fixed_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            },
+            "wrist_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            }
+          }
+        },
+        {
+          "left": "sync-e10",
+          "right": "rtc-e3",
+          "total_sha256_equal": true,
+          "views": {
+            "fixed_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            },
+            "wrist_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            }
+          }
+        },
+        {
+          "left": "sync-e10",
+          "right": "rtc-e10",
+          "total_sha256_equal": true,
+          "views": {
+            "fixed_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            },
+            "wrist_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            }
+          }
+        },
+        {
+          "left": "async-e3",
+          "right": "async-e10",
+          "total_sha256_equal": true,
+          "views": {
+            "fixed_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            },
+            "wrist_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            }
+          }
+        },
+        {
+          "left": "async-e3",
+          "right": "rtc-e3",
+          "total_sha256_equal": true,
+          "views": {
+            "fixed_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            },
+            "wrist_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            }
+          }
+        },
+        {
+          "left": "async-e3",
+          "right": "rtc-e10",
+          "total_sha256_equal": true,
+          "views": {
+            "fixed_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            },
+            "wrist_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            }
+          }
+        },
+        {
+          "left": "async-e10",
+          "right": "rtc-e3",
+          "total_sha256_equal": true,
+          "views": {
+            "fixed_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            },
+            "wrist_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            }
+          }
+        },
+        {
+          "left": "async-e10",
+          "right": "rtc-e10",
+          "total_sha256_equal": true,
+          "views": {
+            "fixed_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            },
+            "wrist_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            }
+          }
+        },
+        {
+          "left": "rtc-e3",
+          "right": "rtc-e10",
+          "total_sha256_equal": true,
+          "views": {
+            "fixed_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            },
+            "wrist_cam": {
+              "changed_pixel_fraction": 0.0,
+              "changed_pixels": 0,
+              "max_abs": 0,
+              "mean_abs": 0.0,
+              "sum_abs": 0
+            }
+          }
+        }
+      ],
+      "seed": 10041,
+      "speed": 0.4,
+      "task": "ConveyorAxleSeat-v0"
+    }
+  ],
+  "paired_initial_states_verified": true,
+  "pairing_rule": {
+    "changed_pixel_fraction": 0.001,
+    "max_abs": 4,
+    "mean_abs": 0.001,
+    "schema": "strict_scene_bounded_rgb_v2",
+    "shape": [
+      224,
+      224,
+      3
+    ]
+  },
+  "protocol_id": "e57c7c687ae7aecf154f638d6cc76bc034036f27bb1f19153b0a91358bf0734e",
+  "stage": "readback_pilot"
+}

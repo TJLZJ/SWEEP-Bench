@@ -1,0 +1,38 @@
+{
+  "accounting": {
+    "raw": "213536_0|COMPLETED|0:0\n213536_1|COMPLETED|0:0\n213536_2|COMPLETED|0:0\n213536_3|COMPLETED|0:0\n213536_4|COMPLETED|0:0\n213536_5|COMPLETED|0:0\n",
+    "rows": {
+      "213536_0": {
+        "exit": "0:0",
+        "state": "COMPLETED"
+      },
+      "213536_1": {
+        "exit": "0:0",
+        "state": "COMPLETED"
+      },
+      "213536_2": {
+        "exit": "0:0",
+        "state": "COMPLETED"
+      },
+      "213536_3": {
+        "exit": "0:0",
+        "state": "COMPLETED"
+      },
+      "213536_4": {
+        "exit": "0:0",
+        "state": "COMPLETED"
+      },
+      "213536_5": {
+        "exit": "0:0",
+        "state": "COMPLETED"
+      }
+    }
+  },
+  "queue": {
+    "raw": "213565|213565|RUNNING\n213532|213532|RUNNING\n",
+    "scope_active": [],
+    "unrelated_jobs_untouched": true
+  },
+  "receipt_sha256": "6809b1f6ea2e968ee144673c3e9b15bae16981d4de45fae68d713618c7d379df",
+  "time": 1796725225.0892456
+}

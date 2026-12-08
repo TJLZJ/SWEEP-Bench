@@ -1,0 +1,11 @@
+{
+  "authorization_sha256": "a7f310ec5273f30d937abcb805ec05ab12ce061e10c34b5b75238c47b5957f18",
+  "index": 2,
+  "job_id": "213536",
+  "matrix_sha256": "83e5fe9759113ac505c2347ea2ff6da75f4a1f7c5079cb3d76d0d0f4b702f43b",
+  "receipt_sha256": "6809b1f6ea2e968ee144673c3e9b15bae16981d4de45fae68d713618c7d379df",
+  "resource_readback": "JobId=213539 ArrayJobId=213536 ArrayTaskId=2 ArrayTaskThrottle=4 JobName=sweep-readback-v2-pilot UserId=jianzhongchen(2020) GroupId=jianzhongchen(2020) MCS_label=N/A Priority=5555 Nice=0 Account=lab QOS=normal JobState=RUNNING Reason=None Dependency=(null) Requeue=0 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0 RunTime=00:00:01 TimeLimit=01:30:00 TimeMin=N/A SubmitTime=2026-12-08T18:12:22 EligibleTime=2026-12-08T18:12:22 AccrueTime=2026-12-08T18:12:22 StartTime=2026-12-08T18:12:23 EndTime=2026-12-08T19:42:23 Deadline=N/A SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-12-08T18:12:22 Scheduler=Main Partition=gpu AllocNode:Sid=dev:4002645 ReqNodeList=(null) ExcNodeList=node[2-3] NodeList=node4 BatchHost=node4 NumNodes=1 NumCPUs=8 NumTasks=1 CPUs/Task=8 ReqB:S:C:T=0:0:*:* ReqTRES=cpu=8,mem=64G,node=1,billing=117,gres/gpu=1 AllocTRES=cpu=8,mem=64G,node=1,billing=117,gres/gpu=1 Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=* MinCPUsNode=8 MinMemoryNode=64G MinTmpDiskNode=0 Features=(null) DelayBoot=00:00:00 OverSubscribe=OK Contiguous=0 Licenses=(null) Network=(null) Command=(null) WorkDir=/shared/home/jianzhongchen/Projects/SWEEP-Bench-cpu-readback-v2 Comment=readback-v2-2bddd969c432fd18a4d9a9dadfcbae2e91e01ad5182335947b112961269dfb65  StdErr=/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/launcher-v2/pilot/slurm-213536_2.log StdIn=/dev/null StdOut=/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/launcher-v2/pilot/slurm-213536_2.log Power= TresPerNode=gres/gpu:1 TresPerTask=cpu:8 \n",
+  "restarts": 0,
+  "source_sha256": "6e1c20d4012ff8184a6bf321e6bb46c89b1b210d6237c9d09e5f70f7de005d9e",
+  "time": 1796724744.9854012
+}

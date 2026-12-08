@@ -1,0 +1,150 @@
+{
+  "absence_snapshot": {
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/launcher-v1/pilot/workers": "absent_at_independent_review",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/pilot/attempts": "absent_at_independent_review",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/pilot/claims": "absent_at_independent_review",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/pilot/evaluations": "absent_at_independent_review"
+  },
+  "accounting": {
+    "raw": "212583_0|FAILED|1:0\n212583_1|FAILED|1:0\n212583_2|FAILED|1:0\n212583_3|FAILED|1:0\n212583_4|FAILED|1:0\n212583_5|FAILED|1:0\n",
+    "rows": {
+      "212583_0": {
+        "exit": "1:0",
+        "state": "FAILED"
+      },
+      "212583_1": {
+        "exit": "1:0",
+        "state": "FAILED"
+      },
+      "212583_2": {
+        "exit": "1:0",
+        "state": "FAILED"
+      },
+      "212583_3": {
+        "exit": "1:0",
+        "state": "FAILED"
+      },
+      "212583_4": {
+        "exit": "1:0",
+        "state": "FAILED"
+      },
+      "212583_5": {
+        "exit": "1:0",
+        "state": "FAILED"
+      }
+    }
+  },
+  "actual_red_reproductions": [
+    {
+      "index": 0,
+      "old_cpu_per_task_value": "8 ReqB:S:C:T=0:0:*:*",
+      "old_partition_value": "gpu AllocNode:Sid=dev:3317468",
+      "red_error": "Slurm resource/identity mismatch: Partition"
+    },
+    {
+      "index": 1,
+      "old_cpu_per_task_value": "8 ReqB:S:C:T=0:0:*:*",
+      "old_partition_value": "gpu AllocNode:Sid=dev:3317468",
+      "red_error": "Slurm resource/identity mismatch: Partition"
+    },
+    {
+      "index": 2,
+      "old_cpu_per_task_value": "8 ReqB:S:C:T=0:0:*:*",
+      "old_partition_value": "gpu AllocNode:Sid=dev:3317468",
+      "red_error": "Slurm resource/identity mismatch: Partition"
+    },
+    {
+      "index": 3,
+      "old_cpu_per_task_value": "8 ReqB:S:C:T=0:0:*:*",
+      "old_partition_value": "gpu AllocNode:Sid=dev:3317468",
+      "red_error": "Slurm resource/identity mismatch: Partition"
+    },
+    {
+      "index": 4,
+      "old_cpu_per_task_value": "8 ReqB:S:C:T=0:0:*:*",
+      "old_partition_value": "gpu AllocNode:Sid=dev:3317468",
+      "red_error": "Slurm resource/identity mismatch: Partition"
+    },
+    {
+      "index": 5,
+      "old_cpu_per_task_value": "8 ReqB:S:C:T=0:0:*:*",
+      "old_partition_value": "gpu AllocNode:Sid=dev:3317468",
+      "red_error": "Slurm resource/identity mismatch: Partition"
+    }
+  ],
+  "actual_slurm_submissions_per_cell": 1,
+  "all_six_failed_before_core": true,
+  "cause": "Field-name regex excluded colon, so AllocNode:Sid and ReqB:S:C:T were appended to preceding Partition and CPUs/Task values.",
+  "cells": 6,
+  "core_claims": 0,
+  "core_preparation_review_sha256": "edca913b7f1d33773f9417c1bdb8577657e0b1e31bb79ef531f58ced6b076827",
+  "effective_evaluations": 0,
+  "files_sha256": {
+    "/shared/home/jianzhongchen/Projects/SWEEP-Bench-cpu-readback-v2/.tmp/launcher-v1/launch.py": "34f52edb7bfc0b5bad04a7690cf7073cf3df45d3e7373bcbf4944a41b0b11882",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/incidents/212583-startup-v2/authorization.json": "e92281a89230390797006266730e2318901d4fd443f517876ec39ed2aeda3e97",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/incidents/212583-startup-v2/intent.json": "cfb672fd0da0b4999991efb902bbae9ef822804c027f9bcef5c53638ae976885",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/incidents/212583-startup-v2/observer.log": "9f44fc3fe4a205b7f59e1862e2ae2e6ee3eedb9a27dd21ad4e22710514755808",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/incidents/212583-startup-v2/receipt.json": "ee9d9a59fad5a96f1121daf8bf1018e1d425db9078e75b936fd8fd7aae9f5de4",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/incidents/212583-startup-v2/report.json": "fd052a97950a3f0cecf1cf320b22ae0af29bca5ab0ad32d7e033e0b8d46b55d1",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/incidents/212583-startup-v2/response.json": "215780425af16f3297e43e75a4648296d2d41f1860b6abbcbd535d1751a8e21b",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/incidents/212583-startup-v2/sacct.json": "1dd49e745e4fce2df621d0f4db6a2b168363f6aedbee86265bb1e4d17858eb7f",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/incidents/212583-startup-v2/scontrol-0.json": "993a089bcf8aff01a5dd0e342692950d3f0794001aa7b3f4e45a9baf2f5e982b",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/incidents/212583-startup-v2/scontrol-1.json": "487af04732a4149697b83702e61d9a0734ee74a6cfc4787f6072632df0fbea9e",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/incidents/212583-startup-v2/scontrol-2.json": "afe1653144f2f7379321d9e3208aee95ce003e972aa57861d98e6ffddfce88f1",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/incidents/212583-startup-v2/scontrol-3.json": "d7ebb100c50a74c11366266a0f13a884d048a1a36728327c502f0f0673c9465e",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/incidents/212583-startup-v2/scontrol-4.json": "b835cb099755f58e05fcdcff7306f838ce8242067f62f1fd895a7b28378fe454",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/incidents/212583-startup-v2/scontrol-5.json": "ef68e23987a18d452a1ef278e92efcd9f26411a46d2522d3d6440e85035fd4c5",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/incidents/212583-startup-v2/slurm-212583_0.log": "b23ccfbe70bda49a1263dc1e05ed2599be9e8218ba462bccb1ba414a27b9c6fe",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/incidents/212583-startup-v2/slurm-212583_1.log": "b23ccfbe70bda49a1263dc1e05ed2599be9e8218ba462bccb1ba414a27b9c6fe",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/incidents/212583-startup-v2/slurm-212583_2.log": "b23ccfbe70bda49a1263dc1e05ed2599be9e8218ba462bccb1ba414a27b9c6fe",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/incidents/212583-startup-v2/slurm-212583_3.log": "b23ccfbe70bda49a1263dc1e05ed2599be9e8218ba462bccb1ba414a27b9c6fe",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/incidents/212583-startup-v2/slurm-212583_4.log": "b23ccfbe70bda49a1263dc1e05ed2599be9e8218ba462bccb1ba414a27b9c6fe",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/incidents/212583-startup-v2/slurm-212583_5.log": "b23ccfbe70bda49a1263dc1e05ed2599be9e8218ba462bccb1ba414a27b9c6fe",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/incidents/212583-startup-v2/squeue.json": "48b444bde4d2a45305d7bfbe94766dad051a138c84f92693c89bc144f4b673df",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/incidents/212583-startup-v2/state.json": "320035b25812a86b10c381d80ce18c42a46ef978d129e106da6e69eb194f3fee",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/launcher-v1/pilot/authorization.json": "e92281a89230390797006266730e2318901d4fd443f517876ec39ed2aeda3e97",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/launcher-v1/pilot/intent.json": "cfb672fd0da0b4999991efb902bbae9ef822804c027f9bcef5c53638ae976885",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/launcher-v1/pilot/observer.log": "9f44fc3fe4a205b7f59e1862e2ae2e6ee3eedb9a27dd21ad4e22710514755808",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/launcher-v1/pilot/receipt.json": "ee9d9a59fad5a96f1121daf8bf1018e1d425db9078e75b936fd8fd7aae9f5de4",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/launcher-v1/pilot/response.json": "215780425af16f3297e43e75a4648296d2d41f1860b6abbcbd535d1751a8e21b",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/launcher-v1/pilot/slurm-212583_0.log": "b23ccfbe70bda49a1263dc1e05ed2599be9e8218ba462bccb1ba414a27b9c6fe",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/launcher-v1/pilot/slurm-212583_1.log": "b23ccfbe70bda49a1263dc1e05ed2599be9e8218ba462bccb1ba414a27b9c6fe",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/launcher-v1/pilot/slurm-212583_2.log": "b23ccfbe70bda49a1263dc1e05ed2599be9e8218ba462bccb1ba414a27b9c6fe",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/launcher-v1/pilot/slurm-212583_3.log": "b23ccfbe70bda49a1263dc1e05ed2599be9e8218ba462bccb1ba414a27b9c6fe",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/launcher-v1/pilot/slurm-212583_4.log": "b23ccfbe70bda49a1263dc1e05ed2599be9e8218ba462bccb1ba414a27b9c6fe",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/launcher-v1/pilot/slurm-212583_5.log": "b23ccfbe70bda49a1263dc1e05ed2599be9e8218ba462bccb1ba414a27b9c6fe",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/launcher-v1/pilot/state.json": "320035b25812a86b10c381d80ce18c42a46ef978d129e106da6e69eb194f3fee",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/launcher-v1/profile.json": "48335f977760e8913a55242e70ef0d084e667c4d2f3436be11eca19412fd37d8",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/launcher-v1/review.json": "bc8fb0ab0f1b41e66309cc9ca2370a201de2830b448041979ff1179ca6a5e52c"
+  },
+  "historical_incident_sha256": "fd052a97950a3f0cecf1cf320b22ae0af29bca5ab0ad32d7e033e0b8d46b55d1",
+  "indices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "job_id": "212583",
+  "limitations": [
+    "This verifies a pre-core launcher failure, not a policy or native-simulator result.",
+    "Zero shared claims is a snapshot/pre-submission gate; replacement workers must not require the shared claim directory to stay empty.",
+    "Any replacement is an explicit additional Slurm submission and must retain all212583 failures; effective core attempts remain at most one per cell.",
+    "Only root may activate a reviewed replacement launcher; this report neither submits nor grants that activation."
+  ],
+  "policy_servers_started": 0,
+  "prior_review_correction": "Earlier launcher preparation CPU fixtures omitted colon-bearing real Slurm keys; its PASS did not establish runtime parser compatibility. Preserve that review and these failures unchanged.",
+  "protocol_id": "e57c7c687ae7aecf154f638d6cc76bc034036f27bb1f19153b0a91358bf0734e",
+  "queue": {
+    "raw": "212521|212521|RUNNING\n212276|212276|RUNNING\n",
+    "scope_active": [],
+    "unrelated_jobs_untouched": true
+  },
+  "replacement_gpu_authorized_by_this_report": false,
+  "reviewer_script_sha256": "ef25ba462bd11e502714efcb16c732c6214457698ea2f664d658cc2c77835b07",
+  "schema": 1,
+  "simulation_workers_started": 0,
+  "status": "zero_start_verified",
+  "time": 1796718136.1249595
+}

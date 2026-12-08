@@ -1,0 +1,14 @@
+Traceback (most recent call last):
+  File "/shared/home/jianzhongchen/Projects/SWEEP-Bench-cpu-readback-v2/.tmp/launcher-v1/launch.py", line 307, in <module>
+    elif args.action=='worker':worker(args.stage)
+                               ^^^^^^^^^^^^^^^^^^
+  File "/shared/home/jianzhongchen/Projects/SWEEP-Bench-cpu-readback-v2/.tmp/launcher-v1/launch.py", line 218, in worker
+    raw=query(['scontrol','show','job','-o',f'{r["job_id"]}_{i}']);rows=resources(raw,r,stage,i)
+                                                                        ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/shared/home/jianzhongchen/Projects/SWEEP-Bench-cpu-readback-v2/.tmp/launcher-v1/launch.py", line 187, in resources
+    for k,value in fixed.items():need(v.get(k)==value,'Slurm resource/identity mismatch: '+k)
+                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/shared/home/jianzhongchen/Projects/SWEEP-Bench-cpu-readback-v2/.tmp/launcher-v1/launch.py", line 29, in need
+    if not ok:raise ValueError(msg)
+              ^^^^^^^^^^^^^^^^^^^^^
+ValueError: Slurm resource/identity mismatch: Partition

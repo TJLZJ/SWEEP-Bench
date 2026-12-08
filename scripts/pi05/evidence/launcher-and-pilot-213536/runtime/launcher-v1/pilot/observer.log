@@ -1,0 +1,19 @@
+Traceback (most recent call last):
+  File "/shared/home/jianzhongchen/Projects/SWEEP-Bench-cpu-readback-v2/.tmp/launcher-v1/launch.py", line 308, in <module>
+    else:dispatch(args.stage,args.action)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/shared/home/jianzhongchen/Projects/SWEEP-Bench-cpu-readback-v2/.tmp/launcher-v1/launch.py", line 298, in dispatch
+    follow(stage,r,lambda:stopped['value'])
+  File "/shared/home/jianzhongchen/Projects/SWEEP-Bench-cpu-readback-v2/.tmp/launcher-v1/launch.py", line 254, in follow
+    if not (d/'resource-readback.json').exists():save(d/'resource-readback.json',resource_snapshot(stage,r,account))
+                                                                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/shared/home/jianzhongchen/Projects/SWEEP-Bench-cpu-readback-v2/.tmp/launcher-v1/launch.py", line 237, in resource_snapshot
+    rows=resources(raw,r,stage,partial=True) if raw.strip() else []
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/shared/home/jianzhongchen/Projects/SWEEP-Bench-cpu-readback-v2/.tmp/launcher-v1/launch.py", line 187, in resources
+    for k,value in fixed.items():need(v.get(k)==value,'Slurm resource/identity mismatch: '+k)
+                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/shared/home/jianzhongchen/Projects/SWEEP-Bench-cpu-readback-v2/.tmp/launcher-v1/launch.py", line 29, in need
+    if not ok:raise ValueError(msg)
+              ^^^^^^^^^^^^^^^^^^^^^
+ValueError: Slurm resource/identity mismatch: Partition

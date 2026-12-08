@@ -1,0 +1,12 @@
+{
+  "launcher_profile_sha256": "48335f977760e8913a55242e70ef0d084e667c4d2f3436be11eca19412fd37d8",
+  "launcher_review_sha256": "bc8fb0ab0f1b41e66309cc9ca2370a201de2830b448041979ff1179ca6a5e52c",
+  "matrix_sha256": "83e5fe9759113ac505c2347ea2ff6da75f4a1f7c5079cb3d76d0d0f4b702f43b",
+  "preparation_review": "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/preparation/review.json",
+  "preparation_review_sha256": "edca913b7f1d33773f9417c1bdb8577657e0b1e31bb79ef531f58ced6b076827",
+  "protocol_id": "e57c7c687ae7aecf154f638d6cc76bc034036f27bb1f19153b0a91358bf0734e",
+  "root_authorized": true,
+  "stage": "pilot",
+  "status": "authorized",
+  "user_scope": "Verify candidate then independently retest all18 v0.4 cells; this activation only pilot6 cells36 episodes, max4 concurrent, one submission per cell."
+}
