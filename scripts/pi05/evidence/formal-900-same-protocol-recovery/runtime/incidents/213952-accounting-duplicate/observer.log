@@ -1,0 +1,15 @@
+Traceback (most recent call last):
+  File "/shared/home/jianzhongchen/Projects/SWEEP-Bench-cpu-readback-v2/.tmp/launcher-v2/launch.py", line 331, in <module>
+    else:dispatch(args.stage,args.action)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/shared/home/jianzhongchen/Projects/SWEEP-Bench-cpu-readback-v2/.tmp/launcher-v2/launch.py", line 321, in dispatch
+    follow(stage,r,lambda:stopped['value'])
+  File "/shared/home/jianzhongchen/Projects/SWEEP-Bench-cpu-readback-v2/.tmp/launcher-v2/launch.py", line 276, in follow
+    receipt(stage);account=accounting({r['job_id']:r['indices']},False);queue=owned_queue([r['job_id']])
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/shared/home/jianzhongchen/Projects/SWEEP-Bench-cpu-readback-v2/.tmp/launcher-v2/launch.py", line 67, in accounting
+    need(key in expected and key not in rows,'Unexpected/duplicate/collapsed task')
+  File "/shared/home/jianzhongchen/Projects/SWEEP-Bench-cpu-readback-v2/.tmp/launcher-v2/launch.py", line 32, in need
+    if not ok:raise ValueError(msg)
+              ^^^^^^^^^^^^^^^^^^^^^
+ValueError: Unexpected/duplicate/collapsed task

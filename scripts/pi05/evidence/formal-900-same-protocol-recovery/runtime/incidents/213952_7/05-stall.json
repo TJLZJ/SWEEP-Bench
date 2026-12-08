@@ -1,0 +1,38 @@
+{
+  "reason": "No evaluation progress for 300s; worker_index=31, stepping=True",
+  "time": 1796728102.126695,
+  "processes": {
+    "2098443": {
+      "state": "S",
+      "ppid": 2098369,
+      "pgid": 2098443,
+      "start": 100441580,
+      "wchan": "do_wait",
+      "stack": "PermissionError"
+    },
+    "2098483": {
+      "state": "S",
+      "ppid": 2098443,
+      "pgid": 2098443,
+      "start": 100441627,
+      "wchan": "do_poll.constprop.0",
+      "stack": "PermissionError"
+    },
+    "2104882": {
+      "state": "S",
+      "ppid": 2098443,
+      "pgid": 2098443,
+      "start": 100448256,
+      "wchan": "hrtimer_nanosleep",
+      "stack": "PermissionError"
+    },
+    "2168419": {
+      "state": "S",
+      "ppid": 2104882,
+      "pgid": 2168419,
+      "start": 100518280,
+      "wchan": "do_poll.constprop.0",
+      "stack": "PermissionError"
+    }
+  }
+}

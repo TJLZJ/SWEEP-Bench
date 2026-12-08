@@ -1,0 +1,14 @@
+{
+  "time": 1796730219.9125288,
+  "argv": [
+    "squeue",
+    "-u",
+    "jianzhongchen",
+    "-h",
+    "-o",
+    "%i|%j|%T|%R"
+  ],
+  "returncode": 0,
+  "stdout": "213952_17|sweep-readback-v2-formal|PENDING|(JobArrayTaskLimit)\n213952_16|sweep-readback-v2-formal|RUNNING|node5\n213952_15|sweep-readback-v2-formal|RUNNING|node4\n213952_14|sweep-readback-v2-formal|RUNNING|node4\n213952_13|sweep-readback-v2-formal|RUNNING|node4\n",
+  "stderr": ""
+}

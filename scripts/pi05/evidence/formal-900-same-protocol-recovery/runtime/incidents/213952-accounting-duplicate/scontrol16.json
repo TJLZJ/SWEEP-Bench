@@ -1,0 +1,13 @@
+{
+  "time": 1796730219.9226544,
+  "argv": [
+    "scontrol",
+    "show",
+    "job",
+    "-o",
+    "213952_16"
+  ],
+  "returncode": 0,
+  "stdout": "JobId=214385 ArrayJobId=213952 ArrayTaskId=16 ArrayTaskThrottle=4 JobName=sweep-readback-v2-formal UserId=jianzhongchen(2020) GroupId=jianzhongchen(2020) MCS_label=N/A Priority=5562 Nice=0 Account=lab QOS=normal JobState=RUNNING Reason=None Dependency=(null) Requeue=0 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0 RunTime=00:02:56 TimeLimit=04:00:00 TimeMin=N/A SubmitTime=2026-12-08T18:27:09 EligibleTime=2026-12-08T19:40:43 AccrueTime=2026-12-08T18:27:09 StartTime=2026-12-08T19:40:43 EndTime=2026-12-08T23:40:43 Deadline=N/A SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-12-08T19:40:43 Scheduler=Main Partition=gpu AllocNode:Sid=dev:4073161 ReqNodeList=(null) ExcNodeList=node[2-3] NodeList=node5 BatchHost=node5 NumNodes=1 NumCPUs=8 NumTasks=1 CPUs/Task=8 ReqB:S:C:T=0:0:*:* ReqTRES=cpu=8,mem=64G,node=1,billing=117,gres/gpu=1 AllocTRES=cpu=8,mem=64G,node=1,billing=117,gres/gpu=1 Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=* MinCPUsNode=8 MinMemoryNode=64G MinTmpDiskNode=0 Features=(null) DelayBoot=00:00:00 OverSubscribe=OK Contiguous=0 Licenses=(null) Network=(null) Command=(null) WorkDir=/shared/home/jianzhongchen/Projects/SWEEP-Bench-cpu-readback-v2 Comment=readback-v2-2bddd969c432fd18a4d9a9dadfcbae2e91e01ad5182335947b112961269dfb65  StdErr=/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/launcher-v2/formal/slurm-213952_16.log StdIn=/dev/null StdOut=/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/launcher-v2/formal/slurm-213952_16.log Power= TresPerNode=gres/gpu:1 TresPerTask=cpu:8 \n",
+  "stderr": ""
+}

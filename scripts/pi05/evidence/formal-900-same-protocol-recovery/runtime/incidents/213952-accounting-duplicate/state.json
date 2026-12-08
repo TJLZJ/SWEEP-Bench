@@ -1,0 +1,6 @@
+{
+  "error": "Unexpected/duplicate/collapsed task",
+  "no_retry": true,
+  "status": "needs_attention",
+  "submitted_jobs_preserved": true
+}

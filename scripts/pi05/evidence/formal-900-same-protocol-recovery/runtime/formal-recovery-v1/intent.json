@@ -1,0 +1,112 @@
+{
+  "argv": [
+    "sbatch",
+    "--parsable",
+    "--partition=gpu",
+    "--exclude=node2,node3",
+    "--array=3,7%4",
+    "--gres=gpu:1",
+    "--cpus-per-task=8",
+    "--mem=64G",
+    "--time=04:00:00",
+    "--no-requeue",
+    "--chdir=/shared/home/jianzhongchen/Projects/SWEEP-Bench-cpu-readback-v2",
+    "--job-name=sweep-formal-recovery-v1",
+    "--comment=formal-recovery-8cc5889efcb81445bcfe339a32b37a0868c5de807b570c5bd19ba0c74b241399",
+    "--output=/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/formal-recovery-v1/slurm-%A_%a.log",
+    "--wrap=exec /shared/home/jianzhongchen/Projects/SWEEP-Bench/.venv/bin/python /shared/home/jianzhongchen/Projects/SWEEP-Bench-cpu-readback-v2/.tmp/formal-recovery-v1/recover.py worker"
+  ],
+  "authorization_sha256": "848720d172bc25904755fb7e316a6b417040e9e4a3cd8e9a4c9cbd3a5fb39609",
+  "gate": {
+    "accounting": {
+      "raw": "213952_0|COMPLETED|0:0\n213952_1|COMPLETED|0:0\n213952_2|COMPLETED|0:0\n213952_3|FAILED|75:0\n213952_4|COMPLETED|0:0\n213952_5|COMPLETED|0:0\n213952_6|COMPLETED|0:0\n213952_7|FAILED|75:0\n213952_8|COMPLETED|0:0\n213952_9|COMPLETED|0:0\n213952_10|COMPLETED|0:0\n213952_11|COMPLETED|0:0\n213952_12|COMPLETED|0:0\n213952_13|COMPLETED|0:0\n213952_14|COMPLETED|0:0\n213952_15|COMPLETED|0:0\n213952_16|COMPLETED|0:0\n213952_17|COMPLETED|0:0\n",
+      "rows": {
+        "213952_0": {
+          "exit": "0:0",
+          "state": "COMPLETED"
+        },
+        "213952_1": {
+          "exit": "0:0",
+          "state": "COMPLETED"
+        },
+        "213952_10": {
+          "exit": "0:0",
+          "state": "COMPLETED"
+        },
+        "213952_11": {
+          "exit": "0:0",
+          "state": "COMPLETED"
+        },
+        "213952_12": {
+          "exit": "0:0",
+          "state": "COMPLETED"
+        },
+        "213952_13": {
+          "exit": "0:0",
+          "state": "COMPLETED"
+        },
+        "213952_14": {
+          "exit": "0:0",
+          "state": "COMPLETED"
+        },
+        "213952_15": {
+          "exit": "0:0",
+          "state": "COMPLETED"
+        },
+        "213952_16": {
+          "exit": "0:0",
+          "state": "COMPLETED"
+        },
+        "213952_17": {
+          "exit": "0:0",
+          "state": "COMPLETED"
+        },
+        "213952_2": {
+          "exit": "0:0",
+          "state": "COMPLETED"
+        },
+        "213952_3": {
+          "exit": "75:0",
+          "state": "FAILED"
+        },
+        "213952_4": {
+          "exit": "0:0",
+          "state": "COMPLETED"
+        },
+        "213952_5": {
+          "exit": "0:0",
+          "state": "COMPLETED"
+        },
+        "213952_6": {
+          "exit": "0:0",
+          "state": "COMPLETED"
+        },
+        "213952_7": {
+          "exit": "75:0",
+          "state": "FAILED"
+        },
+        "213952_8": {
+          "exit": "0:0",
+          "state": "COMPLETED"
+        },
+        "213952_9": {
+          "exit": "0:0",
+          "state": "COMPLETED"
+        }
+      }
+    },
+    "queue": {
+      "raw": "214878|214876_1|RUNNING\n214879|214876_2|RUNNING\n214876|214876_3|RUNNING\n214877|214876_0|RUNNING\n214770|214768_1|RUNNING\n214771|214768_2|RUNNING\n214768|214768_3|RUNNING\n214769|214768_0|RUNNING\n",
+      "scope_active": [],
+      "unrelated_jobs_untouched": true
+    }
+  },
+  "indices": [
+    3,
+    7
+  ],
+  "profile_sha256": "8cc5889efcb81445bcfe339a32b37a0868c5de807b570c5bd19ba0c74b241399",
+  "review_sha256": "7c4b82106b9dfacd3b9d4dae9d652b289b70375cf943e628f66ccc646adbc97d",
+  "source_sha256": "dd5b25217cb743ede5dd5783f91d3ca7da4fc3bff4fe17ea84b8bd3b1d4e1300",
+  "time": 1796732159.7168658
+}

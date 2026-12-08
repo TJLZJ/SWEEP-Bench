@@ -1,0 +1,20 @@
+{
+  "time": 1796731888.0219827,
+  "tmux": "sweep-formal-recovery-prepare",
+  "argv": [
+    "env",
+    "-u",
+    "PYTHONHASHSEED",
+    "CUDA_VISIBLE_DEVICES=",
+    "JAX_PLATFORMS=cpu",
+    "PYTHONDONTWRITEBYTECODE=1",
+    "/shared/home/jianzhongchen/Projects/SWEEP-Bench/.venv/bin/python",
+    "-u",
+    "/shared/home/jianzhongchen/Projects/SWEEP-Bench-cpu-readback-v2/.tmp/formal-recovery-v1/recover.py",
+    "prepare"
+  ],
+  "script": "/shared/home/jianzhongchen/Projects/SWEEP-Bench-cpu-readback-v2/.tmp/formal-recovery-v1/prepare-once.sh",
+  "script_sha256": "0be320deee357494dae8e6661a8243e8d819a02b5106bf98d5d57646eac9a70e",
+  "source_sha256": "dd5b25217cb743ede5dd5783f91d3ca7da4fc3bff4fe17ea84b8bd3b1d4e1300",
+  "gpu_submission": false
+}

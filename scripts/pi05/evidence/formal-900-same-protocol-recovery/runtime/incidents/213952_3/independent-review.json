@@ -1,0 +1,225 @@
+{
+  "accounting_snapshot": {
+    "raw": "213952_0|COMPLETED|0:0\n213952_1|COMPLETED|0:0\n213952_2|RUNNING|0:0\n213952_3|FAILED|75:0\n213952_4|RUNNING|0:0\n213952_5|RUNNING|0:0\n213952_6|RUNNING|0:0\n213952_7|PENDING|0:0\n213952_8|PENDING|0:0\n213952_9|PENDING|0:0\n213952_10|PENDING|0:0\n213952_11|PENDING|0:0\n213952_12|PENDING|0:0\n213952_13|PENDING|0:0\n213952_14|PENDING|0:0\n213952_15|PENDING|0:0\n213952_16|PENDING|0:0\n213952_17|PENDING|0:0\n",
+    "rows": {
+      "213952_0": {
+        "exit": "0:0",
+        "state": "COMPLETED"
+      },
+      "213952_1": {
+        "exit": "0:0",
+        "state": "COMPLETED"
+      },
+      "213952_10": {
+        "exit": "0:0",
+        "state": "PENDING"
+      },
+      "213952_11": {
+        "exit": "0:0",
+        "state": "PENDING"
+      },
+      "213952_12": {
+        "exit": "0:0",
+        "state": "PENDING"
+      },
+      "213952_13": {
+        "exit": "0:0",
+        "state": "PENDING"
+      },
+      "213952_14": {
+        "exit": "0:0",
+        "state": "PENDING"
+      },
+      "213952_15": {
+        "exit": "0:0",
+        "state": "PENDING"
+      },
+      "213952_16": {
+        "exit": "0:0",
+        "state": "PENDING"
+      },
+      "213952_17": {
+        "exit": "0:0",
+        "state": "PENDING"
+      },
+      "213952_2": {
+        "exit": "0:0",
+        "state": "RUNNING"
+      },
+      "213952_3": {
+        "exit": "75:0",
+        "state": "FAILED"
+      },
+      "213952_4": {
+        "exit": "0:0",
+        "state": "RUNNING"
+      },
+      "213952_5": {
+        "exit": "0:0",
+        "state": "RUNNING"
+      },
+      "213952_6": {
+        "exit": "0:0",
+        "state": "RUNNING"
+      },
+      "213952_7": {
+        "exit": "0:0",
+        "state": "PENDING"
+      },
+      "213952_8": {
+        "exit": "0:0",
+        "state": "PENDING"
+      },
+      "213952_9": {
+        "exit": "0:0",
+        "state": "PENDING"
+      }
+    }
+  },
+  "blocked_step_inferred": 6,
+  "cell_index": 3,
+  "classification": "native_camera_cpu_readback_stall",
+  "complete_cell": false,
+  "condition": {
+    "E": 10,
+    "episode_seed": 10036,
+    "mode": "async",
+    "seed_batch": 10000,
+    "v": 0.4
+  },
+  "evidence": {
+    "driver_waiting_for_worker": true,
+    "last_completed_policy_errors": 0,
+    "last_completed_policy_predictions": 351,
+    "last_completed_policy_resets": 36,
+    "native_cpp_stack_available": false,
+    "no_recorded_oom": true,
+    "python_stack": "cpu_readback.py:59 while evaluating native get_picture before owning_array frame",
+    "resource_samples": 498,
+    "sampled_gpu_peak_mib": 10975,
+    "sampled_rss_peak_bytes": 17402232832,
+    "server_idle_at_capture": true,
+    "slurm_status_not_oom": true,
+    "specific_camera_texture_available": false
+  },
+  "excluded_completed_partial_episodes": 36,
+  "exit_code": "75:0",
+  "failed_episode_seed": 10036,
+  "files_sha256": {
+    "/shared/home/jianzhongchen/Projects/SWEEP-Bench-cpu-readback-v2/scripts/pi05/cpu_readback.py": "6549f03dcf76ca2dc49402a37c2776a8af9d5cd44e7b984db9b1c9ba35a33ca7",
+    "/shared/home/jianzhongchen/Projects/SWEEP-Bench-cpu-readback-v2/scripts/pi05/evaluate.py": "306a2aa913e29da3408e1915df3c4eaab40f7b2e80e7481f7e773f5e1ff76a48",
+    "/shared/home/jianzhongchen/Projects/SWEEP-Bench-cpu-readback-v2/scripts/pi05/recovery_monitor.py": "95aa828e8e749454e713844319a29118e6f37c427a0ed847e23310fb1cab8f1f",
+    "/shared/home/jianzhongchen/Projects/SWEEP-Bench-cpu-readback-v2/scripts/pi05/transport_v2.py": "5989c9ef832a679cf9706ec1ecd4439e708d3a793c60b1ce3445a253f817ae9b",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/contracts/formal.json": "3421e91459a5f01c3752fd3c11dbd6abce33e5bda4a757c018b84314d3f0c45a",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/formal/attempts/213952_3/diagnostics/1964513.stack.log": "9bea003e0fd549df0c93323df23e7a6e5d4dd21758b6ee619d0db8d560e74998",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/formal/attempts/213952_3/diagnostics/1971042.stack.log": "89975373898e0a13315f343df9d53b90c9762ea6921d680d79109e2626838a43",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/formal/attempts/213952_3/diagnostics/2040879.stack.log": "038d31ebae579e5204651fd1d698311067fff9406cc21ab819442aa0093cd2c7",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/formal/attempts/213952_3/diagnostics/stall.json": "a2bcbfea377bb71710dd5b3777e0fc1b831a16d9832d2a3f237d4d71bf400aca",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/formal/attempts/213952_3/exit.json": "5ad2ae8a53b4f71aab9e06d3c8de2161cd5d4e2f93516fd23c84ddd2ae2b3ee0",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/formal/attempts/213952_3/gpu.json": "3a5e186ce9c3f1b7de4203c832a9efe65cc2ee3ada8a6d7068f3d6feb867a219",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/formal/attempts/213952_3/resources.jsonl": "b5dab1cf40f650261bc72401105d5f5e65b190f5bd0a0579f69adc1fee519f54",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/formal/attempts/213952_3/started.json": "0d53e7128e5f7a57a587373396d5947a4d34577537f3244ad4f00e47fe0bb864",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/formal/attempts/213952_3/watchdog.json": "96100a183ebd2eab910904e487123fdcfe471fd7626e79b561fc67f5fbc60b0c",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/formal/claims/3.json": "fd316fd9bf4bf251a652f86ce1bea0f1fd003a6befd5b5be9b18c0e50c17f992",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/formal/evaluations/213952_3-async-e10-s10000-v0.4/episodes/progress.json": "9fda765060ff37ca24cf9f4ca31f182d95a3d8c0acd2bdb7615d2ad732d23ab3",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/formal/evaluations/213952_3-async-e10-s10000-v0.4/episodes/workers/episode_0036.log": "43932d6bd7f6a3a13b4c9a9b9a44763b11db6b346338789ec2bcb70b4333f65c",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/formal/evaluations/213952_3-async-e10-s10000-v0.4/episodes/workers/episode_0036/initial-images/10036-fixed_cam.png": "9e4503770ff432146ebc851f2a3f8e0e2997dc6d0f05fade6f6f9d0a29612c2c",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/formal/evaluations/213952_3-async-e10-s10000-v0.4/episodes/workers/episode_0036/initial-images/10036-wrist_cam.png": "e23b34ae2df2013a6d57f998e2e454987e1b85fbcc42bd15141e3b72ee05e3a0",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/formal/evaluations/213952_3-async-e10-s10000-v0.4/episodes/workers/episode_0036/initial-states.jsonl": "773338350b2dac3320d87f2c91c4bebc9f91f51c75dbce67ff56674e9abb31ae",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/formal/evaluations/213952_3-async-e10-s10000-v0.4/episodes/workers/episode_0036/trace.jsonl": "6b8312e7d7ba0ea1bc3b849b6d61182413d853587b4a0c31e1dc7cf437624455",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/formal/evaluations/213952_3-async-e10-s10000-v0.4/episodes/workers/episode_0036/transport-start.json": "ed8ff63cf81ec0dec23aea9a6c978812390762d99063c0d75d154f32e9616000",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/formal/evaluations/213952_3-async-e10-s10000-v0.4/policy-info.json": "f030b03bdb8564b06e475ad0740208cf54a1ba0e4c7a794a7e03dad298a1854d",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/formal/evaluations/213952_3-async-e10-s10000-v0.4/server.log": "387905d6f842480618cf7be0485541e6aa6cd1a1ef76a23ee8ead1b5b25db82b",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/incidents/213952_3/00-started.json": "0d53e7128e5f7a57a587373396d5947a4d34577537f3244ad4f00e47fe0bb864",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/incidents/213952_3/01-exit.json": "5ad2ae8a53b4f71aab9e06d3c8de2161cd5d4e2f93516fd23c84ddd2ae2b3ee0",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/incidents/213952_3/02-gpu.json": "3a5e186ce9c3f1b7de4203c832a9efe65cc2ee3ada8a6d7068f3d6feb867a219",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/incidents/213952_3/03-watchdog.json": "96100a183ebd2eab910904e487123fdcfe471fd7626e79b561fc67f5fbc60b0c",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/incidents/213952_3/04-resources.jsonl": "b5dab1cf40f650261bc72401105d5f5e65b190f5bd0a0579f69adc1fee519f54",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/incidents/213952_3/05-stall.json": "a2bcbfea377bb71710dd5b3777e0fc1b831a16d9832d2a3f237d4d71bf400aca",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/incidents/213952_3/06-policy-info.json": "f030b03bdb8564b06e475ad0740208cf54a1ba0e4c7a794a7e03dad298a1854d",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/incidents/213952_3/07-server.log": "387905d6f842480618cf7be0485541e6aa6cd1a1ef76a23ee8ead1b5b25db82b",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/incidents/213952_3/08-progress.json": "9fda765060ff37ca24cf9f4ca31f182d95a3d8c0acd2bdb7615d2ad732d23ab3",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/incidents/213952_3/09-trace.jsonl": "6b8312e7d7ba0ea1bc3b849b6d61182413d853587b4a0c31e1dc7cf437624455",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/incidents/213952_3/10-initial-states.jsonl": "773338350b2dac3320d87f2c91c4bebc9f91f51c75dbce67ff56674e9abb31ae",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/incidents/213952_3/11-transport-start.json": "ed8ff63cf81ec0dec23aea9a6c978812390762d99063c0d75d154f32e9616000",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/incidents/213952_3/12-episode_0036.log": "43932d6bd7f6a3a13b4c9a9b9a44763b11db6b346338789ec2bcb70b4333f65c",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/incidents/213952_3/13-10036-fixed_cam.png": "9e4503770ff432146ebc851f2a3f8e0e2997dc6d0f05fade6f6f9d0a29612c2c",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/incidents/213952_3/14-10036-wrist_cam.png": "e23b34ae2df2013a6d57f998e2e454987e1b85fbcc42bd15141e3b72ee05e3a0",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/incidents/213952_3/15-1971042.stack.log": "89975373898e0a13315f343df9d53b90c9762ea6921d680d79109e2626838a43",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/incidents/213952_3/16-1964513.stack.log": "9bea003e0fd549df0c93323df23e7a6e5d4dd21758b6ee619d0db8d560e74998",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/incidents/213952_3/17-2040879.stack.log": "038d31ebae579e5204651fd1d698311067fff9406cc21ab819442aa0093cd2c7",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/incidents/213952_3/report.json": "44b9cfedf81199d184f312410a33111b92c98b77d26edbe2b5844d442147177a",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/launcher-v2/formal/authorization.json": "39045b2ca6dfd6d8807982b2bfe2b6b115b9ceca4ebe1d7713d60a5514433624",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/launcher-v2/formal/receipt.json": "b231cf068746b31b954d52f107c99761dc402c8eb6c1152700d9166a9404849f",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/launcher-v2/formal/workers/213952_3.json": "6342f9775944ba01f54272ef10db88795d033deb7102c9132b3553165ca9ab8e",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/pilot/review.json": "3964b85397e6b10d671da99cce422c8d597b8c890b2a76911a8df1ff213a77f5"
+  },
+  "full_partial_artifact_bytes_rehashed_by_this_review": false,
+  "full_partial_artifact_manifest_sha256": "44b9cfedf81199d184f312410a33111b92c98b77d26edbe2b5844d442147177a",
+  "full_partial_manifest_count": 578,
+  "job": "213952_3",
+  "last_returned_step": 5,
+  "limitations": [
+    "Python stack locates the native call boundary, not the internal C++/Vulkan cause.",
+    "No recorded OOM plus bounded samples does not exclude unobserved resource transients.",
+    "The36-episode pilot had a fresh server and six episodes per cell; formal failure followed36 completed episodes with different allocation/scheduling. This shows the candidate does not eliminate all stalls, not which difference caused it.",
+    "No complete50-episode result exists for this cell; all36 partial episodes are excluded from accepted metrics."
+  ],
+  "live_core_sdk_files_verified": 609,
+  "matrix_sha256": "3421e91459a5f01c3752fd3c11dbd6abce33e5bda4a757c018b84314d3f0c45a",
+  "original_claim_unchanged": true,
+  "original_index": 219,
+  "other_jobs_preserved": true,
+  "pilot_same_condition_seed": {
+    "completed_length": 88,
+    "hardware_scheduling_equivalence_asserted": false,
+    "job": "213536_3",
+    "persistent_server_history_equivalent": false,
+    "seed": 10036,
+    "strict_scene_physics_equal": true,
+    "views": {
+      "fixed_cam": {
+        "changed_pixel_fraction": 0.0,
+        "changed_pixels": 0,
+        "max_abs": 0,
+        "mean_abs": 0.0,
+        "sum_abs": 0
+      },
+      "wrist_cam": {
+        "changed_pixel_fraction": 0.0,
+        "changed_pixels": 0,
+        "max_abs": 0,
+        "mean_abs": 0.0,
+        "sum_abs": 0
+      }
+    }
+  },
+  "protocol_id": "e57c7c687ae7aecf154f638d6cc76bc034036f27bb1f19153b0a91358bf0734e",
+  "queue_snapshot": {
+    "raw": "213952|213952_7|PENDING\n213952|213952_8|PENDING\n213952|213952_9|PENDING\n213952|213952_10|PENDING\n213952|213952_11|PENDING\n213952|213952_12|PENDING\n213952|213952_13|PENDING\n213952|213952_14|PENDING\n213952|213952_15|PENDING\n213952|213952_16|PENDING\n213952|213952_17|PENDING\n213992|213952_6|RUNNING\n213991|213952_5|RUNNING\n213990|213952_4|RUNNING\n213993|213993|RUNNING\n213955|213952_2|RUNNING\n213565|213565|RUNNING\n",
+    "scope_active": [
+      "213952|213952_7|PENDING",
+      "213952|213952_8|PENDING",
+      "213952|213952_9|PENDING",
+      "213952|213952_10|PENDING",
+      "213952|213952_11|PENDING",
+      "213952|213952_12|PENDING",
+      "213952|213952_13|PENDING",
+      "213952|213952_14|PENDING",
+      "213952|213952_15|PENDING",
+      "213952|213952_16|PENDING",
+      "213952|213952_17|PENDING",
+      "213992|213952_6|RUNNING",
+      "213991|213952_5|RUNNING",
+      "213990|213952_4|RUNNING",
+      "213955|213952_2|RUNNING"
+    ],
+    "unrelated_jobs_untouched": true
+  },
+  "recovery_authorized_by_this_report": false,
+  "reviewer_source_sha256": "a75d43ebe4cfb06d58fa7ad43a8825190688965bcbc98d6bfbac0c27aa005d09",
+  "schema": 1,
+  "selected_incident_snapshots_verified": 18,
+  "status": "independently_classified_infrastructure_failure",
+  "time": 1796726917.4502656
+}

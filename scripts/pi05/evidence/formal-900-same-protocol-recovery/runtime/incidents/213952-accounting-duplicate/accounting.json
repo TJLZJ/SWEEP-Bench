@@ -1,0 +1,17 @@
+{
+  "time": 1796730219.8053012,
+  "argv": [
+    "sacct",
+    "--array",
+    "-X",
+    "-n",
+    "-P",
+    "-j",
+    "213952",
+    "-o",
+    "JobID%64,State%40,ExitCode,NodeList,Elapsed"
+  ],
+  "returncode": 0,
+  "stdout": "213952_0|COMPLETED|0:0|node4|00:17:05\n213952_1|COMPLETED|0:0|node4|00:17:38\n213952_2|COMPLETED|0:0|node4|00:23:09\n213952_3|FAILED|75:0|node4|00:17:07\n213952_4|COMPLETED|0:0|node4|00:22:25\n213952_5|COMPLETED|0:0|node4|00:16:53\n213952_6|COMPLETED|0:0|node4|00:20:14\n213952_7|FAILED|75:0|node4|00:18:06\n213952_8|COMPLETED|0:0|node4|00:19:38\n213952_9|COMPLETED|0:0|node4|00:21:37\n213952_10|COMPLETED|0:0|node4|00:19:54\n213952_11|COMPLETED|0:0|node4|00:20:18\n213952_12|COMPLETED|0:0|node4|00:19:55\n213952_13|RUNNING|0:0|node4|00:17:05\n213952_14|RUNNING|0:0|node4|00:17:01\n213952_15|RUNNING|0:0|node4|00:14:56\n213952_16|RUNNING|0:0|node5|00:02:56\n213952_16|PENDING|0:0|None assigned|00:00:00\n213952_17|PENDING|0:0|None assigned|00:00:00\n",
+  "stderr": ""
+}

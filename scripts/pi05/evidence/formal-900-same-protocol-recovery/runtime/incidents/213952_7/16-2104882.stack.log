@@ -1,0 +1,6 @@
+Current thread 0x000078b7c27e3740 (most recent call first):
+  File "/shared/cache/uv-python/cpython-3.12.14-linux-x86_64-gnu/lib/python3.12/subprocess.py", line 2047 in _wait
+  File "/shared/cache/uv-python/cpython-3.12.14-linux-x86_64-gnu/lib/python3.12/subprocess.py", line 1264 in wait
+  File "/shared/home/jianzhongchen/Projects/SWEEP-Bench-cpu-readback-v2/scripts/pi05/evaluate_isolated.py", line 50 in run_worker
+  File "/shared/home/jianzhongchen/Projects/SWEEP-Bench-cpu-readback-v2/scripts/pi05/evaluate_isolated.py", line 148 in main
+  File "/shared/home/jianzhongchen/Projects/SWEEP-Bench-cpu-readback-v2/scripts/pi05/evaluate_isolated.py", line 161 in <module>

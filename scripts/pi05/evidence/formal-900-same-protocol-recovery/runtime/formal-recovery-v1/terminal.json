@@ -1,0 +1,16 @@
+{
+  "accounting": {
+    "raw": "214963_3|COMPLETED|0:0\n214963_7|COMPLETED|0:0\n",
+    "rows": {
+      "214963_3": {
+        "exit": "0:0",
+        "state": "COMPLETED"
+      },
+      "214963_7": {
+        "exit": "0:0",
+        "state": "COMPLETED"
+      }
+    }
+  },
+  "receipt_sha256": "44485249e704988d57289390c54191326e1f09d4c498d8dd54bb68007f80299b"
+}

@@ -1,0 +1,133 @@
+{
+  "artifact_audit_sha256": "956dce3d4596f4b9ca7320d1fb09071e58055175dee18db9a5b60ddd29588d78",
+  "artifact_files_verified": 13700,
+  "budget": {
+    "additional_submissions_per_approved_failed_cell": 1,
+    "automatic_retry": false,
+    "complete_cells_rerun": false,
+    "max_total_formal_submissions_per_cell": 2,
+    "original_contract_max_submissions_per_cell": 1,
+    "partial_episodes_combined": false
+  },
+  "checkpoint_id": "b0cd6733571218855cd26eb16ab05668db670a17cc9a6816d7159f0ae2507c88",
+  "code_review_sha256": "070502b4f59545ad1b1a8909b19097e88594d185a332fe2f3c42deea26cb9577",
+  "complete_video_checks": 800,
+  "excluded_partial_episodes": 67,
+  "failure_review_sha256": {
+    "3": "3bfd0fe72851cd7e1a04b008362dceaf1838a4d2c25fca9dff5f0709a991f2a3",
+    "7": "7efc388063ffc60abfbc926d63afec6df792f2807e651d032987d6a4de9334ca"
+  },
+  "limitations": [
+    "Full900-episode/18-cell acceptance awaits both supplemental complete50 results and independent final verification.",
+    "Root must separately authorize the exact frozen profile; this report submits no jobs.",
+    "Runtime originalClaim and newreceipt binding, all terminal failures and final statistics must be reviewed again after execution."
+  ],
+  "matrix_sha256": "3421e91459a5f01c3752fd3c11dbd6abce33e5bda4a757c018b84314d3f0c45a",
+  "original_accounting": {
+    "raw": "213952_0|COMPLETED|0:0\n213952_1|COMPLETED|0:0\n213952_2|COMPLETED|0:0\n213952_3|FAILED|75:0\n213952_4|COMPLETED|0:0\n213952_5|COMPLETED|0:0\n213952_6|COMPLETED|0:0\n213952_7|FAILED|75:0\n213952_8|COMPLETED|0:0\n213952_9|COMPLETED|0:0\n213952_10|COMPLETED|0:0\n213952_11|COMPLETED|0:0\n213952_12|COMPLETED|0:0\n213952_13|COMPLETED|0:0\n213952_14|COMPLETED|0:0\n213952_15|COMPLETED|0:0\n213952_16|COMPLETED|0:0\n213952_17|COMPLETED|0:0\n",
+    "rows": {
+      "213952_0": {
+        "exit": "0:0",
+        "state": "COMPLETED"
+      },
+      "213952_1": {
+        "exit": "0:0",
+        "state": "COMPLETED"
+      },
+      "213952_10": {
+        "exit": "0:0",
+        "state": "COMPLETED"
+      },
+      "213952_11": {
+        "exit": "0:0",
+        "state": "COMPLETED"
+      },
+      "213952_12": {
+        "exit": "0:0",
+        "state": "COMPLETED"
+      },
+      "213952_13": {
+        "exit": "0:0",
+        "state": "COMPLETED"
+      },
+      "213952_14": {
+        "exit": "0:0",
+        "state": "COMPLETED"
+      },
+      "213952_15": {
+        "exit": "0:0",
+        "state": "COMPLETED"
+      },
+      "213952_16": {
+        "exit": "0:0",
+        "state": "COMPLETED"
+      },
+      "213952_17": {
+        "exit": "0:0",
+        "state": "COMPLETED"
+      },
+      "213952_2": {
+        "exit": "0:0",
+        "state": "COMPLETED"
+      },
+      "213952_3": {
+        "exit": "75:0",
+        "state": "FAILED"
+      },
+      "213952_4": {
+        "exit": "0:0",
+        "state": "COMPLETED"
+      },
+      "213952_5": {
+        "exit": "0:0",
+        "state": "COMPLETED"
+      },
+      "213952_6": {
+        "exit": "0:0",
+        "state": "COMPLETED"
+      },
+      "213952_7": {
+        "exit": "75:0",
+        "state": "FAILED"
+      },
+      "213952_8": {
+        "exit": "0:0",
+        "state": "COMPLETED"
+      },
+      "213952_9": {
+        "exit": "0:0",
+        "state": "COMPLETED"
+      }
+    }
+  },
+  "original_queue": {
+    "raw": "214878|214876_1|RUNNING\n214879|214876_2|RUNNING\n214876|214876_3|RUNNING\n214877|214876_0|RUNNING\n214770|214768_1|RUNNING\n214771|214768_2|RUNNING\n214768|214768_3|RUNNING\n214769|214768_0|RUNNING\n",
+    "scope_active": [],
+    "unrelated_jobs_untouched": true
+  },
+  "preserved_cells": 16,
+  "preserved_episodes": 800,
+  "preserved_summary_sha256": "96fb470633110469cc7b740c9bc051df2c4ab5769b5da567d2d87227b6d138b1",
+  "profile_sha256": "8cc5889efcb81445bcfe339a32b37a0868c5de807b570c5bd19ba0c74b241399",
+  "protocol_id": "e57c7c687ae7aecf154f638d6cc76bc034036f27bb1f19153b0a91358bf0734e",
+  "reviewer_script_sha256": "9a2eceb635f3e803552c338c98e56b9506cdd72c87e353366d000965649945aa",
+  "schema": 1,
+  "scope": "terminal_profile_prelaunch_review_not_final_runtime",
+  "source_sha256": "dd5b25217cb743ede5dd5783f91d3ca7da4fc3bff4fe17ea84b8bd3b1d4e1300",
+  "status": "passed",
+  "targets": [
+    3,
+    7
+  ],
+  "time": 1796732116.425519,
+  "training_step": 8000,
+  "transport_receipts_verified": 800,
+  "verified": [
+    "All18 original jobs terminal and offqueue;16 complete routes unchanged and only exact3/7 native stalls selected.",
+    "Every preserved output/audit/claim/worker proof and every bound failed artifact was freshly hashed.",
+    "Original numerical protocol/matrix/checkpoint/source/claims remain frozen.",
+    "Preserved800 videos20Hz/full-frame-count and800 five-camera transport receipts verified; available strict initial pairing recomputed.",
+    "One supplemental attempt per target means total formal submissions2, all other cells1; failure partial67 excluded.",
+    "No authorization/intent/receipt or supplemental GPU submission exists at review time."
+  ]
+}

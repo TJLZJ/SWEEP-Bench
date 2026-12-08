@@ -1,0 +1,10 @@
+{
+  "authorization_sha256": "848720d172bc25904755fb7e316a6b417040e9e4a3cd8e9a4c9cbd3a5fb39609",
+  "index": 7,
+  "job": "214963_7",
+  "matrix_sha256": "3421e91459a5f01c3752fd3c11dbd6abce33e5bda4a757c018b84314d3f0c45a",
+  "max_submissions": 1,
+  "original_claim": "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/formal/claims/7.json",
+  "original_claim_sha256": "f83caf58cc2c5c1f8734b2fa53516404c2466786fb6be03f59a3a7bcef4b9b96",
+  "receipt_sha256": "44485249e704988d57289390c54191326e1f09d4c498d8dd54bb68007f80299b"
+}

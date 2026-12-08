@@ -1,0 +1,9 @@
+{
+  "automatic_retry": false,
+  "returncode": 75,
+  "sampled_gpu_peak_mib": 10975,
+  "sampled_rss_peak_bytes": 17402232832,
+  "samples": 498,
+  "status": "stalled",
+  "time": 1796726657.4345665
+}

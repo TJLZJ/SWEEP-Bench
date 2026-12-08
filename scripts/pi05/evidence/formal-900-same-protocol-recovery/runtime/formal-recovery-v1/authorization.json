@@ -1,0 +1,13 @@
+{
+  "indices": [
+    3,
+    7
+  ],
+  "max_total_formal_submissions_per_cell": 2,
+  "profile_sha256": "8cc5889efcb81445bcfe339a32b37a0868c5de807b570c5bd19ba0c74b241399",
+  "protocol_id": "e57c7c687ae7aecf154f638d6cc76bc034036f27bb1f19153b0a91358bf0734e",
+  "review_sha256": "7c4b82106b9dfacd3b9d4dae9d652b289b70375cf943e628f66ccc646adbc97d",
+  "root_authorized": true,
+  "scope": "Exactly one additional complete50-episode attempt for each independently classified native-stall cell3/7; preserve all16 complete800 and exclude67 partial episodes; same numerical protocol, source and checkpoint; no third submission and no retry for policy failure or low success.",
+  "status": "authorized"
+}

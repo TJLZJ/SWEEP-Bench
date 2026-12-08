@@ -1,0 +1,13 @@
+{
+  "device": "cuda:0",
+  "expected_cameras": [
+    "hand_camera",
+    "head_camera",
+    "side_camera_minus_y",
+    "side_camera_plus_y",
+    "wrist_camera"
+  ],
+  "pci": "0000:98:00.0",
+  "schema": "cpu_owned_to_original_render_cuda_v1",
+  "sdk_get_picture_sha256": "240f6890304eece248d84cd11bd2caf11931848f8c4bb2a7e9f0104ec8092d86"
+}

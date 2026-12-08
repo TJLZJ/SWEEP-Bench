@@ -1,0 +1,13 @@
+{
+  "cells": 18,
+  "episodes": 900,
+  "files_sha256": {
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/formal-recovery-v1/final/budget.json": "a12938d35630f608c181beca6f7b7fb4cf7a5dbc609eed99d7b2ca36193f7335",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/formal-recovery-v1/final/routes.json": "2c517d278936834ddef10110369053933fcdb5f20292adf2e9cff558083ba07c",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/formal-recovery-v1/final/summary.json": "72a99437282336bab5430d3dd3f1ce7e8ffc8077ebc85fda57ed819ebba973a2"
+  },
+  "profile_sha256": "8cc5889efcb81445bcfe339a32b37a0868c5de807b570c5bd19ba0c74b241399",
+  "protocol_id": "e57c7c687ae7aecf154f638d6cc76bc034036f27bb1f19153b0a91358bf0734e",
+  "receipt_sha256": "44485249e704988d57289390c54191326e1f09d4c498d8dd54bb68007f80299b",
+  "status": "complete_pending_independent_review"
+}

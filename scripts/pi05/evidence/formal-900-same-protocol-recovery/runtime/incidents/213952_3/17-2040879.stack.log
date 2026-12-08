@@ -1,0 +1,19 @@
+Thread 0x000076dbf7fff6c0 (most recent call first):
+  File "/shared/cache/uv-python/cpython-3.12.14-linux-x86_64-gnu/lib/python3.12/threading.py", line 359 in wait
+  File "/shared/cache/uv-python/cpython-3.12.14-linux-x86_64-gnu/lib/python3.12/threading.py", line 655 in wait
+  File "/shared/home/jianzhongchen/Projects/SWEEP-Bench/.venv/lib/python3.12/site-packages/tqdm/_monitor.py", line 69 in run
+  File "/shared/cache/uv-python/cpython-3.12.14-linux-x86_64-gnu/lib/python3.12/threading.py", line 1075 in _bootstrap_inner
+  File "/shared/cache/uv-python/cpython-3.12.14-linux-x86_64-gnu/lib/python3.12/threading.py", line 1032 in _bootstrap
+
+Current thread 0x000076dfaad33740 (most recent call first):
+  File "/shared/home/jianzhongchen/Projects/SWEEP-Bench-cpu-readback-v2/scripts/pi05/cpu_readback.py", line 59 in cpu_readback
+  File "/shared/home/jianzhongchen/Projects/SWEEP-Bench-cpu-readback-v2/scripts/pi05/transport_v2.py", line 35 in read
+  File "/shared/home/jianzhongchen/Projects/SWEEP-Bench/.venv/lib/python3.12/site-packages/mani_skill/sensors/camera.py", line 222 in get_obs
+  File "/shared/home/jianzhongchen/Projects/SWEEP-Bench/.venv/lib/python3.12/site-packages/mani_skill/envs/sapien_env.py", line 612 in _get_obs_sensor_data
+  File "/shared/home/jianzhongchen/Projects/SWEEP-Bench/.venv/lib/python3.12/site-packages/mani_skill/envs/sapien_env.py", line 633 in _get_obs_with_sensor_data
+  File "/shared/home/jianzhongchen/Projects/SWEEP-Bench/.venv/lib/python3.12/site-packages/mani_skill/envs/sapien_env.py", line 532 in get_obs
+  File "/shared/home/jianzhongchen/Projects/SWEEP-Bench/.venv/lib/python3.12/site-packages/mani_skill/envs/sapien_env.py", line 1047 in step
+  File "/shared/home/jianzhongchen/Projects/SWEEP-Bench/.venv/lib/python3.12/site-packages/gymnasium/wrappers/order_enforcing.py", line 56 in step
+  File "/shared/home/jianzhongchen/Projects/SWEEP-Bench/.venv/lib/python3.12/site-packages/mani_skill/utils/registration.py", line 161 in step
+  File "/shared/home/jianzhongchen/Projects/SWEEP-Bench-cpu-readback-v2/scripts/pi05/evaluate.py", line 150 in main
+  File "/shared/home/jianzhongchen/Projects/SWEEP-Bench-cpu-readback-v2/scripts/pi05/evaluate.py", line 173 in <module>

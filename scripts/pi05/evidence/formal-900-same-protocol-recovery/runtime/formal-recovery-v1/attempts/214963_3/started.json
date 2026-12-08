@@ -1,0 +1,11 @@
+{
+  "index": 3,
+  "job": "214963_3",
+  "matrix_sha256": "3421e91459a5f01c3752fd3c11dbd6abce33e5bda4a757c018b84314d3f0c45a",
+  "output": "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/formal/evaluations/214963_3-async-e10-s10000-v0.4",
+  "protocol_id": "e57c7c687ae7aecf154f638d6cc76bc034036f27bb1f19153b0a91358bf0734e",
+  "receipt_sha256": "44485249e704988d57289390c54191326e1f09d4c498d8dd54bb68007f80299b",
+  "resource_readback": "JobId=214964 ArrayJobId=214963 ArrayTaskId=3 ArrayTaskThrottle=4 JobName=sweep-formal-recovery-v1 UserId=jianzhongchen(2020) GroupId=jianzhongchen(2020) MCS_label=N/A Priority=5555 Nice=0 Account=lab QOS=normal JobState=RUNNING Reason=None Dependency=(null) Requeue=0 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0 RunTime=00:00:01 TimeLimit=04:00:00 TimeMin=N/A SubmitTime=2026-12-08T20:15:59 EligibleTime=2026-12-08T20:15:59 AccrueTime=2026-12-08T20:15:59 StartTime=2026-12-08T20:15:59 EndTime=2026-12-09T00:15:59 Deadline=N/A SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-12-08T20:15:59 Scheduler=Main Partition=gpu AllocNode:Sid=dev:595865 ReqNodeList=(null) ExcNodeList=node[2-3] NodeList=node5 BatchHost=node5 NumNodes=1 NumCPUs=8 NumTasks=1 CPUs/Task=8 ReqB:S:C:T=0:0:*:* ReqTRES=cpu=8,mem=64G,node=1,billing=117,gres/gpu=1 AllocTRES=cpu=8,mem=64G,node=1,billing=117,gres/gpu=1 Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=* MinCPUsNode=8 MinMemoryNode=64G MinTmpDiskNode=0 Features=(null) DelayBoot=00:00:00 OverSubscribe=OK Contiguous=0 Licenses=(null) Network=(null) Command=(null) WorkDir=/shared/home/jianzhongchen/Projects/SWEEP-Bench-cpu-readback-v2 Comment=formal-recovery-8cc5889efcb81445bcfe339a32b37a0868c5de807b570c5bd19ba0c74b241399  StdErr=/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/formal-recovery-v1/slurm-214963_3.log StdIn=/dev/null StdOut=/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/formal-recovery-v1/slurm-214963_3.log Power= TresPerNode=gres/gpu:1 TresPerTask=cpu:8 \n",
+  "source_root": "/shared/home/jianzhongchen/Projects/SWEEP-Bench-cpu-readback-v2",
+  "time": 1796732160.6772084
+}

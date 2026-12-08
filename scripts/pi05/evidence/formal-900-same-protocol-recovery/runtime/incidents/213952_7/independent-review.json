@@ -1,0 +1,203 @@
+{
+  "accounting_snapshot": {
+    "raw": "213952_0|COMPLETED|0:0\n213952_1|COMPLETED|0:0\n213952_2|COMPLETED|0:0\n213952_3|FAILED|75:0\n213952_4|COMPLETED|0:0\n213952_5|COMPLETED|0:0\n213952_6|COMPLETED|0:0\n213952_7|FAILED|75:0\n213952_8|RUNNING|0:0\n213952_9|RUNNING|0:0\n213952_10|RUNNING|0:0\n213952_11|RUNNING|0:0\n213952_12|PENDING|0:0\n213952_13|PENDING|0:0\n213952_14|PENDING|0:0\n213952_15|PENDING|0:0\n213952_16|PENDING|0:0\n213952_17|PENDING|0:0\n",
+    "rows": {
+      "213952_0": {
+        "exit": "0:0",
+        "state": "COMPLETED"
+      },
+      "213952_1": {
+        "exit": "0:0",
+        "state": "COMPLETED"
+      },
+      "213952_10": {
+        "exit": "0:0",
+        "state": "RUNNING"
+      },
+      "213952_11": {
+        "exit": "0:0",
+        "state": "RUNNING"
+      },
+      "213952_12": {
+        "exit": "0:0",
+        "state": "PENDING"
+      },
+      "213952_13": {
+        "exit": "0:0",
+        "state": "PENDING"
+      },
+      "213952_14": {
+        "exit": "0:0",
+        "state": "PENDING"
+      },
+      "213952_15": {
+        "exit": "0:0",
+        "state": "PENDING"
+      },
+      "213952_16": {
+        "exit": "0:0",
+        "state": "PENDING"
+      },
+      "213952_17": {
+        "exit": "0:0",
+        "state": "PENDING"
+      },
+      "213952_2": {
+        "exit": "0:0",
+        "state": "COMPLETED"
+      },
+      "213952_3": {
+        "exit": "75:0",
+        "state": "FAILED"
+      },
+      "213952_4": {
+        "exit": "0:0",
+        "state": "COMPLETED"
+      },
+      "213952_5": {
+        "exit": "0:0",
+        "state": "COMPLETED"
+      },
+      "213952_6": {
+        "exit": "0:0",
+        "state": "COMPLETED"
+      },
+      "213952_7": {
+        "exit": "75:0",
+        "state": "FAILED"
+      },
+      "213952_8": {
+        "exit": "0:0",
+        "state": "RUNNING"
+      },
+      "213952_9": {
+        "exit": "0:0",
+        "state": "RUNNING"
+      }
+    }
+  },
+  "blocked_step_inferred": 6,
+  "cell_index": 7,
+  "classification": "native_camera_cpu_readback_stall",
+  "complete_cell": false,
+  "condition": {
+    "E": 10,
+    "episode_seed": 20031,
+    "mode": "sync",
+    "seed_batch": 20000,
+    "v": 0.4
+  },
+  "evidence": {
+    "driver_waiting_for_worker": true,
+    "gpu_uuid": "GPU-c785abed-79e1-0cfa-495d-beeeaea2c84f",
+    "last_completed_policy_errors": 0,
+    "last_completed_policy_predictions": 244,
+    "last_completed_policy_resets": 31,
+    "native_cpp_stack_available": false,
+    "no_recorded_oom": true,
+    "python_stack": "cpu_readback.py:59 native get_picture boundary before owning_array frame",
+    "resource_samples": 528,
+    "sampled_gpu_peak_mib": 10989,
+    "sampled_rss_peak_bytes": 14602280960,
+    "server_idle_at_capture": true,
+    "slurm_status_not_oom": true,
+    "specific_camera_texture_available": false,
+    "stall_window_gpu_used_mib": 10541,
+    "stall_window_resource_samples": 146,
+    "stall_window_rss_bytes": 9408438272
+  },
+  "excluded_completed_partial_episodes": 31,
+  "exit_code": "75:0",
+  "failed_episode_seed": 20031,
+  "files_sha256": {
+    "/shared/home/jianzhongchen/Projects/SWEEP-Bench-cpu-readback-v2/scripts/pi05/cpu_readback.py": "6549f03dcf76ca2dc49402a37c2776a8af9d5cd44e7b984db9b1c9ba35a33ca7",
+    "/shared/home/jianzhongchen/Projects/SWEEP-Bench-cpu-readback-v2/scripts/pi05/evaluate.py": "306a2aa913e29da3408e1915df3c4eaab40f7b2e80e7481f7e773f5e1ff76a48",
+    "/shared/home/jianzhongchen/Projects/SWEEP-Bench-cpu-readback-v2/scripts/pi05/recovery_monitor.py": "95aa828e8e749454e713844319a29118e6f37c427a0ed847e23310fb1cab8f1f",
+    "/shared/home/jianzhongchen/Projects/SWEEP-Bench-cpu-readback-v2/scripts/pi05/transport_v2.py": "5989c9ef832a679cf9706ec1ecd4439e708d3a793c60b1ce3445a253f817ae9b",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/contracts/formal.json": "3421e91459a5f01c3752fd3c11dbd6abce33e5bda4a757c018b84314d3f0c45a",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/formal/attempts/213952_7/diagnostics/2098483.stack.log": "6970d2a6513b13899cc3429164e0ed67272f9631d8a616f6dbb47affe4666dea",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/formal/attempts/213952_7/diagnostics/2104882.stack.log": "7b02d7dea60b509cc0b170ed88ee80f5d9ead0532d31582889a7488b190c1d0e",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/formal/attempts/213952_7/diagnostics/2168419.stack.log": "af55e8134f2da86a91082eb2911301c103ed455bc82611dc4f4f5c021418b2c4",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/formal/attempts/213952_7/diagnostics/stall.json": "9c7fcbcc626d60f13db0dbfb609c9d375d57b40203ed9f954ecb329ab2d6a004",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/formal/attempts/213952_7/exit.json": "82ec2416ff82c0b52b79d44cb9a02eda13b1d6a68f24869e824f5f2f21133925",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/formal/attempts/213952_7/gpu.json": "711eb8a01ab8d45a2706676311733fadb9afe9ac6de4beef4c4ed2fff28e5075",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/formal/attempts/213952_7/resources.jsonl": "5ab76683806e1ddc6b4dbc3e50a4e537070a319ff90157bf9bc7a268b0ee74e7",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/formal/attempts/213952_7/started.json": "545576bcf1e9d2145cd9574827b8bb88e62e1a03f7fb055d4b73fa1a283fccae",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/formal/attempts/213952_7/watchdog.json": "4137ef61abfab3eede9301623ae4960849958a0022352298d012299d60e10298",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/formal/claims/7.json": "f83caf58cc2c5c1f8734b2fa53516404c2466786fb6be03f59a3a7bcef4b9b96",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/formal/evaluations/213952_7-sync-e10-s20000-v0.4/episodes/progress.json": "556169c8d00fb6e8c79810ce6d6155b3095c8d0db3c3cfbf5b1c580498e1e32e",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/formal/evaluations/213952_7-sync-e10-s20000-v0.4/episodes/workers/episode_0030/policy-stats.json": "baef28ef4f2fe343bc6c84d44212c37494d84ae2694f76a3327eb03a89fcc3ef",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/formal/evaluations/213952_7-sync-e10-s20000-v0.4/episodes/workers/episode_0031.log": "b1a76ea386f76f7a09912d6b5b71e97eb0eafcdbd43fca272f9439a42844a33e",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/formal/evaluations/213952_7-sync-e10-s20000-v0.4/episodes/workers/episode_0031/initial-images/20031-fixed_cam.png": "15a8bf915704166d64dd41ba06fadebbc0b3bde1d430c768f64c7a731bff31bd",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/formal/evaluations/213952_7-sync-e10-s20000-v0.4/episodes/workers/episode_0031/initial-images/20031-wrist_cam.png": "1dda8af2ccc45c9325ff6e9ecec815d132ab6cb07b6be6d85daa8d777f171764",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/formal/evaluations/213952_7-sync-e10-s20000-v0.4/episodes/workers/episode_0031/initial-states.jsonl": "e57207b3c1ddef2dadb92db1d63bbd9acff3358539102afe63d6e6da220e94d0",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/formal/evaluations/213952_7-sync-e10-s20000-v0.4/episodes/workers/episode_0031/trace.jsonl": "deb32583cec5086549b163d6563214f50a8a7b6a84044914a53366a8b647285f",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/formal/evaluations/213952_7-sync-e10-s20000-v0.4/episodes/workers/episode_0031/transport-start.json": "9bb034c736136014ab85eb7f79f9c93eedec2bfbd8a6f95f105cc607d45b886f",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/formal/evaluations/213952_7-sync-e10-s20000-v0.4/policy-info.json": "dbfc5f498df632905a8fde7753f7d1a772d45e7437bd9980b3744c250124ce1a",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/formal/evaluations/213952_7-sync-e10-s20000-v0.4/server.log": "52a2e3f14b39ca61a52102043b825b3c5e9eba15445254af2e63d13b82ae7f18",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/incidents/213952_3/independent-review.json": "3bfd0fe72851cd7e1a04b008362dceaf1838a4d2c25fca9dff5f0709a991f2a3",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/incidents/213952_7/00-started.json": "545576bcf1e9d2145cd9574827b8bb88e62e1a03f7fb055d4b73fa1a283fccae",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/incidents/213952_7/01-exit.json": "82ec2416ff82c0b52b79d44cb9a02eda13b1d6a68f24869e824f5f2f21133925",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/incidents/213952_7/02-gpu.json": "711eb8a01ab8d45a2706676311733fadb9afe9ac6de4beef4c4ed2fff28e5075",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/incidents/213952_7/03-watchdog.json": "4137ef61abfab3eede9301623ae4960849958a0022352298d012299d60e10298",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/incidents/213952_7/04-resources.jsonl": "5ab76683806e1ddc6b4dbc3e50a4e537070a319ff90157bf9bc7a268b0ee74e7",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/incidents/213952_7/05-stall.json": "9c7fcbcc626d60f13db0dbfb609c9d375d57b40203ed9f954ecb329ab2d6a004",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/incidents/213952_7/06-policy-info.json": "dbfc5f498df632905a8fde7753f7d1a772d45e7437bd9980b3744c250124ce1a",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/incidents/213952_7/07-server.log": "52a2e3f14b39ca61a52102043b825b3c5e9eba15445254af2e63d13b82ae7f18",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/incidents/213952_7/08-progress.json": "556169c8d00fb6e8c79810ce6d6155b3095c8d0db3c3cfbf5b1c580498e1e32e",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/incidents/213952_7/09-trace.jsonl": "deb32583cec5086549b163d6563214f50a8a7b6a84044914a53366a8b647285f",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/incidents/213952_7/10-initial-states.jsonl": "e57207b3c1ddef2dadb92db1d63bbd9acff3358539102afe63d6e6da220e94d0",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/incidents/213952_7/11-transport-start.json": "9bb034c736136014ab85eb7f79f9c93eedec2bfbd8a6f95f105cc607d45b886f",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/incidents/213952_7/12-episode_0031.log": "b1a76ea386f76f7a09912d6b5b71e97eb0eafcdbd43fca272f9439a42844a33e",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/incidents/213952_7/13-20031-fixed_cam.png": "15a8bf915704166d64dd41ba06fadebbc0b3bde1d430c768f64c7a731bff31bd",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/incidents/213952_7/14-20031-wrist_cam.png": "1dda8af2ccc45c9325ff6e9ecec815d132ab6cb07b6be6d85daa8d777f171764",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/incidents/213952_7/15-2168419.stack.log": "af55e8134f2da86a91082eb2911301c103ed455bc82611dc4f4f5c021418b2c4",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/incidents/213952_7/16-2104882.stack.log": "7b02d7dea60b509cc0b170ed88ee80f5d9ead0532d31582889a7488b190c1d0e",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/incidents/213952_7/17-2098483.stack.log": "6970d2a6513b13899cc3429164e0ed67272f9631d8a616f6dbb47affe4666dea",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/incidents/213952_7/report.json": "56d8705b231145c9e5bf7c912576cac50eac4b5e3a4d482c861f164af49b6f47",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/launcher-v2/formal/authorization.json": "39045b2ca6dfd6d8807982b2bfe2b6b115b9ceca4ebe1d7713d60a5514433624",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/launcher-v2/formal/receipt.json": "b231cf068746b31b954d52f107c99761dc402c8eb6c1152700d9166a9404849f",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/launcher-v2/formal/workers/213952_7.json": "1fab4780e44243c9c1303ba225b260ac3294bd1232fbffdf9f8cde0d73e213df"
+  },
+  "full_core_chain_rehashed": false,
+  "full_partial_artifact_bytes_rehashed_by_this_review": false,
+  "full_partial_artifact_manifest_sha256": "56d8705b231145c9e5bf7c912576cac50eac4b5e3a4d482c861f164af49b6f47",
+  "full_partial_manifest_count": 503,
+  "incremental_source_files_verified": 4,
+  "job": "213952_7",
+  "last_returned_step": 5,
+  "limitations": [
+    "The Python stack identifies the native readback boundary; exact C++/Vulkan cause and camera/texture remain unknown.",
+    "Bounded sampled memory and no OOM status do not exclude all unobserved transients.",
+    "This second event occurred on a different GPU from213952_3; it does not establish a shared hardware or history cause.",
+    "All31 completed partial episodes plus the incomplete episode remain excluded; no automatic retry or final PASS is authorized."
+  ],
+  "matrix_sha256": "3421e91459a5f01c3752fd3c11dbd6abce33e5bda4a757c018b84314d3f0c45a",
+  "original_claim_unchanged": true,
+  "original_index": 223,
+  "other_jobs_preserved": true,
+  "protocol_id": "e57c7c687ae7aecf154f638d6cc76bc034036f27bb1f19153b0a91358bf0734e",
+  "queue_snapshot": {
+    "raw": "213952|213952_12|PENDING\n213952|213952_13|PENDING\n213952|213952_14|PENDING\n213952|213952_15|PENDING\n213952|213952_16|PENDING\n213952|213952_17|PENDING\n214054|213952_11|RUNNING\n214052|213952_10|RUNNING\n214041|213952_9|RUNNING\n214039|213952_8|RUNNING\n214053|214053|RUNNING\n",
+    "scope_active": [
+      "213952|213952_12|PENDING",
+      "213952|213952_13|PENDING",
+      "213952|213952_14|PENDING",
+      "213952|213952_15|PENDING",
+      "213952|213952_16|PENDING",
+      "213952|213952_17|PENDING",
+      "214054|213952_11|RUNNING",
+      "214052|213952_10|RUNNING",
+      "214041|213952_9|RUNNING",
+      "214039|213952_8|RUNNING"
+    ],
+    "unrelated_jobs_untouched": true
+  },
+  "recovery_authorized_by_this_report": false,
+  "reused_core_chain_review_sha256": "3bfd0fe72851cd7e1a04b008362dceaf1838a4d2c25fca9dff5f0709a991f2a3",
+  "reviewer_source_sha256": "197221eb018576e05cc63f82d301a31c8106364fe11f820a131efd1eb6440026",
+  "schema": 1,
+  "selected_incident_snapshots_verified": 18,
+  "status": "independently_classified_infrastructure_failure",
+  "time": 1796728270.6643155
+}

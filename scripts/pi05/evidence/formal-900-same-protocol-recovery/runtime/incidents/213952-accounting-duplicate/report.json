@@ -1,0 +1,20 @@
+{
+  "job": "213952",
+  "row_count": 19,
+  "duplicates": [
+    "213952_16"
+  ],
+  "no_submission_or_restart": true,
+  "no_cell_failure_inferred_from_observer_error": true,
+  "files_sha256": {
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/incidents/213952-accounting-duplicate/accounting.json": "6c0a9ae14d99ee853eb646f8d483d19a4b005f95cc57231a18a8952f22c3ca32",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/incidents/213952-accounting-duplicate/accounting-rawid.json": "4251623fb861cbee9b05dc371ac0920b6a836b49c568eaa269b002f6369f4fc6",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/incidents/213952-accounting-duplicate/resource-readback.json": "ed60be3ca23dc95a05395cad37b33646cc3086c831e105614c8a468e812d1b9d",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/incidents/213952-accounting-duplicate/scontrol16.json": "47a4e9ad574a701a7995a9f254a1772d0c098734416fcb5588f779e121fe8a61",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/incidents/213952-accounting-duplicate/observer.log": "69cea64593921daa34e41f34eca64da7605cfd0937befd3462d8c771ff2693f3",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/incidents/213952-accounting-duplicate/intent.json": "b063cfad3f20a5a62f5b513bfbd32c6ba14977eb564071f10708d9e95cbf3a59",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/incidents/213952-accounting-duplicate/queue.json": "1eb3e70d0340a0cd596ebd1b2671753e315b6458dea33a85c5852d32ae6204b9",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/incidents/213952-accounting-duplicate/state.json": "b22068e632c343050ab3dfe987e532b76bfab35d9cd34fdf4a909b7282f2495f",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/incidents/213952-accounting-duplicate/receipt.json": "b231cf068746b31b954d52f107c99761dc402c8eb6c1152700d9166a9404849f"
+  }
+}

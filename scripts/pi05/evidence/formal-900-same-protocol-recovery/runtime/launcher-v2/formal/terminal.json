@@ -1,0 +1,86 @@
+{
+  "accounting": {
+    "raw": "213952_0|COMPLETED|0:0\n213952_1|COMPLETED|0:0\n213952_2|COMPLETED|0:0\n213952_3|FAILED|75:0\n213952_4|COMPLETED|0:0\n213952_5|COMPLETED|0:0\n213952_6|COMPLETED|0:0\n213952_7|FAILED|75:0\n213952_8|COMPLETED|0:0\n213952_9|COMPLETED|0:0\n213952_10|COMPLETED|0:0\n213952_11|COMPLETED|0:0\n213952_12|COMPLETED|0:0\n213952_13|COMPLETED|0:0\n213952_14|COMPLETED|0:0\n213952_15|COMPLETED|0:0\n213952_16|COMPLETED|0:0\n213952_17|COMPLETED|0:0\n",
+    "rows": {
+      "213952_0": {
+        "exit": "0:0",
+        "state": "COMPLETED"
+      },
+      "213952_1": {
+        "exit": "0:0",
+        "state": "COMPLETED"
+      },
+      "213952_10": {
+        "exit": "0:0",
+        "state": "COMPLETED"
+      },
+      "213952_11": {
+        "exit": "0:0",
+        "state": "COMPLETED"
+      },
+      "213952_12": {
+        "exit": "0:0",
+        "state": "COMPLETED"
+      },
+      "213952_13": {
+        "exit": "0:0",
+        "state": "COMPLETED"
+      },
+      "213952_14": {
+        "exit": "0:0",
+        "state": "COMPLETED"
+      },
+      "213952_15": {
+        "exit": "0:0",
+        "state": "COMPLETED"
+      },
+      "213952_16": {
+        "exit": "0:0",
+        "state": "COMPLETED"
+      },
+      "213952_17": {
+        "exit": "0:0",
+        "state": "COMPLETED"
+      },
+      "213952_2": {
+        "exit": "0:0",
+        "state": "COMPLETED"
+      },
+      "213952_3": {
+        "exit": "75:0",
+        "state": "FAILED"
+      },
+      "213952_4": {
+        "exit": "0:0",
+        "state": "COMPLETED"
+      },
+      "213952_5": {
+        "exit": "0:0",
+        "state": "COMPLETED"
+      },
+      "213952_6": {
+        "exit": "0:0",
+        "state": "COMPLETED"
+      },
+      "213952_7": {
+        "exit": "75:0",
+        "state": "FAILED"
+      },
+      "213952_8": {
+        "exit": "0:0",
+        "state": "COMPLETED"
+      },
+      "213952_9": {
+        "exit": "0:0",
+        "state": "COMPLETED"
+      }
+    }
+  },
+  "queue": {
+    "raw": "214770|214768_1|RUNNING\n214771|214768_2|RUNNING\n214768|214768_3|RUNNING\n214769|214768_0|RUNNING\n214763|214763|RUNNING\n",
+    "scope_active": [],
+    "unrelated_jobs_untouched": true
+  },
+  "receipt_sha256": "b231cf068746b31b954d52f107c99761dc402c8eb6c1152700d9166a9404849f",
+  "time": 1796731812.4939992
+}

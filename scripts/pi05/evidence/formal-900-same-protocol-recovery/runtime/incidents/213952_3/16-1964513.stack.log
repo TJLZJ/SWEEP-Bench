@@ -1,0 +1,5 @@
+Current thread 0x000076a1042ed740 (most recent call first):
+  File "/shared/cache/uv-python/cpython-3.11.16-linux-x86_64-gnu/lib/python3.11/selectors.py", line 415 in select
+  File "/shared/cache/uv-python/cpython-3.11.16-linux-x86_64-gnu/lib/python3.11/socketserver.py", line 233 in serve_forever
+  File "/shared/home/jianzhongchen/Projects/SWEEP-Bench-cpu-readback-v2/scripts/pi05/policy_server.py", line 173 in main
+  File "/shared/home/jianzhongchen/Projects/SWEEP-Bench-cpu-readback-v2/scripts/pi05/policy_server.py", line 177 in <module>

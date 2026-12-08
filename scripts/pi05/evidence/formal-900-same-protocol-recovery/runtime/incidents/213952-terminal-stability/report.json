@@ -1,0 +1,22 @@
+{
+  "accounting_stable": true,
+  "complete_episodes": 800,
+  "completed_cells": 16,
+  "exact_cells": 18,
+  "failed_cells": [
+    3,
+    7
+  ],
+  "failed_partial_episodes": 67,
+  "files_sha256": {
+    "before-observer.log": "69cea64593921daa34e41f34eca64da7605cfd0937befd3462d8c771ff2693f3",
+    "before-receipt.json": "b231cf068746b31b954d52f107c99761dc402c8eb6c1152700d9166a9404849f",
+    "before-state.json": "b22068e632c343050ab3dfe987e532b76bfab35d9cd34fdf4a909b7282f2495f",
+    "snapshot-0.json": "418cf41b10475cdf7741fc81349e74ab132c35a4e908834031e5126ea67591b5",
+    "snapshot-1.json": "0037fb55be33b1ab25ca8062e35e3357b36ba9d85c67538359ce84fe9a58c383"
+  },
+  "job": "213952",
+  "other_user_jobs_untouched": true,
+  "scope_offqueue": true,
+  "status": "passed"
+}
