@@ -1,0 +1,44 @@
+{
+  "194482_21-worker-error.txt": {
+    "remote": "/shared/public/jianzhongchen/SWEEP-Bench/pi05/evaluations/194482_21-async-e10-s10000-v0.125/episodes/workers/episode_0036.log",
+    "original_sha256": "2f68fef0cb85fa44b0c95848a9ebc533b9fab808e0184e315922483f59f73cf1",
+    "excerpt_sha256": "4813fe0dc90f3cc193799623786e6a6033417eb0ac8a33a2d5e561d93abb3526"
+  },
+  "194482_42-worker-error.txt": {
+    "remote": "/shared/public/jianzhongchen/SWEEP-Bench/pi05/evaluations/194482_42-sync-e3-s20000-v0.15/episodes/workers/episode_0021.log",
+    "original_sha256": "8749cd6436d66d93e1ca631830db068c021df058cc9ad8b2f2db030b3ae4b9c1",
+    "excerpt_sha256": "3228d966787bc1f8f38eb952471276ff724a1f5c15c6a111922189909561568a"
+  },
+  "194482_73-worker-error.txt": {
+    "remote": "/shared/public/jianzhongchen/SWEEP-Bench/pi05/evaluations/194482_73-sync-e10-s10000-v0.2/episodes/workers/episode_0000.log",
+    "original_sha256": "49d814cce312306c5b1679af242f040a6f5024d5a84cb1fe47ebd5a8bb2e251e",
+    "excerpt_sha256": "11e9f0fee702ab6408e55c4c217e731e2501adab7795c8c20e5f5face32e46d3"
+  },
+  "194482_79-worker-error.txt": {
+    "remote": "/shared/public/jianzhongchen/SWEEP-Bench/pi05/evaluations/194482_79-sync-e10-s20000-v0.2/episodes/workers/episode_0021.log",
+    "original_sha256": "247e537bb4acbc99183c92c44c7f8962468adb22cb7eb9cf6f98ae976795ee25",
+    "excerpt_sha256": "7c5e4a6d2da6834d06b1b64f0bb98277f221430455c43bf10cbd956da4031621"
+  },
+  "194482_89-worker-error.txt": {
+    "remote": "/shared/public/jianzhongchen/SWEEP-Bench/pi05/evaluations/194482_89-rtc-e10-s30000-v0.2/episodes/workers/episode_0043.log",
+    "original_sha256": "0a6b5b3567fc16a5e1710387799b9a9437f2682e62abaa16ae3e7e9d42bbcd97",
+    "excerpt_sha256": "a29d6d0fb6930230aa5e6cfade8223a007f373619ffcb9154360f55c3e88b415"
+  },
+  "194482_109-worker-error.txt": {
+    "remote": "/shared/public/jianzhongchen/SWEEP-Bench/pi05/evaluations/194482_109-sync-e10-s10000-v0.25/episodes/workers/episode_0035.log",
+    "original_sha256": "bfd495062c0a9fac371e025e1cf630bb2e3e9ab3b440ec2a0bf90995df4725d0",
+    "excerpt_sha256": "b2f32b8fd6259bfbc238d459e1824524ad7cc637f1601efa677d51c9b0aae330"
+  },
+  "sapien-3.0.3-camera_component.cpp": {
+    "url": "https://raw.githubusercontent.com/haosulab/SAPIEN/3.0.3/src/sapien_renderer/camera_component.cpp",
+    "sha256": "90e590ffa70e7a957e9f332d40edd611fa2840360c0e7bb33d05134af10e3434"
+  },
+  "svulkan2-pinned-queue.cpp": {
+    "url": "https://raw.githubusercontent.com/haosulab/sapien-vulkan-2/2ad24e1e96d88d3dd00fb1a7821ffcef42ab1ed9/src/core/queue.cpp",
+    "sha256": "cbf0a4e0c4a437a3e6ee5987c408d93f2298bc9fe203d765084f074c67f3d171"
+  },
+  "svulkan2-pinned-buffer.cpp": {
+    "url": "https://raw.githubusercontent.com/haosulab/sapien-vulkan-2/2ad24e1e96d88d3dd00fb1a7821ffcef42ab1ed9/src/core/buffer.cpp",
+    "sha256": "0ef7dcb59cb3361418955940608083da8d4fa2c3638607a87718884402ca974a"
+  }
+}

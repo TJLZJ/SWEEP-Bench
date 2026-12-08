@@ -1,0 +1,12 @@
+{
+  "buffer.cpp": {
+    "url": "https://raw.githubusercontent.com/haosulab/SAPIEN/ac81a9188b94ad99a3d6b599dce09e5e3374bfbb/3rd_party/sapien-vulkan-2/src/core/buffer.cpp",
+    "sha256": "0ef7dcb59cb3361418955940608083da8d4fa2c3638607a87718884402ca974a",
+    "byte_identical_to_3_0_3_submodule": true
+  },
+  "queue.cpp": {
+    "url": "https://raw.githubusercontent.com/haosulab/SAPIEN/ac81a9188b94ad99a3d6b599dce09e5e3374bfbb/3rd_party/sapien-vulkan-2/src/core/queue.cpp",
+    "sha256": "cbf0a4e0c4a437a3e6ee5987c408d93f2298bc9fe203d765084f074c67f3d171",
+    "byte_identical_to_3_0_3_submodule": true
+  }
+}

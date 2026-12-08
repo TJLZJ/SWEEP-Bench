@@ -69,3 +69,10 @@ This creates a recorded four-GPU period and a later eight-GPU period. Formal
 first-success duration remains native simulation steps divided by 20 under the
 same controlled delay. Wall inference latency and aggregate evaluation throughput
 may depend on capacity and must not be reported as a policy speed improvement.
+
+`native-camera-readonly/` contains the later independent native-path review:
+copy-fence localization for six DeviceLost exceptions, the limits of eleven
+Python-only watchdog stacks, fixed upstream source references, and manifests
+for the 22 preserved original payload files. No verified upstream repair or
+reproducible minimal failing GPU case was established, and formal execution was
+not changed by this inspection.

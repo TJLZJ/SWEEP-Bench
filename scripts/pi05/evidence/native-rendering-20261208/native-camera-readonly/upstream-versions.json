@@ -1,0 +1,59 @@
+{
+  "master": {
+    "commit": "788fd0afb009ad48558ff1e51243cb92a1573c73",
+    "date": "2026-10-08T11:12:39Z",
+    "submodules": [
+      {
+        "path": "3rd_party/sapien-vulkan-2",
+        "mode": "160000",
+        "type": "commit",
+        "sha": "2ad24e1e96d88d3dd00fb1a7821ffcef42ab1ed9"
+      },
+      {
+        "path": "3rd_party/simsense",
+        "mode": "160000",
+        "type": "commit",
+        "sha": "9340b6069ce78ecf0432cd3336ac9b4d296e09e7"
+      }
+    ],
+    "camera_sha256": "90e590ffa70e7a957e9f332d40edd611fa2840360c0e7bb33d05134af10e3434"
+  },
+  "dev": {
+    "commit": "ac81a9188b94ad99a3d6b599dce09e5e3374bfbb",
+    "date": "2026-11-23T13:01:40Z",
+    "submodules": [
+      {
+        "path": "3rd_party/sapien-vulkan-2/3rd_party/googletest",
+        "mode": "160000",
+        "type": "commit",
+        "sha": "71140c3ca7a87bb1b5b9c9f1500fea8858cce344"
+      },
+      {
+        "path": "3rd_party/simsense",
+        "mode": "160000",
+        "type": "commit",
+        "sha": "9340b6069ce78ecf0432cd3336ac9b4d296e09e7"
+      }
+    ],
+    "camera_sha256": "90e590ffa70e7a957e9f332d40edd611fa2840360c0e7bb33d05134af10e3434"
+  },
+  "3.0.3": {
+    "commit": "731622eac5b140b320076c8a1b6eb4b553c3ccd4",
+    "date": "2026-03-10T01:38:02Z",
+    "submodules": [
+      {
+        "path": "3rd_party/sapien-vulkan-2",
+        "mode": "160000",
+        "type": "commit",
+        "sha": "2ad24e1e96d88d3dd00fb1a7821ffcef42ab1ed9"
+      },
+      {
+        "path": "3rd_party/simsense",
+        "mode": "160000",
+        "type": "commit",
+        "sha": "9340b6069ce78ecf0432cd3336ac9b4d296e09e7"
+      }
+    ],
+    "camera_sha256": "90e590ffa70e7a957e9f332d40edd611fa2840360c0e7bb33d05134af10e3434"
+  }
+}
