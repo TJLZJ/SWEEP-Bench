@@ -1,0 +1,80 @@
+{
+  "budget": {
+    "additional_submissions_per_target": 1,
+    "all_other_cells_max_new_attempts": 2,
+    "no_retry_after_unknown_or_cancelled_submission": true,
+    "original_history_separately_counted": true,
+    "parent_max_new_attempts": 2,
+    "target_max_new_attempts": 3
+  },
+  "findings_resolved": [
+    "Cached accepted state now bound to this receipt and exact job/index/canonical result path; checked again before final merge.",
+    "Partial final publication made idempotent with atomic per-file create-or-verify and complete marker last; injected publication interruption recovery tested.",
+    "Original four cancelled-before-start rows explicitly checked; exact eight failure identities and unknown current Slurm states fail closed."
+  ],
+  "independent_cpu_tests": {
+    "passed": 22,
+    "seconds": 0.116,
+    "slurm_mutations": "mock only"
+  },
+  "limitations": [
+    "Existing 35420 artifacts and checkpoint full bytes were validated by the successful prepare path; this independent turn verified their sealed route/provenance digest maps and original15/prior210 membership, without repeating the bulk full-file scan. Final independent result acceptance remains required.",
+    "The dynamic diagnostic established fixed-trajectory transport compatibility only; this supplement still uses original CUDA readback and has no demonstrated native reliability repair.",
+    "Each target permits at most three new recovery submissions; including the original cancelled-before-start array entry gives four historical submissions, not four completed evaluations.",
+    "Root must separately create activation bound to this profile/review and diagnostic evidence. No authorization or GPU submission was created during review.",
+    "If any additional attempt fails, preserve partial/other completed results and stop; no implicit further budget."
+  ],
+  "live_preflight": {
+    "authorization_intent_receipt_absent": true,
+    "capacity_paused_and_no_unfinished_override": true,
+    "dynamic_diagnostic_212186": "COMPLETED 0:0",
+    "dynamic_runtime_review_sha256": "42fc6d9b57e9b6e7c2dad9bd82eef530da4312b9c067a93b131dbb34f20317ce",
+    "historical_terminal_rows": 477,
+    "history_matches_sealed_profile": true,
+    "owned_queue_empty": true,
+    "partition_nodes": [
+      "node2",
+      "node3",
+      "node4",
+      "node5"
+    ],
+    "three_existing_scheduler_locks_acquired_and_released": true
+  },
+  "profile_sha256": "b587f35a1a0927c185994533c8d85f230f9332c2287c007919660029651f2f5e",
+  "profile_verification": {
+    "exact_failure_records_verified": 8,
+    "failure_evidence_file_sha_verified": 366,
+    "original15_and_prior210_routes_unchanged": true,
+    "original_four_cancelled_before_start": true,
+    "original_runtime_source_sha_verified": 587,
+    "partial_route_missing_indices_exact_targets": true,
+    "preserved_artifact_digest_entries": 35420,
+    "preserved_routes": 230,
+    "protected_files_sha_verified": 22,
+    "validate_profile_full_artifacts_false_passed": true
+  },
+  "readme_sha256": "315f1ecdfc4e97c3455caed3f30dfbe78d2cf0bc68a7be848af43ff52d6ca1d8",
+  "schema": 1,
+  "scope": "Independent supplement code/profile preparation review; no activation or GPU submission by reviewer",
+  "source_sha256": "84c9b1c35231d26d8693a4e5aa3e10ad7a4f74d6e506ffa1393ecdd532bc761f",
+  "status": "passed",
+  "targets": [
+    32,
+    33,
+    73,
+    221
+  ],
+  "tests_sha256": "81085f59523d4394d9fe55a2ff6d3bc2fe62114f6bda3cddec3485bb1c909943",
+  "time_utc": "2026-12-08T06:42:31.128728+00:00",
+  "verification": {
+    "final_230_preserved_plus_four_whole_cells_original_formal_aggregate": true,
+    "final_status_pending_independent_review_only": true,
+    "old_plan_state_partial_and_failures_preserved": true,
+    "one_durable_intent_no_unknown_or_cancelled_resubmit": true,
+    "only_one_new_array_of_four_at_percent4_node45_original_protocol": true,
+    "pause_and_query_backoff_preserve_jobs_receipts": true,
+    "profile_review_authorization_source_and_response_bound_receipt": true,
+    "third_new_failure_no_fourth_attempt_no_cancel_of_others": true,
+    "worker_enters_unchanged_original_monitor": true
+  }
+}

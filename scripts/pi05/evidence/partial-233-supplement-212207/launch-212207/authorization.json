@@ -1,0 +1,23 @@
+{
+  "additional_submissions_per_target": 1,
+  "basis": "User-authorized timeout diagnosis and completion of missing evaluations; explicit root decision with independent code and budget review.",
+  "cpu_readback_candidate_used": false,
+  "created_at": 1796712234.4325361,
+  "dynamic_diagnostic_complete": true,
+  "dynamic_diagnostic_job": "212186",
+  "dynamic_diagnostic_review": "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/runtime-review.json",
+  "dynamic_diagnostic_review_sha256": "42fc6d9b57e9b6e7c2dad9bd82eef530da4312b9c067a93b131dbb34f20317ce",
+  "enabled": true,
+  "native_root_cause_fixed": false,
+  "profile_sha256": "b587f35a1a0927c185994533c8d85f230f9332c2287c007919660029651f2f5e",
+  "review_sha256": "926823abd3fbf21b90ef9d2a05ad34d42359c36f74a320fdb6efa2a95c9ee117",
+  "root_authorized": true,
+  "scope": "One additional original-protocol recovery submission for each of four infrastructure-failed cells; retain all prior outcomes and 230 complete routes. No automatic fourth new recovery attempt.",
+  "source_sha256": "84c9b1c35231d26d8693a4e5aa3e10ad7a4f74d6e506ffa1393ecdd532bc761f",
+  "targets": [
+    32,
+    33,
+    73,
+    221
+  ]
+}

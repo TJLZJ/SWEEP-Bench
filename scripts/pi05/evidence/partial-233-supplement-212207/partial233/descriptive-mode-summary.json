@@ -1,0 +1,66 @@
+{
+  "scope": "descriptive pooled 13 speeds; RTC E10 missing50 at speed0.4, not balanced full protocol comparison",
+  "formal_complete": false,
+  "total_episodes": 11650,
+  "missing_indices": [
+    221
+  ],
+  "time_metric": "success-only first_success_length / 20Hz, not wall latency",
+  "source_csv_sha256": "c4dff4de0fe508dc2ecee155c2b3f80c10c5203dd63ab261ae196c5ce139fcba",
+  "rows": [
+    {
+      "mode": "sync",
+      "execute": 3,
+      "n": 1950,
+      "successes": 236,
+      "success_rate": 0.12102564102564102,
+      "successful_first_seconds_mean": 5.332203389830508,
+      "complete_across_13_speeds": true
+    },
+    {
+      "mode": "sync",
+      "execute": 10,
+      "n": 1950,
+      "successes": 266,
+      "success_rate": 0.13641025641025642,
+      "successful_first_seconds_mean": 4.054323308270677,
+      "complete_across_13_speeds": true
+    },
+    {
+      "mode": "async",
+      "execute": 3,
+      "n": 1950,
+      "successes": 570,
+      "success_rate": 0.2923076923076923,
+      "successful_first_seconds_mean": 3.584736842105263,
+      "complete_across_13_speeds": true
+    },
+    {
+      "mode": "async",
+      "execute": 10,
+      "n": 1950,
+      "successes": 340,
+      "success_rate": 0.17435897435897435,
+      "successful_first_seconds_mean": 3.470588235294117,
+      "complete_across_13_speeds": true
+    },
+    {
+      "mode": "rtc",
+      "execute": 3,
+      "n": 1950,
+      "successes": 534,
+      "success_rate": 0.27384615384615385,
+      "successful_first_seconds_mean": 3.497097378277154,
+      "complete_across_13_speeds": true
+    },
+    {
+      "mode": "rtc",
+      "execute": 10,
+      "n": 1900,
+      "successes": 334,
+      "success_rate": 0.17578947368421052,
+      "successful_first_seconds_mean": 3.4529940119760485,
+      "complete_across_13_speeds": false
+    }
+  ]
+}

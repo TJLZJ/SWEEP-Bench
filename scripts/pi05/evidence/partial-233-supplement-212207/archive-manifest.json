@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "scope": "old protocol partial233; missing221; native failures retained; no fourth attempt",
+  "independent_review_sha256": "a75c18d5c939be00695cb58092b3fd7cec6e8dfe026ccd85d202623196e809ec",
+  "files_sha256": {
+    "NEXT_SCOPE.md": "c6a3f78334c0798f74767bc6d51eadd668ac0dbf7a8cf12e3edf5b1ded83c6bd",
+    "PREPARATION.md": "315f1ecdfc4e97c3455caed3f30dfbe78d2cf0bc68a7be848af43ff52d6ca1d8",
+    "README.md": "6cc4984e9eb3128c49014f59857c8a6cd5714ddb94bc30e14ead1450475cb17b",
+    "RESULTS.md": "07fe70dee9aa197289424d3a461053a3fca582f2019bc8273b0bb37eb32b837c",
+    "launch-212207/authorization.json": "33ac705797fa0e8e8f0f816ea85521e7d30a0febe6c19013bb11b392a2924692",
+    "launch-212207/intent.json": "130cb8726577701926b620b59554dc93822944d91bb582f5d0fcbd22bb80e423",
+    "launch-212207/launch-readback.json": "9bd115936d29297e5ef0c2cc848599b04bdca4c7fc30c4e444c4e53cb82eada3",
+    "launch-212207/post-run-readback.json": "fb902281b927e82a76ee4953f3e93be9c3f656c651c872eeeb2357f76871a71c",
+    "launch-212207/receipt.json": "89640943e368b7f1f5ff2ff6bc0f01d7781e3901c54a8b9d98ed537e55dce255",
+    "launch-212207/state.json": "a9d24fc2ac582da68fd6dd5ad2ec654327f0f693b9755c19ce894e726aeb3dd2",
+    "launch-212207/terminal.json": "d9b01d3fea5df0680836e6f8717aa20df347be134be7a8581254ef24997af423",
+    "launch-212207/tmux-launch.json": "a2b8dd230a9388179d8082ddfa58d40021c36d93d9c01f1635d7b663406c0512",
+    "partial233/cells.csv": "9c263d3ba43f7fcd4a7e4aef4f438cb04f5b822ee6568be160e711d9743baa55",
+    "partial233/descriptive-mode-summary.json": "500a049d3987251b01607eb2b2152b604fb8ec22325a8cbf9cc9b851031f7297",
+    "partial233/independent-review.json": "a75c18d5c939be00695cb58092b3fd7cec6e8dfe026ccd85d202623196e809ec",
+    "partial233/partial-stage.json": "e0701be1c61d1e7f7c1d6c7005d2011ad6a21cf92178b295e0b5cf83b3b32c74",
+    "partial233/pooled-conditions.csv": "c4dff4de0fe508dc2ecee155c2b3f80c10c5203dd63ab261ae196c5ce139fcba",
+    "profile.json": "b587f35a1a0927c185994533c8d85f230f9332c2287c007919660029651f2f5e",
+    "review.json": "926823abd3fbf21b90ef9d2a05ad34d42359c36f74a320fdb6efa2a95c9ee117",
+    "save_partial.py": "9c24bf94ace54ba4981f66db5bf0320939bbb2350010e1513f52e0033a16703b",
+    "supplement.py": "84c9b1c35231d26d8693a4e5aa3e10ad7a4f74d6e506ffa1393ecdd532bc761f",
+    "test_supplement.py": "81085f59523d4394d9fe55a2ff6d3bc2fe62114f6bda3cddec3485bb1c909943",
+    "third-attempt-failures/212207_221.json": "1f7eafd77e36d95808f4bc3bebb7102b41b0c22f3b29736018e5fa2046f5bd44"
+  }
+}

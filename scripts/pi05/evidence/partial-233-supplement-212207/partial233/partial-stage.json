@@ -1,0 +1,57 @@
+{
+  "budget": "Exactly one supplemental array, each target now3 new recovery submissions + one old never-started cancelled submission. No fourth automatic recovery; partial failed episodes excluded.",
+  "cells": 233,
+  "checkpoint_id": "b0cd6733571218855cd26eb16ab05668db670a17cc9a6816d7159f0ae2507c88",
+  "complete_pooled_conditions": 77,
+  "episodes": 11650,
+  "files_sha256": {
+    "cells.csv": "9c263d3ba43f7fcd4a7e4aef4f438cb04f5b822ee6568be160e711d9743baa55",
+    "pooled-conditions.csv": "c4dff4de0fe508dc2ecee155c2b3f80c10c5203dd63ab261ae196c5ce139fcba",
+    "routes.json": "028d84753bb7b8d5f6dffcb118a3f539f338eb70ce660375bd71781cb827ae76",
+    "summary.json": "728fa5d461fc812a0bf608026477e3cef6f4020f064c999afd2877dc74d54b21"
+  },
+  "full_formal_complete": false,
+  "missing_indices": [
+    221
+  ],
+  "new_complete_indices": [
+    32,
+    33,
+    73
+  ],
+  "partial_pooled_conditions": [
+    {
+      "execute": 10,
+      "mode": "rtc",
+      "n": 100,
+      "speed": 0.4,
+      "success_rate": 0.01,
+      "successes": 1
+    }
+  ],
+  "protocol_id": "38b1dfb04ce9b5ca9257c9b2bcb7ee520509d38350d85bcfbfdd56873d004c2b",
+  "retained230": true,
+  "schema": 1,
+  "source_sha256": {
+    "/shared/home/jianzhongchen/Projects/SWEEP-Bench/.tmp/four-cell-supplement-v1/save_partial.py": "9c24bf94ace54ba4981f66db5bf0320939bbb2350010e1513f52e0033a16703b",
+    "/shared/home/jianzhongchen/Projects/SWEEP-Bench/.tmp/four-cell-supplement-v1/supplement.py": "84c9b1c35231d26d8693a4e5aa3e10ad7a4f74d6e506ffa1393ecdd532bc761f",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/four-cell-supplement-v1/authorization.json": "33ac705797fa0e8e8f0f816ea85521e7d30a0febe6c19013bb11b392a2924692",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/four-cell-supplement-v1/intent.json": "130cb8726577701926b620b59554dc93822944d91bb582f5d0fcbd22bb80e423",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/four-cell-supplement-v1/profile.json": "b587f35a1a0927c185994533c8d85f230f9332c2287c007919660029651f2f5e",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/four-cell-supplement-v1/receipt.json": "89640943e368b7f1f5ff2ff6bc0f01d7781e3901c54a8b9d98ed537e55dce255",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/four-cell-supplement-v1/review.json": "926823abd3fbf21b90ef9d2a05ad34d42359c36f74a320fdb6efa2a95c9ee117",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/four-cell-supplement-v1/state.json": "a9d24fc2ac582da68fd6dd5ad2ec654327f0f693b9755c19ce894e726aeb3dd2",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/four-cell-supplement-v1/terminal.json": "d9b01d3fea5df0680836e6f8717aa20df347be134be7a8581254ef24997af423",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/partial-230-v1/partial-stage.json": "728e0c6a3e7b74ed37a9a05c334fd03e699bd7669053dcd7a73df59c493a5e3d",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/partial-230-v1/routes.json": "640db077b99faf6790f8ed158d8e1dd75bbb667b39468753631e5a8c18325f50",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/plan.json": "8458d86c6144966cfbeb59a0130f0be9f80605ad4d705f708f16091ad862204f",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/state.json": "be7f5f35ff11722352f62312fed6debb474b884d82c6a8b2444f412cb69e3a58"
+  },
+  "status": "validated_partial",
+  "third_failure_sha256": {
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/four-cell-supplement-v1/third-attempt-failures/212207_221.json": "1f7eafd77e36d95808f4bc3bebb7102b41b0c22f3b29736018e5fa2046f5bd44"
+  },
+  "time": 1796714438.865361,
+  "time_metric": "First success native simulation length / 20Hz, conditioned on success; not wall throughput.",
+  "validation_scope": "Old230 all154 artifacts rehashed, new full cells reuse original validate_cell acceptance and all154 artifacts rehashed; frozen aggregate checks all available initial/RGB pairs. Not full matrix, not independent final acceptance."
+}

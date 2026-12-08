@@ -1,0 +1,55 @@
+{
+  "time": 1796712320.95818,
+  "receipt_sha256": "89640943e368b7f1f5ff2ff6bc0f01d7781e3901c54a8b9d98ed537e55dce255",
+  "queries": {
+    "array": {
+      "argv": [
+        "scontrol",
+        "show",
+        "job",
+        "212207",
+        "-o"
+      ],
+      "stdout": "JobId=212207 ArrayJobId=212207 ArrayTaskId=221 ArrayTaskThrottle=4 JobName=sweep-four-cell-supplement-v1 UserId=jianzhongchen(2020) GroupId=jianzhongchen(2020) MCS_label=N/A Priority=5555 Nice=0 Account=lab QOS=normal JobState=RUNNING Reason=None Dependency=(null) Requeue=0 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0 RunTime=00:00:34 TimeLimit=04:00:00 TimeMin=N/A SubmitTime=2026-12-08T14:44:45 EligibleTime=2026-12-08T14:44:45 AccrueTime=2026-12-08T14:44:45 StartTime=2026-12-08T14:44:46 EndTime=2026-12-08T18:44:46 Deadline=N/A SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-12-08T14:44:45 Scheduler=Main Partition=gpu AllocNode:Sid=dev:2833070 ReqNodeList=(null) ExcNodeList=node[2-3] NodeList=node4 BatchHost=node4 NumNodes=1 NumCPUs=8 NumTasks=1 CPUs/Task=8 ReqB:S:C:T=0:0:*:* ReqTRES=cpu=8,mem=64G,node=1,billing=117,gres/gpu=1 AllocTRES=cpu=8,mem=64G,node=1,billing=117,gres/gpu=1 Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=* MinCPUsNode=8 MinMemoryNode=64G MinTmpDiskNode=0 Features=(null) DelayBoot=00:00:00 OverSubscribe=OK Contiguous=0 Licenses=(null) Network=(null) Command=(null) WorkDir=/shared/home/jianzhongchen/Projects/SWEEP-Bench Comment=supplement-profile-b587f35a1a0927c185994533c8d85f230f9332c2287c007919660029651f2f5e  StdErr=/shared/public/jianzhongchen/SWEEP-Bench/logs/sweep-four-cell-supplement-v1-212207_221.log StdIn=/dev/null StdOut=/shared/public/jianzhongchen/SWEEP-Bench/logs/sweep-four-cell-supplement-v1-212207_221.log Power= TresPerNode=gres/gpu:1 TresPerTask=cpu:8 \nJobId=212210 ArrayJobId=212207 ArrayTaskId=73 ArrayTaskThrottle=4 JobName=sweep-four-cell-supplement-v1 UserId=jianzhongchen(2020) GroupId=jianzhongchen(2020) MCS_label=N/A Priority=5555 Nice=0 Account=lab QOS=normal JobState=RUNNING Reason=None Dependency=(null) Requeue=0 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0 RunTime=00:00:34 TimeLimit=04:00:00 TimeMin=N/A SubmitTime=2026-12-08T14:44:45 EligibleTime=2026-12-08T14:44:45 AccrueTime=2026-12-08T14:44:45 StartTime=2026-12-08T14:44:46 EndTime=2026-12-08T18:44:46 Deadline=N/A SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-12-08T14:44:45 Scheduler=Main Partition=gpu AllocNode:Sid=dev:2833070 ReqNodeList=(null) ExcNodeList=node[2-3] NodeList=node4 BatchHost=node4 NumNodes=1 NumCPUs=8 NumTasks=1 CPUs/Task=8 ReqB:S:C:T=0:0:*:* ReqTRES=cpu=8,mem=64G,node=1,billing=117,gres/gpu=1 AllocTRES=cpu=8,mem=64G,node=1,billing=117,gres/gpu=1 Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=* MinCPUsNode=8 MinMemoryNode=64G MinTmpDiskNode=0 Features=(null) DelayBoot=00:00:00 OverSubscribe=OK Contiguous=0 Licenses=(null) Network=(null) Command=(null) WorkDir=/shared/home/jianzhongchen/Projects/SWEEP-Bench Comment=supplement-profile-b587f35a1a0927c185994533c8d85f230f9332c2287c007919660029651f2f5e  StdErr=/shared/public/jianzhongchen/SWEEP-Bench/logs/sweep-four-cell-supplement-v1-212207_73.log StdIn=/dev/null StdOut=/shared/public/jianzhongchen/SWEEP-Bench/logs/sweep-four-cell-supplement-v1-212207_73.log Power= TresPerNode=gres/gpu:1 TresPerTask=cpu:8 \nJobId=212209 ArrayJobId=212207 ArrayTaskId=33 ArrayTaskThrottle=4 JobName=sweep-four-cell-supplement-v1 UserId=jianzhongchen(2020) GroupId=jianzhongchen(2020) MCS_label=N/A Priority=5555 Nice=0 Account=lab QOS=normal JobState=RUNNING Reason=None Dependency=(null) Requeue=0 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0 RunTime=00:00:34 TimeLimit=04:00:00 TimeMin=N/A SubmitTime=2026-12-08T14:44:45 EligibleTime=2026-12-08T14:44:45 AccrueTime=2026-12-08T14:44:45 StartTime=2026-12-08T14:44:46 EndTime=2026-12-08T18:44:46 Deadline=N/A SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-12-08T14:44:45 Scheduler=Main Partition=gpu AllocNode:Sid=dev:2833070 ReqNodeList=(null) ExcNodeList=node[2-3] NodeList=node4 BatchHost=node4 NumNodes=1 NumCPUs=8 NumTasks=1 CPUs/Task=8 ReqB:S:C:T=0:0:*:* ReqTRES=cpu=8,mem=64G,node=1,billing=117,gres/gpu=1 AllocTRES=cpu=8,mem=64G,node=1,billing=117,gres/gpu=1 Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=* MinCPUsNode=8 MinMemoryNode=64G MinTmpDiskNode=0 Features=(null) DelayBoot=00:00:00 OverSubscribe=OK Contiguous=0 Licenses=(null) Network=(null) Command=(null) WorkDir=/shared/home/jianzhongchen/Projects/SWEEP-Bench Comment=supplement-profile-b587f35a1a0927c185994533c8d85f230f9332c2287c007919660029651f2f5e  StdErr=/shared/public/jianzhongchen/SWEEP-Bench/logs/sweep-four-cell-supplement-v1-212207_33.log StdIn=/dev/null StdOut=/shared/public/jianzhongchen/SWEEP-Bench/logs/sweep-four-cell-supplement-v1-212207_33.log Power= TresPerNode=gres/gpu:1 TresPerTask=cpu:8 \nJobId=212208 ArrayJobId=212207 ArrayTaskId=32 ArrayTaskThrottle=4 JobName=sweep-four-cell-supplement-v1 UserId=jianzhongchen(2020) GroupId=jianzhongchen(2020) MCS_label=N/A Priority=5555 Nice=0 Account=lab QOS=normal JobState=RUNNING Reason=None Dependency=(null) Requeue=0 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0 RunTime=00:00:35 TimeLimit=04:00:00 TimeMin=N/A SubmitTime=2026-12-08T14:44:45 EligibleTime=2026-12-08T14:44:45 AccrueTime=2026-12-08T14:44:45 StartTime=2026-12-08T14:44:45 EndTime=2026-12-08T18:44:45 Deadline=N/A SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-12-08T14:44:45 Scheduler=Main Partition=gpu AllocNode:Sid=dev:2833070 ReqNodeList=(null) ExcNodeList=node[2-3] NodeList=node4 BatchHost=node4 NumNodes=1 NumCPUs=8 NumTasks=1 CPUs/Task=8 ReqB:S:C:T=0:0:*:* ReqTRES=cpu=8,mem=64G,node=1,billing=117,gres/gpu=1 AllocTRES=cpu=8,mem=64G,node=1,billing=117,gres/gpu=1 Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=* MinCPUsNode=8 MinMemoryNode=64G MinTmpDiskNode=0 Features=(null) DelayBoot=00:00:00 OverSubscribe=OK Contiguous=0 Licenses=(null) Network=(null) Command=(null) WorkDir=/shared/home/jianzhongchen/Projects/SWEEP-Bench Comment=supplement-profile-b587f35a1a0927c185994533c8d85f230f9332c2287c007919660029651f2f5e  StdErr=/shared/public/jianzhongchen/SWEEP-Bench/logs/sweep-four-cell-supplement-v1-212207_32.log StdIn=/dev/null StdOut=/shared/public/jianzhongchen/SWEEP-Bench/logs/sweep-four-cell-supplement-v1-212207_32.log Power= TresPerNode=gres/gpu:1 TresPerTask=cpu:8 \n",
+      "stderr": ""
+    },
+    "node4": {
+      "argv": [
+        "scontrol",
+        "show",
+        "node",
+        "node4",
+        "-o"
+      ],
+      "stdout": "NodeName=node4 Arch=x86_64 CoresPerSocket=56  CPUAlloc=66 CPUEfctv=208 CPUTot=224 CPULoad=22.61 AvailableFeatures=(null) ActiveFeatures=(null) Gres=gpu:8(S:0-1),shard:192(S:0-1) NodeAddr=10.40.109.88 NodeHostName=node4 Version=23.11.11 OS=Linux 6.8.0-100-generic #100-Ubuntu SMP PREEMPT_DYNAMIC Tue Jan 13 16:40:06 UTC 2026  RealMemory=987232 AllocMem=834096 FreeMem=85615 Sockets=2 Boards=1 CoreSpecCount=8 CPUSpecList=26-27,54-55,82-83,110-111,138-139,166-167,194-195,222-223 MemSpecLimit=32768 State=MIXED ThreadsPerCore=2 TmpDisk=0 Weight=1 Owner=N/A MCS_label=N/A Partitions=gpu  BootTime=2026-11-27T03:50:05 SlurmdStartTime=2026-12-07T15:06:40 LastBusyTime=2026-12-07T15:06:39 ResumeAfterTime=None CfgTRES=cpu=208,mem=987232M,billing=964,gres/gpu=8,gres/shard=192 AllocTRES=cpu=66,mem=834096M,gres/gpu=4,gres/shard=16 CapWatts=n/a CurrentWatts=0 AveWatts=0 ExtSensorsJoules=n/a ExtSensorsWatts=0 ExtSensorsTemp=n/a\n",
+      "stderr": ""
+    },
+    "queue": {
+      "argv": [
+        "squeue",
+        "-h",
+        "-u",
+        "jianzhongchen",
+        "-o",
+        "%i|%T|%N"
+      ],
+      "stdout": "212207_33|RUNNING|node4\n212207_73|RUNNING|node4\n212207_221|RUNNING|node4\n212207_32|RUNNING|node4\n",
+      "stderr": ""
+    },
+    "accounting": {
+      "argv": [
+        "sacct",
+        "--array",
+        "-X",
+        "-n",
+        "-P",
+        "-j",
+        "212207",
+        "-o",
+        "JobID%64,State%40,ExitCode,NodeList,Comment%100"
+      ],
+      "stdout": "212207_32|RUNNING|0:0|node4|\n212207_33|RUNNING|0:0|node4|\n212207_73|RUNNING|0:0|node4|\n212207_221|RUNNING|0:0|node4|\n",
+      "stderr": ""
+    }
+  }
+}

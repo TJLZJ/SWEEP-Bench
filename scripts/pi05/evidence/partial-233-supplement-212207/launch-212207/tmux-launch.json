@@ -1,0 +1,13 @@
+{
+  "time": 1796712267.9805374,
+  "argv": [
+    "tmux",
+    "new-session",
+    "-d",
+    "-s",
+    "sweep-four-cell-final-v1",
+    "/shared/home/jianzhongchen/Projects/SWEEP-Bench/.venv/bin/python /shared/home/jianzhongchen/Projects/SWEEP-Bench/.tmp/four-cell-supplement-v1/supplement.py launch > /shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/four-cell-supplement-v1/observer.log 2>&1"
+  ],
+  "authorization_sha256": "33ac705797fa0e8e8f0f816ea85521e7d30a0febe6c19013bb11b392a2924692",
+  "source_sha256": "84c9b1c35231d26d8693a4e5aa3e10ad7a4f74d6e506ffa1393ecdd532bc761f"
+}
