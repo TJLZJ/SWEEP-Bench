@@ -1,0 +1,54 @@
+test_cancel_after_claim_keeps_claim_and_starts_no_gpu_child (test_matrix_v2.Tests.test_cancel_after_claim_keeps_claim_and_starts_no_gpu_child) ... ok
+test_cancel_during_validation_starts_no_gpu_child (test_matrix_v2.Tests.test_cancel_during_validation_starts_no_gpu_child) ... ok
+test_cell_claim_create_exclusive_preserves_first_attempt (test_matrix_v2.Tests.test_cell_claim_create_exclusive_preserves_first_attempt) ... ok
+test_collect_requires_all_exact_completed_and_rejects_old_job (test_matrix_v2.Tests.test_collect_requires_all_exact_completed_and_rejects_old_job) ... ok
+test_exact_36_and_900_new_conditions (test_matrix_v2.Tests.test_exact_36_and_900_new_conditions) ... ok
+test_missing_or_wrong_preparation_and_pilot_review_block_before_gpu (test_matrix_v2.Tests.test_missing_or_wrong_preparation_and_pilot_review_block_before_gpu) ... ok
+test_no_activation_means_no_process_no_claim (test_matrix_v2.Tests.test_no_activation_means_no_process_no_claim) ... ok
+test_real_collect_restart_and_authorization_evidence (test_matrix_v2.Tests.test_real_collect_restart_and_authorization_evidence) ... ok
+test_scope_budget_old_identity_and_wrong_route_rejected (test_matrix_v2.Tests.test_scope_budget_old_identity_and_wrong_route_rejected) ... ok
+test_actual_policy_python_shell_clears_hash_before_interpreter (test_readback_v2.Tests.test_actual_policy_python_shell_clears_hash_before_interpreter) ... ok
+test_actual_worker_child_interpreter_has_no_hashseed_and_new_imports (test_readback_v2.Tests.test_actual_worker_child_interpreter_has_no_hashseed_and_new_imports) ... ok
+test_original_action_loop_and_runtime_prediction_asts_unchanged (test_readback_v2.Tests.test_original_action_loop_and_runtime_prediction_asts_unchanged) ... ok
+test_overlay_constructor_and_unknown_paths_restore (test_readback_v2.Tests.test_overlay_constructor_and_unknown_paths_restore) ... ok
+test_real_owned_copy_preserves_dtype_order_lifetime (test_readback_v2.Tests.test_real_owned_copy_preserves_dtype_order_lifetime) ... ok
+test_sdk_and_candidate_hashes_are_live (test_readback_v2.Tests.test_sdk_and_candidate_hashes_are_live) ... ok
+test_source_guard_rejects_mixed_import_hashseed_and_wrong_runtime (test_readback_v2.Tests.test_source_guard_rejects_mixed_import_hashseed_and_wrong_runtime) ... ok
+test_complete_pilot_scope_and_transport_gate (test_summary_v2.Tests.test_complete_pilot_scope_and_transport_gate) ... ok
+test_bad_cumulative_stats_and_duplicate_pid_rejected (test_isolated.IsolatedTests.test_bad_cumulative_stats_and_duplicate_pid_rejected) ... ok
+test_changed_worker_identity_or_pid_does_not_publish (test_isolated.IsolatedTests.test_changed_worker_identity_or_pid_does_not_publish) ... ok
+test_child_nonzero_publishes_failure_only (test_isolated.IsolatedTests.test_child_nonzero_publishes_failure_only) ... ok
+test_merge_uses_final_counters_and_episode_scoped_ids (test_isolated.IsolatedTests.test_merge_uses_final_counters_and_episode_scoped_ids) ... ok
+test_missing_worker_output_is_not_complete (test_isolated.IsolatedTests.test_missing_worker_output_is_not_complete) ... ok
+test_requested_identity_and_incomplete_cell_rejected (test_isolated.IsolatedTests.test_requested_identity_and_incomplete_cell_rejected) ... ok
+test_sigterm_reaps_worker_and_term_ignoring_grandchild (test_isolated.IsolatedTests.test_sigterm_reaps_worker_and_term_ignoring_grandchild) ... ok
+test_initial_state_mismatch_rejected (test_summary.SummaryTests.test_initial_state_mismatch_rejected) ... ok
+test_strict_matrix_gate_and_artifacts (test_summary.SummaryTests.test_strict_matrix_gate_and_artifacts) ... ok
+test_success_time_excludes_failures_and_uses_native_frequency (test_summary.SummaryTests.test_success_time_excludes_failures_and_uses_native_frequency) ... ok
+test_wilson_extremes (test_summary.SummaryTests.test_wilson_extremes) ... ok
+test_nonfinite_rejected (test_actions.ActionTests.test_nonfinite_rejected) ... ok
+test_rtc_prefix_equals_executable_targets_after_limits (test_actions.ActionTests.test_rtc_prefix_equals_executable_targets_after_limits) ... ok
+test_async_observation_alignment (test_schedule.ScheduleTests.test_async_observation_alignment) ... ok
+test_episode_reset_discards_old_chunk (test_schedule.ScheduleTests.test_episode_reset_discards_old_chunk) ... ok
+test_full_horizon_queue_underflow_is_explicit_hold (test_schedule.ScheduleTests.test_full_horizon_queue_underflow_is_explicit_hold) ... ok
+test_sync_wait_counts_and_full_execution (test_schedule.ScheduleTests.test_sync_wait_counts_and_full_execution) ... ok
+test_zero_delay_and_invalid_parameters (test_schedule.ScheduleTests.test_zero_delay_and_invalid_parameters) ... ok
+test_cancellation_during_popen_returns_handle_for_cleanup (test_recovery.RecoveryTests.test_cancellation_during_popen_returns_handle_for_cleanup) ... ok
+test_completed_routes_never_retried_even_with_zero_successes (test_recovery.RecoveryTests.test_completed_routes_never_retried_even_with_zero_successes) ... ok
+test_dispatch_retries_only_unfinished_cell_and_stops_after_second_attempt (test_recovery.RecoveryTests.test_dispatch_retries_only_unfinished_cell_and_stops_after_second_attempt) ... ok
+test_durable_intent_and_receipt_prevent_duplicate_submission (test_recovery.RecoveryTests.test_durable_intent_and_receipt_prevent_duplicate_submission) ... ok
+test_fast_exit_before_process_snapshot (test_recovery.RecoveryTests.test_fast_exit_before_process_snapshot) ... ok
+test_loading_grace_and_real_progress (test_recovery.RecoveryTests.test_loading_grace_and_real_progress) ... ok
+test_log_noise_does_not_mask_stall (test_recovery.RecoveryTests.test_log_noise_does_not_mask_stall) ... ok
+test_monitor_signal_pauses_and_query_fault_retries_without_resubmission (test_recovery.RecoveryTests.test_monitor_signal_pauses_and_query_fault_retries_without_resubmission) ... ok
+test_overlay_imports_no_numerical_or_simulator_modules (test_recovery.RecoveryTests.test_overlay_imports_no_numerical_or_simulator_modules) ... ok
+test_query_retry_backoff_is_capped_and_signal_interrupts_wait (test_recovery.RecoveryTests.test_query_retry_backoff_is_capped_and_signal_interrupts_wait) ... ok
+test_real_run_worker_stall_dumps_and_cleans_nested_sessions (test_recovery.RecoveryTests.test_real_run_worker_stall_dumps_and_cleans_nested_sessions)
+Actual evaluate_isolated parent wait plus TERM-ignoring setsid descendants. ... ok
+test_touch_is_not_progress_but_trace_growth_is (test_recovery.RecoveryTests.test_touch_is_not_progress_but_trace_growth_is) ... ok
+
+----------------------------------------------------------------------
+Ran 47 tests in 29.162s
+
+OK
+{"collected_cells": 6, "episodes": 36, "independent_review_pending": true}

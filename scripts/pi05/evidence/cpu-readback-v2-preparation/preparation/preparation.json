@@ -1,0 +1,41 @@
+{
+  "files_sha256": {
+    "/shared/home/jianzhongchen/Projects/SWEEP-Bench-cpu-readback-v2/docs/CPU_READBACK_V2.md": "51ded3f3f31bf67fc3e196718da0299f33226f2e5ecdaf1e633e49c182ac23d0",
+    "/shared/home/jianzhongchen/Projects/SWEEP-Bench-cpu-readback-v2/scripts/pi05/tests/test_isolated.py": "dede0b61d457e4d6073f98dc7db29fae5190576af5f23eb3389a65f30df1a78a",
+    "/shared/home/jianzhongchen/Projects/SWEEP-Bench-cpu-readback-v2/scripts/pi05/tests/test_matrix_v2.py": "95b49c55994ce0abf2da02a6f696d631cf9919d8964e8c3cd183b77fa22789cc",
+    "/shared/home/jianzhongchen/Projects/SWEEP-Bench-cpu-readback-v2/scripts/pi05/tests/test_readback_v2.py": "df8ceff7884107d3e48fec3c0c1c9f0f48ccca027e1af277283e6b50a30cba7b",
+    "/shared/home/jianzhongchen/Projects/SWEEP-Bench-cpu-readback-v2/scripts/pi05/tests/test_summary_v2.py": "cb401eae59d79d9cba9a7d38b12ca342f8f53687d30e102a686f504bcce38930",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/preparation/contracts-sealed.json": "df12d760d3259503a5ddbb752ae5805df720653793e49da2224e135f07ffd65a",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/preparation/formal-gate-test.log": "f280de76a059948e851b53e61e64b93d8055b8d329a2e148bb3c40589d3ed3cb",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/preparation/policy-cpu-tests.log": "cdd1e10f2cc8efab1501b421432f07d71a67e7875edc39fd42db1ff2fc1e8cc3",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/preparation/simulator-cpu-tests.log": "22e37e314325928db6a75c40aeb943bd6df32669bc860b17c3ddc3b57cf10a14",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/preparation/source-check.json": "d8c5bab1b02cd25234c43e7e806efb5fb15d346142dd053c3d79713f6632b943"
+  },
+  "gpu_submitted": false,
+  "limitations": [
+    "CPU readiness only; no real policy pilot yet",
+    "Compatibility diagnostics are not proof of renderer repair",
+    "Pilot does not restore old model allocator history"
+  ],
+  "matrices_sha256": {
+    "formal": "3421e91459a5f01c3752fd3c11dbd6abce33e5bda4a757c018b84314d3f0c45a",
+    "pilot": "83e5fe9759113ac505c2347ea2ff6da75f4a1f7c5079cb3d76d0d0f4b702f43b"
+  },
+  "original_checkout_unchanged": true,
+  "protocol_id": "e57c7c687ae7aecf154f638d6cc76bc034036f27bb1f19153b0a91358bf0734e",
+  "schema": 1,
+  "scope": {
+    "formal_cells": 18,
+    "formal_episodes": 900,
+    "old_routes_inherited": false,
+    "pilot_cells": 6,
+    "pilot_episodes": 36
+  },
+  "status": "cpu_verified_pending_independent_review",
+  "tests": {
+    "all_passed": true,
+    "formal_gate_incremental": 1,
+    "policy_cpu": 3,
+    "simulator": 47
+  }
+}

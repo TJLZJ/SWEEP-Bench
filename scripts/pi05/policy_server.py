@@ -20,6 +20,7 @@ from sweep_config import make_config
 from rtc import RTCPolicy
 from checkpoint_manifest import verify
 from protocol import identity as protocol_identity
+from source_guard import check as check_sources
 
 
 class Runtime:
@@ -112,6 +113,9 @@ def main():
     p.add_argument("--run-id",required=True)
     p.add_argument("--ready-file",type=Path)
     args = p.parse_args()
+    source_identity=check_sources("policy_server.py")
+    protocol=protocol_identity()
+    assert protocol["protocol_id"]==os.environ["SWEEP_EVAL_PROTOCOL_ID"]
     # Claim the socket before warmup; a conflicting process must fail without
     # ever publishing another job's readiness.
     server = HTTPServer(("127.0.0.1",args.port),BaseHTTPRequestHandler)
@@ -131,7 +135,7 @@ def main():
         warmup_times[mode]=runtime.predict({**warmup,"request_id":request,"inference_mode":mode})["latency_s"]
     runtime.episode=None;runtime.last_request=-1
     runtime.stats.update(predictions=0,resets=0,latencies_s=[],initial_inputs=[],warmup_s=warmup_times)
-    info={"protocol_id":protocol_identity()["protocol_id"],"action_dim":8,"action_horizon":runtime.horizon,"control_mode":"joint_pos",
+    info={"protocol_id":protocol["protocol_id"],"source_identity":source_identity,"action_dim":8,"action_horizon":runtime.horizon,"control_mode":"joint_pos",
         "control_frequency":20,"model_name":"pi05","task":runtime.task,"prompt":runtime.prompt,"modes":["sync","async","rtc"],
         "run_id":args.run_id,"pid":os.getpid(),"checkpoint":str(runtime.checkpoint.resolve()),
         "checkpoint_id":runtime.identity['checkpoint_id'],"training_step":runtime.identity['training_step']}

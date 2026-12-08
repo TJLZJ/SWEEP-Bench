@@ -29,6 +29,15 @@ def aggregate(paths,expected,stage=None):
         assert c['timing_protocol']=='controlled_steps_v1'
         identities.add(c['policy_identity']['checkpoint_id'])
         if stage:assert c['protocol']['protocol_id']==c['policy_identity']['protocol_id']
+        if stage in ('readback_pilot','readback_formal'):
+            from protocol import identity
+            from source_guard import ROOT,read_lock
+            from transport_v2 import validate_receipt,SCHEMA
+            assert c['protocol']==identity() and c['observation_transport']==SCHEMA
+            assert Path(path).resolve().is_relative_to(Path(read_lock()['output_root'])/stage.removeprefix('readback_')/'evaluations'),'Old/or foreign output route'
+            assert c['source_identity']['checkout']==str(ROOT)
+            assert c['policy_identity']['source_identity']['checkout']==str(ROOT)
+            for i,episode in enumerate(episodes):validate_receipt(Path(path).parent/'workers'/f'episode_{i:04d}',episode['length'])
         protocols.add(c.get('protocol',{}).get('protocol_id','unversioned'))
         pairing_versions.add(c.get('pairing_rule',{}).get('schema','legacy'))
         new_pairing=c.get('pairing_rule')==PAIRING_RULE
@@ -86,12 +95,13 @@ def aggregate(paths,expected,stage=None):
     assert len(protocols)==1,'Mixed evaluation implementations'
     if stage:assert 'unversioned' not in protocols
     if stage:
-        speeds=[.25] if stage=='pilot' else [round(.1+.025*i,3) for i in range(13)]
-        seeds=[10000] if stage=='pilot' else [10000,20000,30000]
+        v2=stage in ('readback_pilot','readback_formal')
+        speeds=[.4] if v2 else [.25] if stage=='pilot' else [round(.1+.025*i,3) for i in range(13)]
+        seeds=([10036] if stage=='readback_pilot' else [10000,20000,30000]) if v2 else [10000] if stage=='pilot' else [10000,20000,30000]
         scope='official_table_subset' if stage=='pilot' else 'official_full_185'
         required={('ConveyorAxleSeat-v0',v,s,m,e,scope) for v in speeds for s in seeds for m in ('sync','async','rtc') for e in (3,10)}
         assert cells==required,f'Incomplete or unexpected {stage} matrix: missing={required-cells}, extra={cells-required}'
-        assert expected==(20 if stage=='pilot' else 50)
+        assert expected==(6 if stage=='readback_pilot' else 20 if stage=='pilot' else 50)
     combined=[]
     for (task,speed,mode,execute,scope),eps in sorted(pooled.items()):
         successful=[x['first_success_length'] for x in eps if x['success']]
@@ -110,7 +120,7 @@ def aggregate(paths,expected,stage=None):
 if __name__=='__main__':
     p=argparse.ArgumentParser();p.add_argument('results',nargs='+',type=Path)
     p.add_argument('--expected-episodes',type=int,required=True);p.add_argument('--output',type=Path,required=True)
-    p.add_argument('--stage',choices=['pilot','formal'])
+    p.add_argument('--stage',choices=['pilot','formal','readback_pilot','readback_formal'])
     a=p.parse_args();result=aggregate(a.results,a.expected_episodes,a.stage)
     a.output.write_text(json.dumps(result,indent=2,allow_nan=False))
     with a.output.with_suffix('.csv').open('w') as f:

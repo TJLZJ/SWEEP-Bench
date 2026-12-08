@@ -30,6 +30,11 @@ def child(root,index,previous=None,pid=None,change=None):
     stats={'errors':0,'resets':index+1,'checkpoint':'/checkpoint','predictions':index+1,
            'initial_inputs':([] if previous is None else previous['initial_inputs'])+[request],
            'latencies_s':[.1]*(index+1)}
+    from transport_v2 import SCHEMA
+    from source_guard import read_lock
+    names=read_lock()['expected_textures']
+    (root/'transport-start.json').write_text(json.dumps({'schema':SCHEMA,'device':'cuda:0'}))
+    (root/'transport-finish.json').write_text(json.dumps({'schema':SCHEMA,'restored':True,'error_type':None,'calls':{k:3 for k in names},'textures':{k:{n:3 for n in v} for k,v in names.items()},'texture_order':names}))
     (root/'results.json').write_text(json.dumps({'config':cfg,'episodes':eps}))
     (root/'policy-stats.json').write_text(json.dumps(stats))
     trace=[{'event':'request','episode_seed':seed,'request_id':0,'observation_step':0,'ready_step':2,'input_image_sha256':request['image_sha256']},
@@ -79,7 +84,7 @@ class IsolatedTests(unittest.TestCase):
     def test_child_nonzero_publishes_failure_only(self):
         with tempfile.TemporaryDirectory() as d:
             output=Path(d)/'cell';argv=['evaluate_isolated.py','--server-url','http://localhost:1','--output',str(output),'--mode','sync','--execute','3','--episodes','2']
-            with patch('sys.argv',argv),patch('evaluate_isolated.cancellation_flag',return_value={'signal':None}),patch('evaluate_isolated.run_worker',return_value=(123,7)):
+            with patch('evaluate_isolated.check_sources',return_value={}),patch('sys.argv',argv),patch('evaluate_isolated.cancellation_flag',return_value={'signal':None}),patch('evaluate_isolated.run_worker',return_value=(123,7)):
                 with self.assertRaises(RuntimeError):main()
             self.assertFalse((output/'results.json').exists())
             self.assertFalse(json.loads((output/'failure.json').read_text())['complete'])

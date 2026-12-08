@@ -1,0 +1,9 @@
+{
+  "protocol_id_candidate": "e57c7c687ae7aecf154f638d6cc76bc034036f27bb1f19153b0a91358bf0734e",
+  "source_files": 585,
+  "sdk_native_files": 9,
+  "old_protocol_id": "38b1dfb04ce9b5ca9257c9b2bcb7ee520509d38350d85bcfbfdd56873d004c2b",
+  "old_source_files": 576,
+  "all_old_source_sha_unchanged": true,
+  "gpu_submitted": false
+}

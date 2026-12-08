@@ -1,0 +1,13 @@
+{
+  "protocol_id": "e57c7c687ae7aecf154f638d6cc76bc034036f27bb1f19153b0a91358bf0734e",
+  "contracts": {
+    "pilot": {
+      "path": "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/contracts/pilot.json",
+      "sha256": "83e5fe9759113ac505c2347ea2ff6da75f4a1f7c5079cb3d76d0d0f4b702f43b"
+    },
+    "formal": {
+      "path": "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2/contracts/formal.json",
+      "sha256": "3421e91459a5f01c3752fd3c11dbd6abce33e5bda4a757c018b84314d3f0c45a"
+    }
+  }
+}

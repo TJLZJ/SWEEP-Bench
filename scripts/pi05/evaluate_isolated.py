@@ -9,6 +9,7 @@ import subprocess
 import sys
 
 from pairing import PAIRING_RULE,load_cell
+from source_guard import check as check_sources,child_environment
 
 PROCESS_SCHEMA='isolated_episode_workers_v1'
 
@@ -42,7 +43,7 @@ def stop_worker(proc,grace=3.):
 
 def run_worker(command,log,cancel,grace=3.):
     if cancel['signal'] is not None:raise InterruptedError(f"Driver cancelled by signal {cancel['signal']}")
-    proc=subprocess.Popen(command,stdout=log,stderr=subprocess.STDOUT,start_new_session=True)
+    proc=subprocess.Popen(command,stdout=log,stderr=subprocess.STDOUT,start_new_session=True,env=child_environment())
     try:
         while True:
             if cancel['signal'] is not None:raise InterruptedError(f"Driver cancelled by signal {cancel['signal']}")
@@ -70,6 +71,8 @@ def read_child(root,index,seed,pid,previous_config,previous_stats):
         assert stats['initial_inputs'][:-1]==previous_stats['initial_inputs']
         assert stats['latencies_s'][:old_predictions]==previous_stats['latencies_s']
     load_cell(path,value,{'initial_inputs':[stats['initial_inputs'][-1]]})
+    from transport_v2 import validate_receipt
+    validate_receipt(root,eps[0]['length'])
     trace=[json.loads(line) for line in (root/'trace.jsonl').read_text().splitlines()]
     assert all(row['episode_seed']==seed for row in trace)
     requests=[x for x in trace if x['event']=='request'];actions=[x for x in trace if x['event']=='action']
@@ -127,12 +130,14 @@ def main():
     p.add_argument('--task',default='ConveyorAxleSeat-v0');p.add_argument('--seed',type=int,default=10000)
     p.add_argument('--episodes',type=int,required=True);p.add_argument('--speed',type=float,default=.25)
     p.add_argument('--backgrounds',choices=['table','passing'],default='table');a=p.parse_args();assert a.episodes>0
+    source_identity=check_sources("evaluate_isolated.py")
     cancel=cancellation_flag()
     expected={'task':a.task,'inference_mode':a.mode,'replan_steps':a.execute,'speed':a.speed,
         'background_scope':'official_full_185' if a.backgrounds=='passing' else 'official_table_subset',
         'control_frequency':20,'delay_steps':2,'action_horizon':10,'timing_protocol':'controlled_steps_v1',
         'platform_style':'box','pairing_rule':PAIRING_RULE}
     writer=CellWriter(a.output,a.seed,a.episodes,expected);entry=Path(__file__).with_name('evaluate.py')
+    atomic_json(a.output/'driver-source.json',source_identity)
     try:
         for index in range(a.episodes):
             worker=a.output/'workers'/f'episode_{index:04d}'

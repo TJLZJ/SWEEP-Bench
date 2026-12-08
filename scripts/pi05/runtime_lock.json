@@ -1,0 +1,287 @@
+{
+  "camera_identity": {
+    "hand_camera": {
+      "far": 100,
+      "fov": 1.5707963267948966,
+      "height": 128,
+      "intrinsic": null,
+      "local_pose": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "near": 0.01,
+      "shader_config": {
+        "shader_pack": "minimal",
+        "shader_pack_config": {},
+        "texture_names": {
+          "Color": [
+            "rgb"
+          ],
+          "PositionSegmentation": [
+            "position",
+            "depth",
+            "segmentation"
+          ]
+        }
+      },
+      "shader_pack": "minimal",
+      "uid": "hand_camera",
+      "width": 128
+    },
+    "head_camera": {
+      "far": 100,
+      "fov": 0.85,
+      "height": 224,
+      "intrinsic": null,
+      "local_pose": [
+        [
+          2.272784471511841,
+          2.136122465133667,
+          2.2155392169952393,
+          0.003954265732318163,
+          -0.44884249567985535,
+          0.0019861713517457247,
+          0.8935998678207397
+        ]
+      ],
+      "near": 0.01,
+      "shader_config": {
+        "shader_pack": "default",
+        "shader_pack_config": {},
+        "texture_names": {
+          "Albedo": [
+            "albedo"
+          ],
+          "Color": [
+            "rgb"
+          ],
+          "Normal": [
+            "normal"
+          ],
+          "Position": [
+            "position",
+            "depth"
+          ],
+          "Segmentation": [
+            "segmentation"
+          ]
+        }
+      },
+      "shader_pack": "default",
+      "uid": "head_camera",
+      "width": 224
+    },
+    "side_camera_minus_y": {
+      "far": 100,
+      "fov": 1.0,
+      "height": 224,
+      "intrinsic": null,
+      "local_pose": [
+        [
+          2.384328842163086,
+          2.5258731842041016,
+          1.5433495044708252,
+          0.27136948704719543,
+          0.28025585412979126,
+          0.08293426036834717,
+          -0.9170262813568115
+        ]
+      ],
+      "near": 0.01,
+      "shader_config": {
+        "shader_pack": "default",
+        "shader_pack_config": {},
+        "texture_names": {
+          "Albedo": [
+            "albedo"
+          ],
+          "Color": [
+            "rgb"
+          ],
+          "Normal": [
+            "normal"
+          ],
+          "Position": [
+            "position",
+            "depth"
+          ],
+          "Segmentation": [
+            "segmentation"
+          ]
+        }
+      },
+      "shader_pack": "default",
+      "uid": "side_camera_minus_y",
+      "width": 224
+    },
+    "side_camera_plus_y": {
+      "far": 100,
+      "fov": 1.0,
+      "height": 224,
+      "intrinsic": null,
+      "local_pose": [
+        [
+          2.3711416721343994,
+          1.7473586797714233,
+          1.562799334526062,
+          0.2830394506454468,
+          -0.2885722517967224,
+          0.08973020315170288,
+          0.9102544784545898
+        ]
+      ],
+      "near": 0.01,
+      "shader_config": {
+        "shader_pack": "default",
+        "shader_pack_config": {},
+        "texture_names": {
+          "Albedo": [
+            "albedo"
+          ],
+          "Color": [
+            "rgb"
+          ],
+          "Normal": [
+            "normal"
+          ],
+          "Position": [
+            "position",
+            "depth"
+          ],
+          "Segmentation": [
+            "segmentation"
+          ]
+        }
+      },
+      "shader_pack": "default",
+      "uid": "side_camera_plus_y",
+      "width": 224
+    },
+    "wrist_camera": {
+      "far": 100,
+      "fov": 1.5707963267948966,
+      "height": 224,
+      "intrinsic": null,
+      "local_pose": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "near": 0.01,
+      "shader_config": {
+        "shader_pack": "default",
+        "shader_pack_config": {},
+        "texture_names": {
+          "Albedo": [
+            "albedo"
+          ],
+          "Color": [
+            "rgb"
+          ],
+          "Normal": [
+            "normal"
+          ],
+          "Position": [
+            "position",
+            "depth"
+          ],
+          "Segmentation": [
+            "segmentation"
+          ]
+        }
+      },
+      "shader_pack": "default",
+      "uid": "wrist_camera",
+      "width": 224
+    }
+  },
+  "checkout": "/shared/home/jianzhongchen/Projects/SWEEP-Bench-cpu-readback-v2",
+  "compatibility_diagnostic": {
+    "job": "212186",
+    "not_a_reliability_or_repair_claim": true,
+    "review_sha256": "42fc6d9b57e9b6e7c2dad9bd82eef530da4312b9c067a93b131dbb34f20317ce"
+  },
+  "expected_textures": {
+    "hand_camera": [
+      "Color",
+      "PositionSegmentation"
+    ],
+    "head_camera": [
+      "Color",
+      "Position"
+    ],
+    "side_camera_minus_y": [
+      "Color",
+      "Position"
+    ],
+    "side_camera_plus_y": [
+      "Color",
+      "Position"
+    ],
+    "wrist_camera": [
+      "Color",
+      "Position"
+    ]
+  },
+  "get_picture": {
+    "class": "RenderCamera",
+    "end_line": 182,
+    "file": "/shared/home/jianzhongchen/Projects/SWEEP-Bench/.venv/lib/python3.12/site-packages/mani_skill/utils/structs/render_camera.py",
+    "file_sha256": "2b5cacd02212896b0ae4056083d3ff9ead1802560eeb3dcedcddbf3c3e52830c",
+    "function_source_sha256": "240f6890304eece248d84cd11bd2caf11931848f8c4bb2a7e9f0104ec8092d86",
+    "method": "get_picture",
+    "start_line": 160
+  },
+  "hashseed_policy": "unset_before_each_real_python_interpreter_random_per_process",
+  "observation_flags": {
+    "albedo": false,
+    "depth": true,
+    "normal": false,
+    "position": false,
+    "rgb": true,
+    "segmentation": false
+  },
+  "original_protocol_id": "38b1dfb04ce9b5ca9257c9b2bcb7ee520509d38350d85bcfbfdd56873d004c2b",
+  "original_root": "/shared/home/jianzhongchen/Projects/SWEEP-Bench",
+  "output_root": "/shared/public/jianzhongchen/SWEEP-Bench/pi05/cpu-readback-v2",
+  "policy_prefix": "/shared/home/jianzhongchen/Projects/ReflexBench/.pi05-venv",
+  "policy_versions": {
+    "flax": "0.10.2",
+    "jax": "0.5.3",
+    "jaxlib": "0.5.3",
+    "numpy": "1.26.4"
+  },
+  "schema": 1,
+  "sdk_files": {
+    "/shared/home/jianzhongchen/Projects/SWEEP-Bench/.venv/lib/python3.12/site-packages/mani_skill/envs/sapien_env.py": "83066a0e68f8679b02aa7afc56b7f5fcea1e1886b31e9cf50e1aaa3758f56f2c",
+    "/shared/home/jianzhongchen/Projects/SWEEP-Bench/.venv/lib/python3.12/site-packages/mani_skill/envs/scene.py": "2e875f4a053fb5687bee3b7858716be3196bd8d6cae35fbf9ad110b031156fed",
+    "/shared/home/jianzhongchen/Projects/SWEEP-Bench/.venv/lib/python3.12/site-packages/mani_skill/envs/utils/system/backend.py": "ee5910ed020dc4f7883c9f259735e1dd621de068ccc0a723be765e0cbe4980ef",
+    "/shared/home/jianzhongchen/Projects/SWEEP-Bench/.venv/lib/python3.12/site-packages/mani_skill/render/shaders.py": "c3d6237b8fb6c83ed9dc2be5b81a98921bb56786107ce9acdf3fd3035b3e79b7",
+    "/shared/home/jianzhongchen/Projects/SWEEP-Bench/.venv/lib/python3.12/site-packages/mani_skill/sensors/camera.py": "ebc56b515225a2ecf650160146197c4ee12e2726163a29653ab88466fc09697e",
+    "/shared/home/jianzhongchen/Projects/SWEEP-Bench/.venv/lib/python3.12/site-packages/mani_skill/utils/common.py": "2ae6b0332840befccb166858b7e1b54f701e6b37b32fcaefed1973eb71643aae",
+    "/shared/home/jianzhongchen/Projects/SWEEP-Bench/.venv/lib/python3.12/site-packages/mani_skill/utils/structs/render_camera.py": "2b5cacd02212896b0ae4056083d3ff9ead1802560eeb3dcedcddbf3c3e52830c",
+    "/shared/home/jianzhongchen/Projects/SWEEP-Bench/.venv/lib/python3.12/site-packages/sapien/pysapien.cpython-312-x86_64-linux-gnu.so": "0f24a1b131f08ab8e498f341763e30de91a90cfab0908c615c0e8e671b3f7d94",
+    "/shared/home/jianzhongchen/Projects/SWEEP-Bench/.venv/lib/python3.12/site-packages/sapien/pysapien_pinocchio.cpython-312-x86_64-linux-gnu.so": "667b786e39e4d5cb70dc572ee00212f54888a2e78f0c99a862dc06ed280fe06c"
+  },
+  "sim_prefix": "/shared/home/jianzhongchen/Projects/SWEEP-Bench/.venv",
+  "sim_versions": {
+    "mani_skill": "3.0.0b22",
+    "numpy": "2.4.4",
+    "sapien": "3.0.3",
+    "torch": "2.11.0+cu126"
+  },
+  "transport_source_sha256": "6549f03dcf76ca2dc49402a37c2776a8af9d5cd44e7b984db9b1c9ba35a33ca7"
+}
