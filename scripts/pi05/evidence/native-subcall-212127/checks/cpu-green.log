@@ -1,0 +1,36 @@
+test_capture_has_no_stale_texture_after_image_read (test_probe.Tests.test_capture_has_no_stale_texture_after_image_read) ... ok
+test_containing_file_gate_and_ast_gate (test_probe.Tests.test_containing_file_gate_and_ast_gate) ... ok
+test_cpu_and_capture_values_unchanged (test_probe.Tests.test_cpu_and_capture_values_unchanged) ... ok
+test_default_factory_is_not_executed_again (test_probe.Tests.test_default_factory_is_not_executed_again) ... ok
+test_expression_lifetime_and_iteration_equal_original (test_probe.Tests.test_expression_lifetime_and_iteration_equal_original) ... ok
+test_file_markers_are_new_exclusive_and_immediately_readable (test_probe.Tests.test_file_markers_are_new_exclusive_and_immediately_readable) ... ok
+test_hash_or_ast_drift_fails_before_function_runs (test_probe.Tests.test_hash_or_ast_drift_fails_before_function_runs) ... ok
+test_marker_sink_failure_is_closed_and_no_retained_return_handle (test_probe.Tests.test_marker_sink_failure_is_closed_and_no_retained_return_handle) ... ok
+test_native_exception_and_cancellation_release_without_storing_traceback (test_probe.Tests.test_native_exception_and_cancellation_release_without_storing_traceback) ... ok
+test_primitive_context_only_and_no_extra_sync (test_probe.Tests.test_primitive_context_only_and_no_extra_sync) ... ok
+test_real_camera_order_in_lambda_metadata_and_scope_restoration (test_probe.Tests.test_real_camera_order_in_lambda_metadata_and_scope_restoration) ... ok
+test_all_clones_validate_before_assignment_and_restore (test_runner.RunnerTests.test_all_clones_validate_before_assignment_and_restore) ... ok
+test_cancel_during_popen_registration (test_runner.RunnerTests.test_cancel_during_popen_registration) ... ok
+test_comparison_separates_ab_equality_unknown_original_and_intervention (test_runner.RunnerTests.test_comparison_separates_ab_equality_unknown_original_and_intervention) ... ok
+test_initial_hash_and_pixel_gate_before_actions (test_runner.RunnerTests.test_initial_hash_and_pixel_gate_before_actions) ... ok
+test_native_attach_timeout_reaps_gdb_resumes_child (test_runner.RunnerTests.test_native_attach_timeout_reaps_gdb_resumes_child) ... ok
+test_native_identity_rejects_foreign_reused_and_dead (test_runner.RunnerTests.test_native_identity_rejects_foreign_reused_and_dead) ... ok
+test_native_stopped_child_cancel_resumes_and_closes (test_runner.RunnerTests.test_native_stopped_child_cancel_resumes_and_closes) ... ok
+test_native_unsupported_never_spawns_gdb (test_runner.RunnerTests.test_native_unsupported_never_spawns_gdb) ... ok
+test_paths_and_launch_fail_closed (test_runner.RunnerTests.test_paths_and_launch_fail_closed) ... ok
+test_progress_ignores_markers (test_runner.RunnerTests.test_progress_ignores_markers) ... ok
+test_real_cancel_and_stall_cleanup (test_runner.RunnerTests.test_real_cancel_and_stall_cleanup) ... ok
+test_real_prefix_exact_58_and_one_unreturned (test_runner.RunnerTests.test_real_prefix_exact_58_and_one_unreturned) ... ok
+test_request_order_and_observation_boundary_rejected (test_runner.RunnerTests.test_request_order_and_observation_boundary_rejected) ... ok
+test_wrong_seed_truncated_trace_and_action_rejected (test_runner.RunnerTests.test_wrong_seed_truncated_trace_and_action_rejected) ... ok
+test_actual_59_step_request_comparison_preserves_unknown_coverage (test_nullable_requests.Tests.test_actual_59_step_request_comparison_preserves_unknown_coverage) ... ok
+test_all_raw_chunks_shape_and_finite_and_original_return_boundary (test_nullable_requests.Tests.test_all_raw_chunks_shape_and_finite_and_original_return_boundary) ... ok
+test_known_mismatch_is_not_unknown (test_nullable_requests.Tests.test_known_mismatch_is_not_unknown) ... ok
+test_malformed_nonnull_or_actual_hashes_rejected (test_nullable_requests.Tests.test_malformed_nonnull_or_actual_hashes_rejected) ... ok
+test_actual_worker_both_arms_full_59_steps_and_coverage_roundtrip (test_worker_path.Tests.test_actual_worker_both_arms_full_59_steps_and_coverage_roundtrip) ... ok
+test_actual_worker_initial_rgb_failure_executes_zero_actions (test_worker_path.Tests.test_actual_worker_initial_rgb_failure_executes_zero_actions) ... ok
+
+----------------------------------------------------------------------
+Ran 31 tests in 1.481s
+
+OK

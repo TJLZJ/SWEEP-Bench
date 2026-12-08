@@ -1,0 +1,7 @@
+{
+  "job_id": "212127",
+  "result_directory": "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/diagnostic-subcall-211976_33-v2/212127",
+  "sacct": "212127|COMPLETED|0:0|node5|00:00:30\n",
+  "squeue": "",
+  "time": 1796707461.4172156
+}

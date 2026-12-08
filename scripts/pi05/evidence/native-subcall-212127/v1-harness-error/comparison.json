@@ -1,0 +1,11 @@
+{
+  "codes": {
+    "bare": 1,
+    "marked": 1
+  },
+  "comparison_passed": false,
+  "diagnostic_intervention": false,
+  "diagnostic_only": true,
+  "interpretation": "failed_or_cancelled",
+  "not_a_fix": true
+}

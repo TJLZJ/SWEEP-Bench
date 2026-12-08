@@ -1,0 +1,8 @@
+{
+  "returncode": 75,
+  "status": "stalled",
+  "time": 1796702770.5488653,
+  "output": "/shared/public/jianzhongchen/SWEEP-Bench/pi05/evaluations/211976_33-async-e10-s30000-v0.125",
+  "samples": 498,
+  "sampled_gpu_peak_mib": 11179
+}

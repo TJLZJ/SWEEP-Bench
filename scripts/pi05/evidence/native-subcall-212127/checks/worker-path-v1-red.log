@@ -1,0 +1,23 @@
+baseline_runner_sha256 50529e8a1517eeb580629fc36eb9e5183b051c0c3e61cd6cbd1f86c003a503af
+test_actual_worker_both_arms_full_59_steps_and_coverage_roundtrip (test_worker_path.Tests.test_actual_worker_both_arms_full_59_steps_and_coverage_roundtrip) ... torch_imported False sapien_imported False
+ERROR
+
+======================================================================
+ERROR: test_actual_worker_both_arms_full_59_steps_and_coverage_roundtrip (test_worker_path.Tests.test_actual_worker_both_arms_full_59_steps_and_coverage_roundtrip)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/shared/home/jianzhongchen/Projects/SWEEP-Bench/.tmp/subcall-runner-preparation-v2/test_worker_path.py", line 89, in test_actual_worker_both_arms_full_59_steps_and_coverage_roundtrip
+    for arm in ('bare','marked'):self.run_worker(output/arm,arm)
+                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/shared/home/jianzhongchen/Projects/SWEEP-Bench/.tmp/subcall-runner-preparation-v2/test_worker_path.py", line 73, in run_worker
+    else:r.worker(HERE/'unused.json','cpu-only',output,arm)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/shared/home/jianzhongchen/Projects/SWEEP-Bench/.tmp/subcall-runner-preparation/runner.py", line 285, in worker
+    'recorded_input_sha_match':{k:hashlib.sha256(v.tobytes()).hexdigest()==requests[current_request]['input_image_sha256'][k] for k,v in images.items()}})
+                                                                           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^
+TypeError: 'NoneType' object is not subscriptable
+
+----------------------------------------------------------------------
+Ran 1 test in 0.259s
+
+FAILED (errors=1)

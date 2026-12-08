@@ -1,0 +1,42 @@
+test_actual_59_step_request_comparison_preserves_unknown_coverage (test_nullable_requests.Tests.test_actual_59_step_request_comparison_preserves_unknown_coverage) ... ERROR
+test_all_raw_chunks_shape_and_finite_and_original_return_boundary (test_nullable_requests.Tests.test_all_raw_chunks_shape_and_finite_and_original_return_boundary) ... ERROR
+test_known_mismatch_is_not_unknown (test_nullable_requests.Tests.test_known_mismatch_is_not_unknown) ... ok
+test_malformed_nonnull_or_actual_hashes_rejected (test_nullable_requests.Tests.test_malformed_nonnull_or_actual_hashes_rejected) ... ERROR
+
+======================================================================
+ERROR: test_actual_59_step_request_comparison_preserves_unknown_coverage (test_nullable_requests.Tests.test_actual_59_step_request_comparison_preserves_unknown_coverage)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/shared/home/jianzhongchen/Projects/SWEEP-Bench/.tmp/subcall-runner-preparation-v2/test_nullable_requests.py", line 24, in test_actual_59_step_request_comparison_preserves_unknown_coverage
+    observed.append(r.compare_request_rgb(request,actual))
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/shared/home/jianzhongchen/Projects/SWEEP-Bench/.tmp/subcall-runner-preparation-v2/runner.py", line 228, in compare_request_rgb
+    matches={k:v==request['input_image_sha256'][k] for k,v in actual_hashes.items()}
+                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^
+TypeError: 'NoneType' object is not subscriptable
+
+======================================================================
+ERROR: test_all_raw_chunks_shape_and_finite_and_original_return_boundary (test_nullable_requests.Tests.test_all_raw_chunks_shape_and_finite_and_original_return_boundary)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/shared/home/jianzhongchen/Projects/SWEEP-Bench/.tmp/subcall-runner-preparation-v2/test_nullable_requests.py", line 43, in test_all_raw_chunks_shape_and_finite_and_original_return_boundary
+    self.assertEqual([x['original_action_returned'] for x in rows],[True]*58+[False])
+                      ~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'original_action_returned'
+
+======================================================================
+ERROR: test_malformed_nonnull_or_actual_hashes_rejected (test_nullable_requests.Tests.test_malformed_nonnull_or_actual_hashes_rejected)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/shared/home/jianzhongchen/Projects/SWEEP-Bench/.tmp/subcall-runner-preparation-v2/test_nullable_requests.py", line 39, in test_malformed_nonnull_or_actual_hashes_rejected
+    with self.assertRaises(ValueError):r.compare_request_rgb({**request,'input_image_sha256':invalid},request['input_image_sha256'])
+                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/shared/home/jianzhongchen/Projects/SWEEP-Bench/.tmp/subcall-runner-preparation-v2/runner.py", line 228, in compare_request_rgb
+    matches={k:v==request['input_image_sha256'][k] for k,v in actual_hashes.items()}
+                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^
+KeyError: 'fixed_cam'
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.080s
+
+FAILED (errors=3)

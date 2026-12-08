@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "diagnostic_only": true,
+  "executed_on_gpu": false,
+  "precondition": "single env CPU physics, sapien_cuda, SAPIEN 3.0, current thread only",
+  "targets": [
+    {
+      "file": "/shared/home/jianzhongchen/Projects/SWEEP-Bench/.venv/lib/python3.12/site-packages/mani_skill/utils/structs/render_camera.py",
+      "file_sha256": "2b5cacd02212896b0ae4056083d3ff9ead1802560eeb3dcedcddbf3c3e52830c",
+      "class": "RenderCamera",
+      "function": "get_picture",
+      "line": 160,
+      "function_source_sha256": "240f6890304eece248d84cd11bd2caf11931848f8c4bb2a7e9f0104ec8092d86",
+      "function_ast_sha256": "44508d7c07d0cc2461ed17ed450ebeb6460aced92ff90316198b97be4f46a110",
+      "target_call_counts": {
+        "torch": 3,
+        "get_picture_cuda": 2
+      },
+      "call_metadata": {
+        "get_picture_cuda": {
+          "camera": "self.name"
+        },
+        "torch": {
+          "camera": "self.name"
+        }
+      },
+      "source": "def get_picture(self, names: Union[str, list[str]]) -> list[torch.Tensor]:\n    if isinstance(names, str):\n        names = [names]\n    if self.scene.gpu_sim_enabled and not self.scene.parallel_in_single_scene:\n        if SAPIEN_RENDER_SYSTEM == \"3.0\":\n            return [\n                self.camera_group.get_picture_cuda(name).torch() for name in names\n            ]\n        elif SAPIEN_RENDER_SYSTEM == \"3.1\":\n            return [x.torch() for x in self.camera_group.get_cuda_pictures(names)]\n    else:\n        if self.scene.backend.render_backend == \"sapien_cuda\":\n            return [\n                self._render_cameras[0].get_picture_cuda(name).torch()[None, ...]\n                for name in names\n            ]\n        else:\n            return [\n                common.to_tensor(self._render_cameras[0].get_picture(name))[\n                    None, ...\n                ]\n                for name in names\n            ]\n"
+    },
+    {
+      "file": "/shared/home/jianzhongchen/Projects/SWEEP-Bench/.venv/lib/python3.12/site-packages/mani_skill/sensors/camera.py",
+      "file_sha256": "ebc56b515225a2ecf650160146197c4ee12e2726163a29653ab88466fc09697e",
+      "class": "Camera",
+      "function": "capture",
+      "line": 187,
+      "function_source_sha256": "62ebfd2ef42d630790b3dfa111a5176434ed790fd13f9297d1345f5f46549894",
+      "function_ast_sha256": "8b7cd37db3f598183a9c461122a2ea0b730a1203b79a4b8104c330d7ada37422",
+      "target_call_counts": {
+        "take_picture": 1
+      },
+      "call_metadata": {
+        "take_picture": {
+          "camera": "self.camera.name",
+          "texture": "None"
+        }
+      },
+      "source": "def capture(self):\n    self.camera.take_picture()\n"
+    },
+    {
+      "file": "/shared/home/jianzhongchen/Projects/SWEEP-Bench/scripts/pi05/evaluate.py",
+      "file_sha256": "43babb87147183a7ad627eff3f9b680d6b605d5bbe03d7e3848748ca5fc41ae2",
+      "class": null,
+      "function": "images_from_obs",
+      "line": 44,
+      "function_source_sha256": "2d1903b9c200891e9084d908db5c42fde8fc0210ae42460d946d0a28b43e55ff",
+      "function_ast_sha256": "6d5ee516e07a86d5c4cdef275e24a1bedfd661c9cddac8ec6147fec8bde698b1",
+      "target_call_counts": {
+        "cpu": 1
+      },
+      "call_metadata": {
+        "cpu": {
+          "camera": "name",
+          "texture": "'rgb'"
+        }
+      },
+      "source": "def images_from_obs(obs):\n    sensors=obs['sensor_data']\n    rgb=lambda name:sensors[name]['rgb'][0].detach().cpu().numpy().astype(np.uint8)\n    return {'fixed_cam':build_sensor_composite({name:rgb(name) for row in SENSOR_COMPOSITE_LAYOUT for name in row},224,224),\n            'wrist_cam':resize_rgb_to_schema(rgb('wrist_camera'),224,224)}\n"
+    }
+  ]
+}

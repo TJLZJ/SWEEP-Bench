@@ -1,0 +1,153 @@
+{
+  "argv": [
+    "sbatch",
+    "--partition=gpu",
+    "--parsable",
+    "--job-name=sweep-subcall-33-v2",
+    "--nodelist=node5",
+    "--gres=gpu:1",
+    "--cpus-per-task=8",
+    "--mem=64G",
+    "--time=01:30:00",
+    "--no-requeue",
+    "--chdir=/shared/home/jianzhongchen/Projects/SWEEP-Bench",
+    "--output=/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/diagnostic-subcall-211976_33-v2/%j.slurm.log",
+    "--comment=diagnostic-only v2 nullable fix; 211976_33 seed30028 prefix59 bare+marked; no formal retry",
+    "--wrap=exec /shared/home/jianzhongchen/Projects/SWEEP-Bench/.venv/bin/python /shared/home/jianzhongchen/Projects/SWEEP-Bench/.tmp/subcall-runner-preparation-v2/runner.py run --manifest /shared/home/jianzhongchen/Projects/SWEEP-Bench/.tmp/subcall-runner-preparation-v2/runner-manifest.json --digest a52a518657be10c7ddb23c672c1254d9607d9b73e2a9aabb8dc230c6ff6ab1a1 --review-sha 891c563cefd5797506bc512a9a3e211cc2c8a081b5e94d9fab5893ea06ce6502"
+  ],
+  "diagnostic_only": true,
+  "gate": "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/diagnostic-slot-after-batch2.json",
+  "gate_sha256": "dd7cdf0205c69b4e35f4be5c3629558329e667387fc8ac51638d44dcd3b3616e",
+  "launcher_sha256": "1ee4753b8b3c6d06954b6335f59a0177ebc2af1da8e7ba7a6867924c2c3a444e",
+  "live_gate": {
+    "array_accounting": "211976_21|COMPLETED|0:0|node5\n211976_32|FAILED|75:0|node5\n211976_33|FAILED|75:0|node5\n211976_42|COMPLETED|0:0|node5\n211976_73|FAILED|1:0|node5\n211976_77|COMPLETED|0:0|node4\n211976_79|COMPLETED|0:0|node4\n211976_84|COMPLETED|0:0|node4\n211976_89|COMPLETED|0:0|node5\n211976_107|COMPLETED|0:0|node5\n211976_109|COMPLETED|0:0|node4\n211976_135|COMPLETED|0:0|node5\n211976_142|COMPLETED|0:0|node4\n211976_144|COMPLETED|0:0|node4\n211976_148|COMPLETED|0:0|node5\n211976_161|COMPLETED|0:0|node5\n211976_171|COMPLETED|0:0|node4\n211976_184|COMPLETED|0:0|node5\n211976_189|COMPLETED|0:0|node5\n211976_192|COMPLETED|0:0|node5\n211976_206|COMPLETED|0:0|node4\n211976_213|COMPLETED|0:0|node4\n211976_217|COMPLETED|0:0|node5\n211976_221|FAILED|75:0|node5\n",
+    "cells": {
+      "21": {
+        "exitcode": "0:0",
+        "node": "node5",
+        "state": "COMPLETED"
+      },
+      "32": {
+        "exitcode": "75:0",
+        "node": "node5",
+        "state": "FAILED"
+      },
+      "33": {
+        "exitcode": "75:0",
+        "node": "node5",
+        "state": "FAILED"
+      },
+      "42": {
+        "exitcode": "0:0",
+        "node": "node5",
+        "state": "COMPLETED"
+      },
+      "73": {
+        "exitcode": "1:0",
+        "node": "node5",
+        "state": "FAILED"
+      },
+      "77": {
+        "exitcode": "0:0",
+        "node": "node4",
+        "state": "COMPLETED"
+      },
+      "79": {
+        "exitcode": "0:0",
+        "node": "node4",
+        "state": "COMPLETED"
+      },
+      "84": {
+        "exitcode": "0:0",
+        "node": "node4",
+        "state": "COMPLETED"
+      },
+      "89": {
+        "exitcode": "0:0",
+        "node": "node5",
+        "state": "COMPLETED"
+      },
+      "107": {
+        "exitcode": "0:0",
+        "node": "node5",
+        "state": "COMPLETED"
+      },
+      "109": {
+        "exitcode": "0:0",
+        "node": "node4",
+        "state": "COMPLETED"
+      },
+      "135": {
+        "exitcode": "0:0",
+        "node": "node5",
+        "state": "COMPLETED"
+      },
+      "142": {
+        "exitcode": "0:0",
+        "node": "node4",
+        "state": "COMPLETED"
+      },
+      "144": {
+        "exitcode": "0:0",
+        "node": "node4",
+        "state": "COMPLETED"
+      },
+      "148": {
+        "exitcode": "0:0",
+        "node": "node5",
+        "state": "COMPLETED"
+      },
+      "161": {
+        "exitcode": "0:0",
+        "node": "node5",
+        "state": "COMPLETED"
+      },
+      "171": {
+        "exitcode": "0:0",
+        "node": "node4",
+        "state": "COMPLETED"
+      },
+      "184": {
+        "exitcode": "0:0",
+        "node": "node5",
+        "state": "COMPLETED"
+      },
+      "189": {
+        "exitcode": "0:0",
+        "node": "node5",
+        "state": "COMPLETED"
+      },
+      "192": {
+        "exitcode": "0:0",
+        "node": "node5",
+        "state": "COMPLETED"
+      },
+      "206": {
+        "exitcode": "0:0",
+        "node": "node4",
+        "state": "COMPLETED"
+      },
+      "213": {
+        "exitcode": "0:0",
+        "node": "node4",
+        "state": "COMPLETED"
+      },
+      "217": {
+        "exitcode": "0:0",
+        "node": "node5",
+        "state": "COMPLETED"
+      },
+      "221": {
+        "exitcode": "75:0",
+        "node": "node5",
+        "state": "FAILED"
+      }
+    },
+    "own_queue": "",
+    "prior_diagnostic_accounting": "212084|FAILED|1:0|node5\n"
+  },
+  "manifest_sha256": "a52a518657be10c7ddb23c672c1254d9607d9b73e2a9aabb8dc230c6ff6ab1a1",
+  "review_sha256": "891c563cefd5797506bc512a9a3e211cc2c8a081b5e94d9fab5893ea06ce6502",
+  "root_authorized": true,
+  "time": 1796707401.2373672
+}

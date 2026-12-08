@@ -1,0 +1,43 @@
+{
+  "correction": "Original known hashes, unknown original hashes, and A/B mutual equality must be separate. Unknown does not equal matched. V2 must run the actual 59-step control/observation comparison path using the real six-request nullable trace in CPU tests, and audit other field assumptions.",
+  "diagnostic_job_id": "212084",
+  "finding": "Both arms passed exact initial state/RGB and completed 10 steps, then request1 input_image_sha256=None caused TypeError. This is a diagnostic runner failure, not native simulator failure or repair evidence.",
+  "gpu_resubmission_authorized_by_this_review": false,
+  "old_files_preserved": true,
+  "original_rgb_coverage": {
+    "known_request_ids": [
+      0
+    ],
+    "known_views": [
+      "fixed_cam",
+      "wrist_cam"
+    ],
+    "unknown_request_ids": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  "original_trace_sha256": "427991e2ef9e6a329059fa3d1de99adfd0ec1eecbfab5e466d13eb2d5deeddd3",
+  "review_error": "The reviewer incorrectly stated that all six original requests had comparable image hashes. Prior CPU review exercised trace reconstruction but omitted nullable hash comparison through the full control loop.",
+  "reviewer": "libero_final_verify",
+  "runtime_evidence_sha256": {
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/diagnostic-subcall-211976_33/212084/bare/exit.json": "27c8ca382a3785199ebaaac4716cb8adce6e437a5d543c2567df0beff812fe85",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/diagnostic-subcall-211976_33/212084/bare/initial-gate.json": "a3cf9b861f71b52459d7d86a5cda9a74a0964d8e9b0f285a555166cbab45f2d6",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/diagnostic-subcall-211976_33/212084/bare/progress.jsonl": "d091425e508c8a04a9598b39fb7b93770bcec2a5e59cb5d9f640f4d15d719b66",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/diagnostic-subcall-211976_33/212084/bare/worker.log": "8a2a8d892bf1c5a1f4e81d45a08d5268ffee02569a8f22b0a04ed50b7918a332",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/diagnostic-subcall-211976_33/212084/comparison.json": "c2d19cadc922c6aea9490628a7f329c52ecc467517ea80d550c10187b2820582",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/diagnostic-subcall-211976_33/212084/identity.json": "8ea4344d025bd52e34984f4382f19446d043cc252b9113e88a1b381e46c6c3da",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/diagnostic-subcall-211976_33/212084/marked/exit.json": "d15524823583ab72f6c91ed26edadee113ee637a4cf9ad1a68681da4d9941254",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/diagnostic-subcall-211976_33/212084/marked/initial-gate.json": "a3cf9b861f71b52459d7d86a5cda9a74a0964d8e9b0f285a555166cbab45f2d6",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/diagnostic-subcall-211976_33/212084/marked/progress.jsonl": "d091425e508c8a04a9598b39fb7b93770bcec2a5e59cb5d9f640f4d15d719b66",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/diagnostic-subcall-211976_33/212084/marked/worker.log": "329e3ecc874750bf3adc667229d793607aaabee3cab1d51656eb7815151d4228"
+  },
+  "schema": 1,
+  "status": "prior_readiness_inadequate_runtime_bug_confirmed",
+  "superseded_runner_review_sha256": "bb86c394d67f632b78e018c9a14b07672baf09e469222c0f52a5f51ff2050994",
+  "time_utc": "2026-12-08T05:07:08.716800+00:00",
+  "v1_manifest_sha256": "9985dd3e9f15f2267ba30566d395f259f7ab861778a0f20473526ccd2fbde844"
+}

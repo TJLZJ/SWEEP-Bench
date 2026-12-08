@@ -1,0 +1,70 @@
+{
+  "limitations": [
+    "GPU runner has not been executed; actual native behavior remains unverified.",
+    "A/B uses fresh simulator processes and fixed actions, with no persistent policy CUDA residency or prior policy-request history.",
+    "Logging and native stack capture change wall timing; Python object-lifetime seams do not prove native driver invisibility.",
+    "Fixed PYTHONHASHSEED=0 differs from unknown original hash seed; image and A/B equality checks expose observed replay drift.",
+    "Both arms passing means not reproduced under this replay, never root-cause fixed.",
+    "Native gdb evidence may be unavailable or incomplete due ptrace restrictions; no privilege bypass is allowed.",
+    "GPU allocation, placement, capacity restoration and specific submission command require root review before execution.",
+    "A SIGSTOP/gdb intervention makes the A/B outcome inconclusive even when both arms later exit zero; per-arm facts remain preserved."
+  ],
+  "manifest_sha256": "9985dd3e9f15f2267ba30566d395f259f7ab861778a0f20473526ccd2fbde844",
+  "probe_sha256": "aa2e07575105cb9e6ab392c0a2c142d441c9cfbb3912449192c1cd3749c4ec85",
+  "reviewer": "libero_final_verify",
+  "runner_sha256": "50529e8a1517eeb580629fc36eb9e5183b051c0c3e61cd6cbd1f86c003a503af",
+  "schema": 1,
+  "scope": "Independent static and CPU-only diagnostic readiness review; not GPU execution authorization or native bug fix validation",
+  "status": "passed",
+  "supersedes_review_sha256": "73fbbe59db920760e741a56d3c22f9f0373a0e8fdda3122622368e180da9a41d",
+  "target": {
+    "attempt": "211976_33",
+    "execute": 10,
+    "mode": "async",
+    "seed": 30028,
+    "speed": 0.125,
+    "step": 59
+  },
+  "tests_sha256": {
+    "test_probe.py": "85acfc72c0f4846dccd8ff75147b1fe1a80453dd9e03a927acc27f14898cbc67",
+    "test_runner.py": "7119831c07ff76a2617f2398c8ff0b5944b2554d578c6cecb1160e1fad3de6e9"
+  },
+  "time_utc": "2026-12-08T04:26:08.784995+00:00",
+  "verification": {
+    "bundle_files_sha_verified": 14,
+    "cancel_and_timeout_cleanup_cpu_seams": true,
+    "capture_texture_null_no_stale_last_texture": true,
+    "cuda_visible_devices": "",
+    "diagnostic_output_excluded_from_formal": true,
+    "exception_propagation_and_instrumentation_restoration": true,
+    "independent_linux_cpu_tests": 25,
+    "independent_test_runs": [
+      {
+        "count": 23,
+        "description": "base probe and runner before two narrow metadata/summary changes",
+        "seconds": 0.597
+      },
+      {
+        "count": 1,
+        "description": "new capture null-texture test",
+        "seconds": 0.002
+      },
+      {
+        "count": 14,
+        "description": "all current runner tests including intervention outcome",
+        "seconds": 0.651
+      }
+    ],
+    "initial_full_state_and_RGB_gate_precedes_any_step": true,
+    "native_stack_intervention_forces_inconclusive_even_both_exit_zero": true,
+    "native_stack_only_after_initial_gate_and_240s_no_progress": true,
+    "next_action_from_recorded_chunk_and_frozen_schedule": 59,
+    "noninitial_original_request_rgb_mismatch_is_inconclusive": true,
+    "original_actions_exact": 58,
+    "original_artifacts_sha_verified": 8,
+    "owned_pidfd_stop_identity_checked_gdb_bounded_then_resume": true,
+    "source_file_function_source_and_AST_binding": true,
+    "source_files_sha_verified": 582,
+    "temporary_handle_destruction_order_matches_original_python_seam": true
+  }
+}

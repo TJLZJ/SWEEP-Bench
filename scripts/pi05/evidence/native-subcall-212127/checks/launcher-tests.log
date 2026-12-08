@@ -1,0 +1,14 @@
+test_cancel_after_intent_zero_submit_and_repeat_closed (test_launch.Tests.test_cancel_after_intent_zero_submit_and_repeat_closed) ... ok
+test_cancel_after_validation_zero_submit (test_launch.Tests.test_cancel_after_validation_zero_submit) ... ok
+test_exact_24_terminal_required_and_owned_queue_empty (test_launch.Tests.test_exact_24_terminal_required_and_owned_queue_empty) ... ok
+test_held_scheduler_lock_blocks_submission (test_launch.Tests.test_held_scheduler_lock_blocks_submission) ... ok
+test_one_submit_receipt_and_repeat_closed (test_launch.Tests.test_one_submit_receipt_and_repeat_closed) ... {"submitted_job": "99", "receipt": "/shared/home/jianzhongchen/Projects/SWEEP-Bench/.tmp/subcall-runner-preparation-v2/tmpg395cg_7/outputs/launch-v2/receipt.json"}
+ok
+test_submit_timeout_unknown_never_retried (test_launch.Tests.test_submit_timeout_unknown_never_retried) ... ok
+test_terminal_accounting_is_exact (test_launch.Tests.test_terminal_accounting_is_exact) ... ok
+test_unknown_response_never_retried (test_launch.Tests.test_unknown_response_never_retried) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.420s
+
+OK

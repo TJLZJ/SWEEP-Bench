@@ -1,0 +1,57 @@
+{
+  "ab_all_actions_results_rgb_exact": true,
+  "ab_equivalent": true,
+  "ab_request_inputs_exact": true,
+  "all_original_requests_verified": false,
+  "codes": {
+    "bare": 0,
+    "marked": 0
+  },
+  "comparison_passed": true,
+  "diagnostic_intervention": false,
+  "diagnostic_only": true,
+  "full_original_trajectory_equivalence_verified": false,
+  "initial_exact": true,
+  "interpretation": "not_reproduced_fixed_actions_limited_original_coverage",
+  "not_a_fix": true,
+  "original_rgb_comparison": {
+    "bare": {
+      "all_original_requests_verified": false,
+      "known_requests": 1,
+      "matched_request_ids": [
+        0
+      ],
+      "matched_requests": 1,
+      "mismatched_request_ids": [],
+      "mismatched_requests": 0,
+      "total_requests": 6,
+      "unknown_request_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "unknown_requests": 5
+    },
+    "marked": {
+      "all_original_requests_verified": false,
+      "known_requests": 1,
+      "matched_request_ids": [
+        0
+      ],
+      "matched_requests": 1,
+      "mismatched_request_ids": [],
+      "mismatched_requests": 0,
+      "total_requests": 6,
+      "unknown_request_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "unknown_requests": 5
+    }
+  }
+}

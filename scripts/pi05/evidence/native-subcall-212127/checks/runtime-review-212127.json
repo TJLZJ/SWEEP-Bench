@@ -1,0 +1,557 @@
+{
+  "arms": {
+    "bare": {
+      "completed_calls_by_stage": {
+        "env_step": 59,
+        "reset": 1
+      },
+      "coverage": {
+        "all_original_requests_verified": false,
+        "known_requests": 1,
+        "matched_request_ids": [
+          0
+        ],
+        "matched_requests": 1,
+        "mismatched_request_ids": [],
+        "mismatched_requests": 0,
+        "total_requests": 6,
+        "unknown_request_ids": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "unknown_requests": 5
+      },
+      "gpu": {
+        "arm": "bare",
+        "hashseed": "0",
+        "pci": "0000:b8:00.0",
+        "uuid": "221aed13-6c01-f30e-bba3-aa8de19e7fb9"
+      },
+      "markers": 120,
+      "max_call_seconds": {
+        "env_step": 0.025043126,
+        "reset": 1.260499169
+      },
+      "steps": 59,
+      "wall_seconds": 15.068438544054516,
+      "worker": {
+        "pid": 3407475,
+        "ppid": 3407223,
+        "start": 99106774,
+        "state": "R",
+        "uid": 2020
+      }
+    },
+    "marked": {
+      "completed_calls_by_stage": {
+        "cpu": 264,
+        "env_step": 59,
+        "get_picture_cuda": 610,
+        "reset": 1,
+        "take_picture": 305,
+        "torch": 610
+      },
+      "coverage": {
+        "all_original_requests_verified": false,
+        "known_requests": 1,
+        "matched_request_ids": [
+          0
+        ],
+        "matched_requests": 1,
+        "mismatched_request_ids": [],
+        "mismatched_requests": 0,
+        "total_requests": 6,
+        "unknown_request_ids": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "unknown_requests": 5
+      },
+      "gpu": {
+        "arm": "marked",
+        "hashseed": "0",
+        "pci": "0000:b8:00.0",
+        "uuid": "221aed13-6c01-f30e-bba3-aa8de19e7fb9"
+      },
+      "markers": 3698,
+      "max_call_seconds": {
+        "cpu": 0.000168126,
+        "env_step": 0.052708553,
+        "get_picture_cuda": 0.014236998,
+        "reset": 1.151637519,
+        "take_picture": 1.476178905,
+        "torch": 0.000170171
+      },
+      "steps": 59,
+      "wall_seconds": 14.065891398000531,
+      "worker": {
+        "pid": 3407955,
+        "ppid": 3407223,
+        "start": 99108282,
+        "state": "R",
+        "uid": 2020
+      }
+    }
+  },
+  "cleanup_evidence": "Bound runner normal worker exits occur after finally env.close and supervisor clean_tree/proc.wait. Job,batch,extern all COMPLETED0:0; owned default queue empty; launcher pane dead0 and lock released. No direct node5 /proc inspection (README prohibits direct node login).",
+  "comparison": {
+    "ab_all_actions_results_rgb_exact": true,
+    "ab_equivalent": true,
+    "ab_request_inputs_exact": true,
+    "all_original_requests_verified": false,
+    "codes": {
+      "bare": 0,
+      "marked": 0
+    },
+    "comparison_passed": true,
+    "diagnostic_intervention": false,
+    "diagnostic_only": true,
+    "full_original_trajectory_equivalence_verified": false,
+    "initial_exact": true,
+    "interpretation": "not_reproduced_fixed_actions_limited_original_coverage",
+    "not_a_fix": true,
+    "original_rgb_comparison": {
+      "bare": {
+        "all_original_requests_verified": false,
+        "known_requests": 1,
+        "matched_request_ids": [
+          0
+        ],
+        "matched_requests": 1,
+        "mismatched_request_ids": [],
+        "mismatched_requests": 0,
+        "total_requests": 6,
+        "unknown_request_ids": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "unknown_requests": 5
+      },
+      "marked": {
+        "all_original_requests_verified": false,
+        "known_requests": 1,
+        "matched_request_ids": [
+          0
+        ],
+        "matched_requests": 1,
+        "mismatched_request_ids": [],
+        "mismatched_requests": 0,
+        "total_requests": 6,
+        "unknown_request_ids": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "unknown_requests": 5
+      }
+    }
+  },
+  "diagnostic_gpu_uuid": "221aed13-6c01-f30e-bba3-aa8de19e7fb9",
+  "formal_state_unchanged_scope": "210 persisted routes; partial230 sidecar separate; four formal cells still unresolved",
+  "job_id": "212127",
+  "launch_receipt_sha256": "503b74e90f90aa98adc677be523b11645a8cd4825340d90190ee608a67330a9a",
+  "limitations": [
+    "This fresh-process fixed-action test did not reproduce the native failure; no policy server or prior policy-request history was replayed.",
+    "Only request0 has original image hashes. Requests1-5 original RGB and original proprio/history remain unknown; A/B equality does not fill them.",
+    "Original actions1-58 were returned; action59 is reconstructed from recorded request5 and unchanged schedule.",
+    "All-step output RGB comparisons cover fixed_cam; both policy RGB views and proprio compared at six request boundaries. Initial two-view pixel equality is attested by bound runtime gate with independent original PNG/digest linkage.",
+    "GPU UUID differs from original failing attempt; fixed PYTHONHASHSEED=0 may differ from original unknown value.",
+    "Close/reap evidence comes from code-bound normal exit and Slurm termination, not an independent compute-node process inventory."
+  ],
+  "manifest_sha256": "a52a518657be10c7ddb23c672c1254d9607d9b73e2a9aabb8dc230c6ff6ab1a1",
+  "marker_order": {
+    "all_59_step_subcall_sequences_identical": true,
+    "capture_order": [
+      "head_camera",
+      "side_camera_plus_y",
+      "side_camera_minus_y",
+      "wrist_camera",
+      "hand_camera"
+    ],
+    "texture_read_order": [
+      [
+        "head_camera",
+        "Position"
+      ],
+      [
+        "head_camera",
+        "Color"
+      ],
+      [
+        "side_camera_plus_y",
+        "Position"
+      ],
+      [
+        "side_camera_plus_y",
+        "Color"
+      ],
+      [
+        "side_camera_minus_y",
+        "Position"
+      ],
+      [
+        "side_camera_minus_y",
+        "Color"
+      ],
+      [
+        "wrist_camera",
+        "Position"
+      ],
+      [
+        "wrist_camera",
+        "Color"
+      ],
+      [
+        "hand_camera",
+        "Color"
+      ],
+      [
+        "hand_camera",
+        "PositionSegmentation"
+      ]
+    ]
+  },
+  "old_v1_failure_preserved": true,
+  "original_failure_gpu_uuid": "e8b84509-bb0f-2367-8366-a87eb1272f94",
+  "owned_active_queue_raw": "",
+  "reviewer_script_sha256": "ad0b64560c75d4b64378bfcc10bf1d60dad937fdbe58c5e402752d971071cdfc",
+  "runner_review_sha256": "891c563cefd5797506bc512a9a3e211cc2c8a081b5e94d9fab5893ea06ce6502",
+  "runtime_files_sha256": {
+    "/shared/home/jianzhongchen/Projects/SWEEP-Bench/.tmp/subcall-runner-preparation-v2/launch-review.json": "a954f6c551ecc084e77c8e06689c7086ecd592805ae72fc9f8ca49203b9ee50b",
+    "/shared/home/jianzhongchen/Projects/SWEEP-Bench/.tmp/subcall-runner-preparation-v2/launch_once.py": "1ee4753b8b3c6d06954b6335f59a0177ebc2af1da8e7ba7a6867924c2c3a444e",
+    "/shared/home/jianzhongchen/Projects/SWEEP-Bench/.tmp/subcall-runner-preparation-v2/probe.py": "aa2e07575105cb9e6ab392c0a2c142d441c9cfbb3912449192c1cd3749c4ec85",
+    "/shared/home/jianzhongchen/Projects/SWEEP-Bench/.tmp/subcall-runner-preparation-v2/runner-manifest.json": "a52a518657be10c7ddb23c672c1254d9607d9b73e2a9aabb8dc230c6ff6ab1a1",
+    "/shared/home/jianzhongchen/Projects/SWEEP-Bench/.tmp/subcall-runner-preparation-v2/runner-review.json": "891c563cefd5797506bc512a9a3e211cc2c8a081b5e94d9fab5893ea06ce6502",
+    "/shared/home/jianzhongchen/Projects/SWEEP-Bench/.tmp/subcall-runner-preparation-v2/runner.py": "4dc53cb69ed8b933456f0f64455bfc779cfa9ba11b76f3071081cd8b9f794adc",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/diagnostic-subcall-211976_33-v2/212127/bare/3407475.ready.json": "7f64b3c23438353c90de46e3b5ea46c31e4e3d44cb007b05aaeaaab2bc98db6e",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/diagnostic-subcall-211976_33-v2/212127/bare/3407475.stack.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/diagnostic-subcall-211976_33-v2/212127/bare/child.json": "4d888741f09e5d92383c70b1783b2f36edbc9822f33cadea38ec598c7525c518",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/diagnostic-subcall-211976_33-v2/212127/bare/exit.json": "2d05492eaef359a7cee2a2588bd42dfe3ef8b71c8e2f40ccbec2d38c749a62f6",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/diagnostic-subcall-211976_33-v2/212127/bare/gpu.json": "4baca4438889053f3ef36eab32b397c7d61ab494fcc2f83c0ea21c49c3edfb2b",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/diagnostic-subcall-211976_33-v2/212127/bare/initial-gate.json": "a3cf9b861f71b52459d7d86a5cda9a74a0964d8e9b0f285a555166cbab45f2d6",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/diagnostic-subcall-211976_33-v2/212127/bare/initial-state.json": "a20fe66b7e42345aace3276520e8655d23b33a34eeb5e52498d0d8dbc63e8d17",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/diagnostic-subcall-211976_33-v2/212127/bare/markers.jsonl": "9e35e14c1e520e46aa19876c27a0eec1bd124e8a0716e6f8fc66b7457bfb8d5f",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/diagnostic-subcall-211976_33-v2/212127/bare/progress.jsonl": "91a84a5e9193598f721fc7c62ff17c25e1651c6437b0d959a5725a4d4990d72f",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/diagnostic-subcall-211976_33-v2/212127/bare/ptrace-policy.json": "dbaa66341417cb9149e2c41fb38ae07af13d25c089c796c38a49e7baaaa123e0",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/diagnostic-subcall-211976_33-v2/212127/bare/request-inputs.json": "1a3781185842a778631ff5bedfeabf6449e0f1398b4feb70a219a8bb6534e44c",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/diagnostic-subcall-211976_33-v2/212127/bare/request-observations.jsonl": "83f7cc4698a151bc1b5bee25ee23b0bef6a5d11dfbd97fdf171715c05abab64e",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/diagnostic-subcall-211976_33-v2/212127/bare/result.json": "55bd722581f9164217de6d475edbfcb59ce9d7876b29840503562ee12ac796c8",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/diagnostic-subcall-211976_33-v2/212127/bare/worker.log": "573d934cd67427b1caef3763e13c56905e719f97c89e72df6f7894542571ea20",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/diagnostic-subcall-211976_33-v2/212127/comparison.json": "3db19df2746a8acd37c7da495a77b93a195d43445d413fa9aa8819f03a01c8e8",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/diagnostic-subcall-211976_33-v2/212127/identity.json": "1edcd4d028fa95b5d63676ce62227008a1105c2fee203c4cde00d0fc78320bd6",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/diagnostic-subcall-211976_33-v2/212127/marked/3407955.ready.json": "e494846f4b9047c7d761e449dd50b1ac45900a65bbab843287753dc8bd1d0aa6",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/diagnostic-subcall-211976_33-v2/212127/marked/3407955.stack.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/diagnostic-subcall-211976_33-v2/212127/marked/child.json": "b5439f6a68526d0261de4423f47b07334d081787b02177b9dd0ed7d79559f7cb",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/diagnostic-subcall-211976_33-v2/212127/marked/exit.json": "d01b790f5341c3af2a836f28b4d2a388284c18f41396bc1f893351970ef166fe",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/diagnostic-subcall-211976_33-v2/212127/marked/gpu.json": "a6a7159d1de7f7d65c9bb47fdbea0f083dadadeca37a43a9b5ff2c66b9ee0fe0",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/diagnostic-subcall-211976_33-v2/212127/marked/initial-gate.json": "a3cf9b861f71b52459d7d86a5cda9a74a0964d8e9b0f285a555166cbab45f2d6",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/diagnostic-subcall-211976_33-v2/212127/marked/initial-state.json": "a20fe66b7e42345aace3276520e8655d23b33a34eeb5e52498d0d8dbc63e8d17",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/diagnostic-subcall-211976_33-v2/212127/marked/markers.jsonl": "de99ebe4605f8243c2ee6ba4a4fc227690cf9aa9bf8d95e52cc717c920e6189e",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/diagnostic-subcall-211976_33-v2/212127/marked/progress.jsonl": "91a84a5e9193598f721fc7c62ff17c25e1651c6437b0d959a5725a4d4990d72f",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/diagnostic-subcall-211976_33-v2/212127/marked/ptrace-policy.json": "dbaa66341417cb9149e2c41fb38ae07af13d25c089c796c38a49e7baaaa123e0",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/diagnostic-subcall-211976_33-v2/212127/marked/request-inputs.json": "1a3781185842a778631ff5bedfeabf6449e0f1398b4feb70a219a8bb6534e44c",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/diagnostic-subcall-211976_33-v2/212127/marked/request-observations.jsonl": "83f7cc4698a151bc1b5bee25ee23b0bef6a5d11dfbd97fdf171715c05abab64e",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/diagnostic-subcall-211976_33-v2/212127/marked/result.json": "55bd722581f9164217de6d475edbfcb59ce9d7876b29840503562ee12ac796c8",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/diagnostic-subcall-211976_33-v2/212127/marked/worker.log": "85f3da3f9091c06c6f2c0c9f4ee88dbf8f86845303db338338f17715c589a94c",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/diagnostic-subcall-211976_33-v2/launch-v2/intent.json": "99c5522cdf6af8ebb10b38c081d9d18899cce32e97bb0d9a2bbf2b28921057f1",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/diagnostic-subcall-211976_33-v2/launch-v2/lock": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/diagnostic-subcall-211976_33-v2/launch-v2/offqueue.json": "8d14777c585471e91d606c36c79771220409599dfe94dfb02d1f1a487fcc165a",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/diagnostic-subcall-211976_33-v2/launch-v2/receipt.json": "503b74e90f90aa98adc677be523b11645a8cd4825340d90190ee608a67330a9a",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/diagnostic-subcall-211976_33-v2/launch-v2/submission-response.json": "62dfae19ffb14fbb857c9e05c9dfb80ad57e4de9017c7ad8d7719eb993f637be",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/diagnostic-subcall-211976_33-v2/launch-v2/supervision.jsonl": "e5027fe18b2cd66bc6fc190fbf8b0d3535b6f7ccd37ef6fcf944358cf01f8fc9",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/diagnostic-subcall-211976_33/212084/comparison.json": "c2d19cadc922c6aea9490628a7f329c52ecc467517ea80d550c10187b2820582",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/partial-230-v1/partial-stage.json": "728e0c6a3e7b74ed37a9a05c334fd03e699bd7669053dcd7a73df59c493a5e3d",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/state.json": "be7f5f35ff11722352f62312fed6debb474b884d82c6a8b2444f412cb69e3a58"
+  },
+  "runtime_files_stat": {
+    "/shared/home/jianzhongchen/Projects/SWEEP-Bench/.tmp/subcall-runner-preparation-v2/launch-review.json": [
+      1597,
+      1796707383382293466,
+      1796707383382293466,
+      1099683178813
+    ],
+    "/shared/home/jianzhongchen/Projects/SWEEP-Bench/.tmp/subcall-runner-preparation-v2/launch_once.py": [
+      7707,
+      1796707185667769033,
+      1796707185667769033,
+      1099683167644
+    ],
+    "/shared/home/jianzhongchen/Projects/SWEEP-Bench/.tmp/subcall-runner-preparation-v2/probe.py": [
+      7880,
+      1796706639978350025,
+      1796706639978350025,
+      1099683150456
+    ],
+    "/shared/home/jianzhongchen/Projects/SWEEP-Bench/.tmp/subcall-runner-preparation-v2/runner-manifest.json": [
+      214733,
+      1796707043980259717,
+      1796707043980259717,
+      1099683164743
+    ],
+    "/shared/home/jianzhongchen/Projects/SWEEP-Bench/.tmp/subcall-runner-preparation-v2/runner-review.json": [
+      3990,
+      1796707126355811661,
+      1796707126355811661,
+      1099683167109
+    ],
+    "/shared/home/jianzhongchen/Projects/SWEEP-Bench/.tmp/subcall-runner-preparation-v2/runner.py": [
+      27415,
+      1796706745435502317,
+      1796706745435502317,
+      1099683150464
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/diagnostic-subcall-211976_33-v2/212127/bare/3407475.ready.json": [
+      39,
+      1796707403040941774,
+      1796707403040941774,
+      1099683180382
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/diagnostic-subcall-211976_33-v2/212127/bare/3407475.stack.log": [
+      0,
+      1796707403040941774,
+      1796707403040941774,
+      1099683180381
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/diagnostic-subcall-211976_33-v2/212127/bare/child.json": [
+      91,
+      1796707402802946068,
+      1796707402802946068,
+      1099683163192
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/diagnostic-subcall-211976_33-v2/212127/bare/exit.json": [
+      80,
+      1796707417862674761,
+      1796707417862674761,
+      1099683181065
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/diagnostic-subcall-211976_33-v2/212127/bare/gpu.json": [
+      113,
+      1796707409759820722,
+      1796707409759820722,
+      1099683180986
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/diagnostic-subcall-211976_33-v2/212127/bare/initial-gate.json": [
+      127,
+      1796707415824711472,
+      1796707415824711472,
+      1099683181059
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/diagnostic-subcall-211976_33-v2/212127/bare/initial-state.json": [
+      1131990,
+      1796707415881710446,
+      1796707415881710446,
+      1099683181060
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/diagnostic-subcall-211976_33-v2/212127/bare/markers.jsonl": [
+      32198,
+      1796707417073688974,
+      1796707417073688974,
+      1099683180987
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/diagnostic-subcall-211976_33-v2/212127/bare/progress.jsonl": [
+      33290,
+      1796707417075688938,
+      1796707417075688938,
+      1099683181061
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/diagnostic-subcall-211976_33-v2/212127/bare/ptrace-policy.json": [
+      60,
+      1796707403034941882,
+      1796707403034941882,
+      1099683180378
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/diagnostic-subcall-211976_33-v2/212127/bare/request-inputs.json": [
+      3802,
+      1796707417077688902,
+      1796707417077688902,
+      1099683181063
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/diagnostic-subcall-211976_33-v2/212127/bare/request-observations.jsonl": [
+      3002,
+      1796707416929691568,
+      1796707416929691568,
+      1099683181062
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/diagnostic-subcall-211976_33-v2/212127/bare/result.json": [
+      718,
+      1796707417092688631,
+      1796707417092688631,
+      1099683181064
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/diagnostic-subcall-211976_33-v2/212127/bare/worker.log": [
+      4760,
+      1796707413494753443,
+      1796707413494753443,
+      1099683163179
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/diagnostic-subcall-211976_33-v2/212127/comparison.json": [
+      1291,
+      1796707431959420829,
+      1796707431959420829,
+      1099683181117
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/diagnostic-subcall-211976_33-v2/212127/identity.json": [
+      334,
+      1796707402782946429,
+      1796707402782946429,
+      1099683163172
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/diagnostic-subcall-211976_33-v2/212127/marked/3407955.ready.json": [
+      39,
+      1796707418141669736,
+      1796707418141669736,
+      1099683181071
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/diagnostic-subcall-211976_33-v2/212127/marked/3407955.stack.log": [
+      0,
+      1796707418138669790,
+      1796707418138669790,
+      1099683181070
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/diagnostic-subcall-211976_33-v2/212127/marked/child.json": [
+      91,
+      1796707417880674437,
+      1796707417880674437,
+      1099683181068
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/diagnostic-subcall-211976_33-v2/212127/marked/exit.json": [
+      80,
+      1796707431942421136,
+      1796707431942421136,
+      1099683181116
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/diagnostic-subcall-211976_33-v2/212127/marked/gpu.json": [
+      115,
+      1796707422467591811,
+      1796707422467591811,
+      1099683181095
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/diagnostic-subcall-211976_33-v2/212127/marked/initial-gate.json": [
+      127,
+      1796707428233487947,
+      1796707428233487947,
+      1099683181109
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/diagnostic-subcall-211976_33-v2/212127/marked/initial-state.json": [
+      1131990,
+      1796707428287486974,
+      1796707428287486974,
+      1099683181110
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/diagnostic-subcall-211976_33-v2/212127/marked/markers.jsonl": [
+      1122581,
+      1796707430153453361,
+      1796707430153453361,
+      1099683181096
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/diagnostic-subcall-211976_33-v2/212127/marked/progress.jsonl": [
+      33290,
+      1796707430154453343,
+      1796707430154453343,
+      1099683181111
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/diagnostic-subcall-211976_33-v2/212127/marked/ptrace-policy.json": [
+      60,
+      1796707418127669988,
+      1796707418127669988,
+      1099683181069
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/diagnostic-subcall-211976_33-v2/212127/marked/request-inputs.json": [
+      3802,
+      1796707430155453325,
+      1796707430155453325,
+      1099683181114
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/diagnostic-subcall-211976_33-v2/212127/marked/request-observations.jsonl": [
+      3002,
+      1796707429928457414,
+      1796707429928457414,
+      1099683181112
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/diagnostic-subcall-211976_33-v2/212127/marked/result.json": [
+      718,
+      1796707430167453109,
+      1796707430167453109,
+      1099683181115
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/diagnostic-subcall-211976_33-v2/212127/marked/worker.log": [
+      4760,
+      1796707426070526909,
+      1796707426070526909,
+      1099683181067
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/diagnostic-subcall-211976_33-v2/launch-v2/intent.json": [
+      4972,
+      1796707401238979569,
+      1796707401238979569,
+      1099683179319
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/diagnostic-subcall-211976_33-v2/launch-v2/lock": [
+      0,
+      1796707400896985581,
+      1796707400896985581,
+      1099683179309
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/diagnostic-subcall-211976_33-v2/launch-v2/offqueue.json": [
+      268,
+      1796707461417921700,
+      1796707461417921700,
+      1099683190724
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/diagnostic-subcall-211976_33-v2/launch-v2/receipt.json": [
+      229,
+      1796707401271978989,
+      1796707401271978989,
+      1099683179322
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/diagnostic-subcall-211976_33-v2/launch-v2/submission-response.json": [
+      91,
+      1796707401260979182,
+      1796707401260979182,
+      1099683179321
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/diagnostic-subcall-211976_33-v2/launch-v2/supervision.jsonl": [
+      165,
+      1796707461320923405,
+      1796707461320923405,
+      1099683179324
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/diagnostic-subcall-211976_33/212084/comparison.json": [
+      208,
+      1796706284748121151,
+      1796706284748121151,
+      1099683100068
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/partial-230-v1/partial-stage.json": [
+      4666,
+      1796706999426042923,
+      1796706999426042923,
+      1099683162724
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/state.json": [
+      3621488,
+      1796702779750434630,
+      1796702779775434188,
+      1099682949891
+    ]
+  },
+  "same_gpu_as_original_failure": false,
+  "same_gpu_between_arms": true,
+  "scheduler_accounting_raw": "212127|COMPLETED|0:0|node5|00:00:30\n212127.batch|COMPLETED|0:0|node5|00:00:30\n212127.extern|COMPLETED|0:0|node5|00:00:31\n",
+  "schema": 1,
+  "scope": "Independent runtime evidence audit of diagnostic 212127 only; not formal benchmark completion or native repair",
+  "status": "passed",
+  "supervisor_dead_pane_raw": "2541640|1|0\n",
+  "time_utc": "2026-12-08T05:28:36.572441+00:00"
+}
