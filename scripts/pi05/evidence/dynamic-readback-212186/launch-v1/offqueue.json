@@ -1,0 +1,7 @@
+{
+  "job_id": "212186",
+  "result_directory": "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186",
+  "sacct": "212186|COMPLETED|0:0|node5|00:00:33\n",
+  "squeue": "",
+  "time": 1796711324.5819159
+}

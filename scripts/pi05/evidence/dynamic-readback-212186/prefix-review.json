@@ -1,0 +1,82 @@
+{
+  "interpretation": {
+    "all_original_requests_verified": false,
+    "comparison_passed": "Only a complete undisturbed A/B fixed-action replay with mutual output agreement and no mismatch in available original RGB evidence. It does not verify missing original observations.",
+    "full_original_trajectory_equivalence_verified": false,
+    "original_proprio_or_done_history_available": false,
+    "pixel_coverage": "Initial fixed/wrist exact; A/B fixed_cam RGB at all 59 returned steps and both fixed/wrist at six request boundaries; not all five cameras at every step.",
+    "required_success_label": "not_reproduced_fixed_actions_limited_original_coverage"
+  },
+  "limitations": [
+    "V1 diagnostic 212084 is a runner TypeError, not a native red/green experiment; its data and prior reviews remain unchanged with a separate correction.",
+    "CPU substitutes exercise actual worker control/comparison code, not GPU rendering, native object lifetime, or driver behavior.",
+    "No policy CUDA residency or prior model-request history is replayed.",
+    "Five of six original request image hashes are intentionally absent under the frozen policy-server protocol.",
+    "Python instrumentation and optional gdb alter timing; any stack intervention makes the A/B outcome inconclusive.",
+    "Root must authorize a new GPU launch explicitly; this review does not permit reuse of the prior single-shot submission."
+  ],
+  "manifest_sha256": "a52a518657be10c7ddb23c672c1254d9607d9b73e2a9aabb8dc230c6ff6ab1a1",
+  "prior_failed_diagnostic": "212084",
+  "prior_review_sha256": "bb86c394d67f632b78e018c9a14b07672baf09e469222c0f52a5f51ff2050994",
+  "probe_sha256": "aa2e07575105cb9e6ab392c0a2c142d441c9cfbb3912449192c1cd3749c4ec85",
+  "review_correction_sha256": "27fbb20b2130389f6e2026c64c07e0537ec5331afc33eb89b517be1ad79aa29f",
+  "reviewer": "libero_final_verify",
+  "runner_sha256": "4dc53cb69ed8b933456f0f64455bfc779cfa9ba11b76f3071081cd8b9f794adc",
+  "schema": 1,
+  "scope": "Independent CPU/static review of nullable trace replay repair; not native simulator repair or GPU execution authorization",
+  "status": "passed",
+  "tests_sha256": {
+    "test_nullable_requests.py": "307aac0f90426077a42961b5cbe01d360c4ef445f0856758aad7970e2c4ae24c",
+    "test_probe.py": "85acfc72c0f4846dccd8ff75147b1fe1a80453dd9e03a927acc27f14898cbc67",
+    "test_runner.py": "404adcd4e9a92d1a42d178cfb426a328e295e8305f60cc3f4cc1a283a7e732bc",
+    "test_worker_path.py": "848a557b5c71f9c9e62ae06944a7a39505d94516690dd188eac7203713196d35"
+  },
+  "time_utc": "2026-12-08T05:18:43.205348+00:00",
+  "verification": {
+    "ab_equivalence_separate_from_original_coverage": true,
+    "actual_worker_body_executed_with_cpu_dependencies": true,
+    "bad_initial_rgb_runs_zero_steps_and_closes_environment": true,
+    "bundle_files_sha_verified": 16,
+    "cuda_visible_devices": "",
+    "each_arm_actual_step_calls": 59,
+    "image_read_calls_per_arm": 66,
+    "independent_linux_tests": 31,
+    "known_mismatch_blocks_clean_comparison": true,
+    "malformed_nonnull_hashes_rejected": true,
+    "native_stack_intervention_forces_inconclusive": true,
+    "next_action_reconstructed_not_observed": 59,
+    "original_artifacts_sha_verified": 8,
+    "original_returned_actions": 58,
+    "original_rgb_known_request_ids": [
+      0
+    ],
+    "original_rgb_unknown_request_ids": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "output_isolated_from_v1_and_formal": true,
+    "png_encoding_calls_per_arm": 12,
+    "raw_chunks_all_finite_shape": [
+      10,
+      8
+    ],
+    "request_boundaries": [
+      0,
+      10,
+      20,
+      30,
+      40,
+      50
+    ],
+    "seconds": 1.279,
+    "source_files_sha_verified": 582,
+    "torch_or_sapien_imported_in_regression": false,
+    "unchanged_v1_worker_cpu_fixture_reproduced_same_TypeError": true,
+    "unknown_not_converted_to_match_or_mismatch": true,
+    "v1_source_sha256": "50529e8a1517eeb580629fc36eb9e5183b051c0c3e61cd6cbd1f86c003a503af"
+  },
+  "version": 2
+}

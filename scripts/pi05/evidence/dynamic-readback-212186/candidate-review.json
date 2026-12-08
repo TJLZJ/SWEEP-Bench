@@ -1,0 +1,73 @@
+{
+  "bundle_files_sha256": {
+    "fixture/30028-fixed_cam.png": "3114572c2c12b70318ea219622bb5be396969a2c1e8e503dc5eee6baab97de6d",
+    "fixture/30028-wrist_cam.png": "6f07970c5600e52f131b6303e3b07d0d6a39b9b3e0b6b1b3d92419854680336b",
+    "fixture/initial-states.jsonl": "4452995f24ce4879faf507e8400d4d460273e78ce11a4c536007a4a41523b82f",
+    "prepare.py": "25f7e6e234b7a95abe75a5703bd5c5054aca6bb3d4ae7a73e32bed3cfc376d1d",
+    "readback.py": "6549f03dcf76ca2dc49402a37c2776a8af9d5cd44e7b984db9b1c9ba35a33ca7",
+    "runner.py": "ddc18bff4305f06d088cca19dac746224893b41092b571f3517cc755c7303834",
+    "test_readback.py": "30b5182433f8b0def665532455369db7f27ff5a9af7300a8048f6764326c413a",
+    "test_runner.py": "f6e7578270cb3c3b8046786743e932bf28927c7ed6d5087f6a38177d9eb35f80"
+  },
+  "findings_resolved": [
+    "Missing faulthandler ready marker and dump grace corrected; real CPU stall produces nonempty stack then child cleanup.",
+    "Coverage extended from single minimal shader fixture to actual installed Camera.get_obs and shader ASTs across all five manifest cameras and ten textures.",
+    "Child asset/cache/TMPDIR/PYTHONPATH and thread environment now explicitly set, recorded, and tested through actual Popen; CUDA_VISIBLE_DEVICES retained."
+  ],
+  "independent_tests": {
+    "distinct_tests_passed": 24,
+    "environment_forwarding": {
+      "passed": 1,
+      "real_cpu_child": true,
+      "seconds": 0.087
+    },
+    "gpu_used": false,
+    "incremental_five_camera_and_shader_negative": {
+      "passed": 2,
+      "seconds": 0.091
+    },
+    "incremental_real_faulthandler_deadline": {
+      "passed": 1,
+      "seconds": 0.578
+    },
+    "original_suite": {
+      "passed": 21,
+      "seconds": 6.176
+    }
+  },
+  "limitations": [
+    "CPU tests use native image stand-ins; no real CPU/Vulkan/CUDA image transfer compatibility has been demonstrated.",
+    "Runtime worker body simulator creation is not executed by CPU tests; actual API paths were source-inspected.",
+    "One reset-frame compatibility requires real GPU run and all strict gates; any stride or bit difference must fail without tolerance relaxation.",
+    "Duplicate reads and synchronous CPU copies alter synchronization, residency and wall time; this is not a native failure repair or reliability test.",
+    "CPU and CUDA readbacks retain common Vulkan render/queue waits; no task success rate or formal attempt is produced.",
+    "A future runtime submission requires separate root authorization and a reviewed durable launcher."
+  ],
+  "manifest_sha256": "81b30f143211a1ba602c2259b6c91a2bdfd300310c3631a4c1d6f88fc83bfe55",
+  "prior_review_sha256": "b61ad4686b0014e090625aff05305b226180f822fe7e6f2dcc3fced628210a55",
+  "review_time_utc": "2026-12-08T05:40:16.356202+00:00",
+  "schema": 1,
+  "scope": "Independent CPU implementation and one-frame diagnostic readiness review only; no GPU run authorized by this report",
+  "status": "passed",
+  "verification": {
+    "actual_camera_get_obs_and_shaders_checked": true,
+    "dtype_preserved_no_common_to_tensor_cast": true,
+    "explicit_asset_cache_temp_environment_forwarded": true,
+    "formal_code_and_results_unchanged": true,
+    "initial_state_and_rgb_gate_before_candidate": true,
+    "isolated_output_manifest_and_review_gate": true,
+    "method_restoration_on_exception": true,
+    "native_libraries_and_original_artifacts_sha_verified": true,
+    "no_extra_capture_step_or_policy_in_comparison": true,
+    "owning_copy_before_next_native_call": true,
+    "same_frame_only_explicit": true,
+    "single_scene_cpu_physics_cuda_render_branch_fail_closed": true,
+    "startup_stall_wall_deadline_and_process_tree_cleanup": true,
+    "strict_raw_and_transformed_dtype_shape_stride_device_bits_nonfinite": true
+  },
+  "verified_manifest_counts": {
+    "bundle_files": 8,
+    "original_artifacts": 3,
+    "source_files": 587
+  }
+}

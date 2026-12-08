@@ -1,0 +1,2919 @@
+{
+  "all_nonfinite_masks_and_hashes_recomputed": true,
+  "comparison_recomputed_exact": true,
+  "formal_complete_absent": true,
+  "formal_persisted_routes": 210,
+  "formal_state_sha256": "be7f5f35ff11722352f62312fed6debb474b884d82c6a8b2444f412cb69e3a58",
+  "gpu": {
+    "hashseed": "0",
+    "pci": "0000:5a:00.0",
+    "render_tensor_device": "cuda:0",
+    "uuid": "7289f12d-4e21-7c55-1816-aedcaeb7b3e9"
+  },
+  "independent_npz_array_bit_comparison_all_60_pairs": true,
+  "job_id": "212186",
+  "launcher_review_sha256": "3dad6c89b2a555bf4c8a0e8aa18eb5f22d3e004dd2d7f4e9387ea490b9fe5144",
+  "limitations": [
+    "Only one fixed trajectory on one allocated GPU; original failure used a different GPU UUID. Both paths completed; no original native failure reproduced.",
+    "No policy/model residency/history or resource-pressure replay. Only original request0 RGB is known; requests1-5 remain unknown despite exact A/B pairing.",
+    "All physics state refers to get_state_dict fields; hidden solver/contact/RNG state is not covered.",
+    "Additional GPU-to-CPU snapshots, journal and NPZ IO perturb synchronization and wall timing; 16.073s/15.116s arm durations are not a valid latency comparison.",
+    "Cleanup evidence is bound finally/env.close, supervisor cleanup/reap and job/batch/extern termination; no direct compute-node process inventory.",
+    "No formal result, retry budget change, reliability claim or repair finding."
+  ],
+  "manifest_sha256": "eb24bb768f558f96904962e402c2cb0b04df1d53f56ddf2abfe0879f8166e59a",
+  "original_returned_actions": 58,
+  "original_rgb_coverage": {
+    "known": 1,
+    "matched": 1,
+    "unknown": 5
+  },
+  "owned_active_queue_raw": "",
+  "per_arm": {
+    "cpu_owned_to_cuda": {
+      "calls": {
+        "capture": 305,
+        "cpu_get_picture": 610,
+        "env_step": 59,
+        "readback": 305
+      },
+      "exit": {
+        "code": 0,
+        "diagnostic_only": true,
+        "wall_seconds": 15.115615037968382
+      },
+      "markers": 3168,
+      "worker": {
+        "pid": 3449824,
+        "ppid": 3449393,
+        "start": 99494641,
+        "state": "R",
+        "uid": 2020
+      }
+    },
+    "cuda_original": {
+      "calls": {
+        "capture": 305,
+        "cpu_get_picture": 0,
+        "env_step": 59,
+        "readback": 305
+      },
+      "exit": {
+        "code": 0,
+        "diagnostic_only": true,
+        "wall_seconds": 16.07323517499026
+      },
+      "markers": 1338,
+      "worker": {
+        "pid": 3449404,
+        "ppid": 3449393,
+        "start": 99493033,
+        "state": "R",
+        "uid": 2020
+      }
+    }
+  },
+  "physics_numeric_leaf_counts": [
+    16
+  ],
+  "policy_RGB_rebuilt_from_full_saved_sensors_matches_all_59_steps_and_six_requests": true,
+  "reconstructed_action": 59,
+  "reviewer_script_sha256": "fd928eceaa3d84c7b21d3d0233416d9ff40f28b2cd19a7d0240e95ff4c432117",
+  "runner_review_sha256": "22cb8c05825d5d6a7c260552d42f0c3a6c6d7832a544458b98df6afe2d32963a",
+  "runtime_files_sha256": {
+    "/shared/home/jianzhongchen/Projects/SWEEP-Bench/.tmp/dynamic-readback-59-v1/frames.py": "b0e92f0f3c180844bb2cd85832329de3dd31a5639dd72f4040fece9a712e4d2e",
+    "/shared/home/jianzhongchen/Projects/SWEEP-Bench/.tmp/dynamic-readback-59-v1/launch_once.py": "4c036f6298689646cf2c401fffa680117d92fc9b398c92f4252f7ff3e1f1afe2",
+    "/shared/home/jianzhongchen/Projects/SWEEP-Bench/.tmp/dynamic-readback-59-v1/launcher-review.json": "3dad6c89b2a555bf4c8a0e8aa18eb5f22d3e004dd2d7f4e9387ea490b9fe5144",
+    "/shared/home/jianzhongchen/Projects/SWEEP-Bench/.tmp/dynamic-readback-59-v1/manifest.json": "eb24bb768f558f96904962e402c2cb0b04df1d53f56ddf2abfe0879f8166e59a",
+    "/shared/home/jianzhongchen/Projects/SWEEP-Bench/.tmp/dynamic-readback-59-v1/prefix_base.py": "4dc53cb69ed8b933456f0f64455bfc779cfa9ba11b76f3071081cd8b9f794adc",
+    "/shared/home/jianzhongchen/Projects/SWEEP-Bench/.tmp/dynamic-readback-59-v1/probe.py": "aa2e07575105cb9e6ab392c0a2c142d441c9cfbb3912449192c1cd3749c4ec85",
+    "/shared/home/jianzhongchen/Projects/SWEEP-Bench/.tmp/dynamic-readback-59-v1/readback.py": "6549f03dcf76ca2dc49402a37c2776a8af9d5cd44e7b984db9b1c9ba35a33ca7",
+    "/shared/home/jianzhongchen/Projects/SWEEP-Bench/.tmp/dynamic-readback-59-v1/review.json": "22cb8c05825d5d6a7c260552d42f0c3a6c6d7832a544458b98df6afe2d32963a",
+    "/shared/home/jianzhongchen/Projects/SWEEP-Bench/.tmp/dynamic-readback-59-v1/runner.py": "714fecacae4e37fa80eb20f048b8889a7ee5776c318cf028ea0a00536b1010ec",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/comparison.json": "e74e2ab1c45196e3e0950452317972b9bec09740ef93c055d6cdf364aac89df1",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/3449824.ready.json": "aecdc3be543f71177da83525552637bfe2e56954128600735917678eec8110e5",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/3449824.stack.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/child.json": "93f4ecea901853a75823bb4319f4e3feb0cd885681ac55e311f9f3f8610e60e5",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/exit.json": "4aa4ed5f4c9c9f0e7fc8eac9555ff071c4b45d58a691b713fa3ff47299a76c1f",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/000-observations.npz": "63cce22da85f5ab9129d1b0f186efa319fc0aec4b0cd8e78f357ea9659c6cb53",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/000-physics.json": "cb737df60d59732eb6766b61890f3c53420b4cf61e6f1ceb37145525bfcb689f",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/000-record.json": "141af14e51edefdfc1ae34c5eefb477c2ebf5389243e433526ac769c75875cc7",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/001-observations.npz": "735eb5f28c29428d28710295ad0b3a55f1e7a12a74a0383b8d322564dfe15c3a",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/001-physics.json": "bcb7e64c709a08c031a59f6236bb2e979f79709f43baefe01f684c4f60560a5d",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/001-record.json": "4b1532dfaa18d330be61868a54cc31282a5ae0303e53afa5d6f2bc78df0a8ffe",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/002-observations.npz": "c0b1298e959c036eb90cc648db6b3ed48853d6d8dfdbe8f82028433392805ae3",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/002-physics.json": "239f7dc39c2802c2f8dc945fa91c402346e93b0f9b59a76b4041a815f9bea98a",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/002-record.json": "569de6b0b0743cae4757590645f8fc3a63f581d1e649f63b2ec60ca3512404b4",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/003-observations.npz": "d46777c5ed85f13f0bbd6deef9cab6287f545fefa98d4d94a574a4dc524cefc5",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/003-physics.json": "2e2077f84b81a7f8f74457e3b0d8e101dae3ed95a96c832966b01164a77a1644",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/003-record.json": "894c7d1aa4a5eedbca9cb80fa69637f3eb92416d532c5bf22872bf79f168d35b",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/004-observations.npz": "4c9ae0b9058f7e11e36e469c2587cab79eb21e193ecae05fb0acc06afd7f26ef",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/004-physics.json": "544d52050370e4440cfacbddc93d572730ba65163c211b6a851053fc22c7d450",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/004-record.json": "3b55aa789f07a49a42660ce29883fb735ef2caed8f51620faf92048c618db7f1",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/005-observations.npz": "61450273a0234cfba782c367b47dabcbdb3ff73d9b89e03f8e49dee770ccc75b",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/005-physics.json": "6907994bd117f405330fbee827f9603ad14ee6a86de6cdedd5777a605f1a098d",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/005-record.json": "9f2bb67031a698833bd5ab7a4ebb7d91015676c8d5bcf0c212787adfc5f46a99",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/006-observations.npz": "feb6bd59886f7f437f4b24f237bf3de48b7d16b3f884e098e7a49a3e518a7d84",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/006-physics.json": "23d2073b45d7ba9e737cf51da581c7b1813fe423b7cdc555f3aaa773d3af4423",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/006-record.json": "795de8f07cb9bd102bcd6aee560f3eee7d326141bde411861af550953b72f7d0",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/007-observations.npz": "bf7254d995dbd4be4731daf55a41645699ba3e365a0673288218f91a9edc913c",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/007-physics.json": "654f2430e75c4a1be4e1e3a12ec35d12c01aca51aa20fd8da9e02c1b808fbce9",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/007-record.json": "367d2020dbc12c11d686b33130daa27ed8d91bffb3488aec0493a967aa3fa7be",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/008-observations.npz": "641c497bea258d1dd339ad20749a870f14541c89cc79881bcb094ed209ad4e70",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/008-physics.json": "2fb6a9304cac8d723f94911572b0a1be6b8a03ec9590f7189cccd6edd372fd6b",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/008-record.json": "6abaf615a166445ad40b225abb041a0921d289e865433f5e7e40971c557856be",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/009-observations.npz": "39d59d9119ae92e42c12d66918fb631a4c086a6b711a03f3ad63b8750b960194",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/009-physics.json": "91c5d756ed90b889eebdaf096edca7fb67398379efc92def475ae0429fcb0725",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/009-record.json": "a9cdc0fa405898dc5b9e8624affd2d9b0f0bacd4e1e0beb85e486b2cc5375c69",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/010-observations.npz": "3a25abc5abc6303f7bf20725df37cc207b4f3f2c7abc0581b8d68253bedb5e56",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/010-physics.json": "62f31325cda195fe2c2b2f87eac5df2de509b9eaf6311d13f3933b5c8726ffc3",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/010-record.json": "13f4b01f56d08dce6714559636d8cd3792abf0446af628197763ca3ae5cbdc34",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/011-observations.npz": "d42f56f750f3df22e3f143ea451c3fcbfecbfdbd8addf4f6b986b45dcbabcf93",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/011-physics.json": "959db64d76ac33bf92149804b9da42723e43ccfa431b890e6086d695cec18887",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/011-record.json": "d5dff12d265f7317cd37726fde46d3971565e88c83796821cf363555779570cd",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/012-observations.npz": "1e41e42b115647b582f1739bf21e334bd39454bc4a58f3c129c84144c8c6452f",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/012-physics.json": "6b88b7dd80ed8ddbd920ae5aacb1e6b9e73d686b88d8899a49b37fe5f1a8fa68",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/012-record.json": "1bc232fc714d9957a93a56193e542d1378d3f66ee93adcda4f6cbac1e3e2dc9b",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/013-observations.npz": "57023d08086b6b6c2f4c972aca99025e8f2a7b965d53e36d9101bb32c3dd1f05",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/013-physics.json": "00ab7787198130b93350cb2b38e8fa937316c09e54986634cea7f66f778b80c9",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/013-record.json": "be425dc8ee19a56bb678b209f5c2aac167f3c42d8ec5702038586588adc8ec1b",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/014-observations.npz": "cb6c194578f2b08521a08a91e319e99ccaeec59d2b24a464e5ce1a7a02c0f2fb",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/014-physics.json": "66ca93ed5d8a5675b5950992195688ad788e149fca0584adfd06709f7c8b8ce8",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/014-record.json": "c7a4f82ee3f40f6b85495bb9a4f47e68130409813c230bb2cccaceba11c2ead8",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/015-observations.npz": "f2660c8cfabd556e625135edb72fac61e94e0629366209e7c7ce601c130794ad",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/015-physics.json": "853418ea34c843b96fd85f82eff6fbfbdc7eb827f63e4f83f3b6fa14663e8f60",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/015-record.json": "12e14113ce7aa27fe4ec99aa7acd3c241dbc44bac4dab1351f53ed6503eed936",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/016-observations.npz": "0b9d85c51cc581b4d58024f0e22a772cd065a9c156864d629862739ad07a8f3e",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/016-physics.json": "927431da36516c3ca04e2061662dc519dd71ea40c6738e6b4fb60b7fe91e8f10",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/016-record.json": "d0d2bf6d7bec4adb1d84bd38fefce3896fd262e694a14623630cf6b7dcf4be78",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/017-observations.npz": "f24e44e362aab78d1a91491d7e2d0e11b5c1c9188d701479fa3d4896eeefc6a7",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/017-physics.json": "435d84171d64d6f3cee576f4460c9fb63f024a8789ad96a0a024ea9b63fee99c",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/017-record.json": "dd7856201b4e05d0b92a7b35c8524702f2670b28692cda012c8b1196cdf9e3d1",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/018-observations.npz": "5c610287e6c710c9e0ff764139adfb4e554be6e73f5423ef2137da4958972aee",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/018-physics.json": "bcf5fcacac54e38bbfcb7b6396e5a46259963d583fb6fd59f611621a3fd64295",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/018-record.json": "f086f638888729a9e5e1bb05e589fec4efe7cc1a53e9abca8c21c385aa3c0f0e",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/019-observations.npz": "f67fb6fd063913119e7d84f13dfff4f063afe3739b173c12c1523715ddcc5530",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/019-physics.json": "2a5c342ed038a51aa47fabceee4c0218a99e602c09f5c4acd06ca3b7bc2c26ce",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/019-record.json": "5d9b9879a9b1c005e78fd4bf9a1de843b510b0a6833b38840383a623b1fab6fa",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/020-observations.npz": "3194d876641decc50467a19288fd0549ed151f6e79132ccae4bcec7e428ad731",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/020-physics.json": "6ed41421053625192c1bbd4fcd6d20a64220ff0353eb250e98be6e306e223eef",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/020-record.json": "add975cf588c3e92ad73ad3ef3b26626523223bca0af743661408a60ecb67485",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/021-observations.npz": "1dfd0090bb666df39a93149b5953f32f1a9f8673a07995489ad9a500c8bb3894",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/021-physics.json": "bf92095616f00bbdc142a8ed28fd3920a9113c650f30c606d0454d114b896cf0",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/021-record.json": "87d7ffea97ca0654175b5b0ff3d595624e9aaddd1e969abceb95b2466f17815c",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/022-observations.npz": "1039554a196a2302f4e6f05733fd5ba927ee2ee40555bdf9ad75756482bccaa6",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/022-physics.json": "72e4c5c1afeefb9498137eec2c832efce6c3bbb57b511c3e56169316e651a5a4",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/022-record.json": "f2ff9cd4a6feb388907a788fba1cde419d64e82717b80594656161e0bcf8af59",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/023-observations.npz": "e64a579da8fb28726a2ab386c003796e3abe905dd59af71242c46c9adff5a5d2",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/023-physics.json": "6069247e2ed0fbccbb8808e57d30c08b05d49db988182306111e33de7ad492ca",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/023-record.json": "7320b79c5a1c724aaa4845e5219d74b1cdf32f317d59796b7719ed64679bc169",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/024-observations.npz": "6df783ab4381273c216fbd981c321e33a424dc82a7f32e0c5f35a3948372be99",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/024-physics.json": "0574a40cdad89bbe2f8bd15655f98607bb82b5b79619ae0c23944afbbdef1984",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/024-record.json": "02f0389f14230d682660220b34adbf50701e1c77981e851ae785f51872812fd1",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/025-observations.npz": "8b281fb2a8e168dba594ace4b56193189bb5a72d3417378856d503efd2da5b8e",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/025-physics.json": "52210c3e4d260c949cfbdc305b3492c37a82d832d49fee173b5f55c81d076f58",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/025-record.json": "bc2ba15be8f8b6beca72f077e5b65f53c8384b9185862194a568cafb05da454b",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/026-observations.npz": "9bff894ee67144a169b137174f77692964ba26f7fa5ccb6af060a2e7bebfa51c",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/026-physics.json": "3d77c45bca5d30e2ce3b456561c146d3ded3210cb8067961c3eb6bb608568529",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/026-record.json": "c1d1e2adfebca3e5ce67002dae7f50b19beb2bd027904f20e3358e849ba9ec76",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/027-observations.npz": "054a4b69dbf42d26ffaa1c51c734079fcaa946f0706a6f270d496fdc7aef37f0",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/027-physics.json": "95c6f131b1337d37440faed72a4baf4112ec98b54d4eb670c8a34fd3c789dae8",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/027-record.json": "2f0b2dfaa04f8e51c3cb3522e6a2ba674a13603f88af76e9cb628bb887639c3d",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/028-observations.npz": "11c07df2f31183042f72ca44ec94ff4a31bfb49a0cedbf057a8e3d9f5358ccd3",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/028-physics.json": "30c0e79d636518d2a72799e2a14677582947980ece5875a2af8cc070a2fe2ca2",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/028-record.json": "06fd61f55962e4dad8c2509b90cc03a75a3d60ff428f215510f1b1884b5e439c",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/029-observations.npz": "d06707f6b015a4eab5abf924f8e66c6b75e6b338e594d19a469477a7b6865390",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/029-physics.json": "c21f53fa39ebe031f1370fe5da49cf392ceb6187739036fb4aa312b5be678a6a",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/029-record.json": "57782bd36b1a059ce4958563fa0c6cdc6dba9cf34df31f0b5ab26fe38cde38e1",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/030-observations.npz": "db3c0e50c0dc0bc676837e7bffcfeef157c0aef87e1d029ab6344358db294705",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/030-physics.json": "a155c02243b33e92643a8239f9a6bea4f63408fc6e6186ea5599a586de194a4e",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/030-record.json": "4918578f62d3168e05b09bf7b9cf6df1f8ca2f0ab1dd4314ed45422dea1fbeb7",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/031-observations.npz": "2c8d9899534b3954601ac45e2e7d6d1870dc66bebe4f2db726e1383332627ca2",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/031-physics.json": "1045b1fbe2a817c99a3d4ef76487686b933fbc24bb4b79f4d5afb35c5deacc0c",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/031-record.json": "6c92b58d0680f65e4aa9d6289f1474fb509b5eaed09a6cd93199860fff60e05f",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/032-observations.npz": "c8ec1da08629f3b440f8514891b05cf57a85cf81bf722f694bc773e802ad10ad",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/032-physics.json": "51faf481762cddc7c6f2f43d40ebe406359ee92d2578ed323f5270647e7d2acd",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/032-record.json": "2eeced1a757b691f167fbae3d9dd00b24210bb5d496689a37df35252593bb128",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/033-observations.npz": "986e96f0aa0f119da5b0df3646ad752305837972564f718b96cdbfc73cc524b5",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/033-physics.json": "58d5bba57cff63458b023e4c3ddedd0da360b3db7d92478adb4d9b33714b0dcd",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/033-record.json": "b082b8ca01b62ec011d70f0313f1dfb264db994ea5f3624b3448159290cf8415",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/034-observations.npz": "6587c360c230070b803fc400189c849525c9623cd4876befcba030710c7cd0c3",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/034-physics.json": "f3e4439e0d8e01f8bd73fa10641a0fc720a828e0379d1263a65a38eb35aa8414",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/034-record.json": "9c27189f453c2d059d257d0a91cb359874a02b28973b94e36c2954b9a43fd875",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/035-observations.npz": "32cbd744b579236eb1587d438361a29f9789ae9ccdd413d0e85b866af16fe0d2",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/035-physics.json": "5cf108d981ace11c98a5f85f93f5295c47ce9867e8c416b9d299d9f02f1c927c",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/035-record.json": "0c663f0b5dbbac9e84c8d9ed2dc2df60d94cf4573b926764b78d6b6f6ab8d168",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/036-observations.npz": "fb61aab3f71575e279354ae20201f3476fd8d187ae12de7ea09a78456ae15d0f",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/036-physics.json": "f31dcf1ef31f42452bf1f04026d80dae66e4ff80ec9a5a8c286fc4c2ba1c7e5f",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/036-record.json": "310edbb5306a9d2e480138ee1aa7c2e51179b171c2625c7971773ac650c0867f",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/037-observations.npz": "024b6a0ca9e4906a5bfd5be6ca0f07c766a45ad8486bbf5a601eb07212edd4df",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/037-physics.json": "1b1554ef046160e6fb35a27a56f5bd9537ac0984f19062082742912b2754ba42",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/037-record.json": "ae5df1a9c99abba8175af5403473e2e3b1a7cc7dfe27170a851f7ac88968e587",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/038-observations.npz": "4eb7ee8b3f3b1926585f5c28cd92f8ea6e5fe782ccd9dc960331ab411ae97c78",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/038-physics.json": "4f03fc891be3907e062ff42f62dbbe9b0f2df7d9475a26cf245e301507d1699d",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/038-record.json": "edcce9209d602da6c12caea581ace2615eb4f1fddae56165ab542fdef8de9a89",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/039-observations.npz": "b60b2b753eaa43a6c4f22b4d8e1c1f9c60acc86bbf9f7a7101e8640a0d75954c",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/039-physics.json": "e24489ee783ae9b1b2c5269598489494b96a6e08466f6aeacef61c25cbeed6e7",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/039-record.json": "91a07c7f5569f477eae97d7ef124bbba04e3775d81862e356f764143ca5ae882",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/040-observations.npz": "5b9c664feb449b054f3a608e92ab7fccd51b6607c6b4c6f17fccbc852b28b9fb",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/040-physics.json": "3c7dedcb5f3813844774a0452ef619e4949214e01e1a5ef04c695edd25da7051",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/040-record.json": "d78452c503ffbc2215c36efcbe73f625c38c771cda3d5220fde3f8917a81a199",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/041-observations.npz": "a0fa2aa1c1a365d34bee779c36b244ebfde5b5dd0a03abaec2625abc331c0661",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/041-physics.json": "ded5022712e6ff1f1106a75cd9a137c2bdf77135b4842d275998ab0e08323f9d",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/041-record.json": "6c0c566f603cfe1e8240eb27be1f38cf6943ec6bd32c2e6bbd451d61d5207cd5",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/042-observations.npz": "9d73572c121b5726d948c3352b927e00c5db52904bb57bafdff20c99079a1a35",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/042-physics.json": "6c45b4c217a1cd76f9cd931e3d1e57c4e9e71c9d63430cd09a1adabc992f4366",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/042-record.json": "80903ebb7c61607e6369cf9299f6624bca65a88b735163ea413a7e5dc5ae5089",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/043-observations.npz": "a539cfd039c14d2a542a027c223437323e4fa47a79d91bfe6292039740546504",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/043-physics.json": "e460a7b97692a6c82b8312c55dbd53b5f5da31afdbecbff6a237f8bfcd41340d",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/043-record.json": "9a3b0c0d521e8af33285a1dd83357721ff1db94623b744c62ac773ee1ae31f1d",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/044-observations.npz": "bafccfa31655fd1756d752a40faf53efa19fbdef5aba5fcb424702ca70fcd6ad",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/044-physics.json": "3cad252a923f7ef47a1fb3519bd07c4c9518dff94cdb732a090bbc433bf836a8",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/044-record.json": "e7b2262d88685bb45ce2de81e455d7b696f49408dc30ba7b3c2507940b71de58",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/045-observations.npz": "d77bda43f2a7620f5da660ff3821c82ad600b8546e99f25ed08382ea11c3a19e",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/045-physics.json": "ed2d6f9f35ee1d85fcc472552e2275bd2f2e884dc6ae9cb077dd9cf0430b9004",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/045-record.json": "b03126d3d0fae0dc737470d02bbd150d2eda584e6ff80bb90fadce3a4b716709",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/046-observations.npz": "045fb8e5f9adf378b0aba981596ece84c6c1b00f274d33396da7e6a4f4e552c2",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/046-physics.json": "ca64bad3f10af5c286f676a024e2d73193e370deaa2918448aa623999c7e046a",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/046-record.json": "afea58501da76ae3a57e0995f1c7715c6c9f9d0a03eabafa315186412caba5b3",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/047-observations.npz": "221186ac4422bf86ed37316bcf766222ae0c8d02a053306064692d73c27d0343",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/047-physics.json": "12ddac675f8b9ab86fff0e6376df296b412f1a035bea450d40e66244d4b0fc2e",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/047-record.json": "cc5b15fae82b163931ff87e5bd95e6f7f86ba36ee40e24b385a459ae9881f00e",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/048-observations.npz": "8837c616f6811ca28420f740f6c8e039a3856cffe5af8771dde275a844b65ae9",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/048-physics.json": "09c9e962cbc578dbfb724e22be4a19298035f86a03de9036976ac2e3fe981c16",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/048-record.json": "7c27922e49f846b06fc60eefb35262b0efd17d3593c3eb79dffe6b07f24da230",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/049-observations.npz": "22650043f9c96605175784a9e192ba6286fabfa5b12d7ec85d1860de3f071961",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/049-physics.json": "d1d964988cb49272f9005004308dc25a62e2267570cd496cae3297887049db95",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/049-record.json": "009839b6937e7bacc99cbf86d9985b6258cc52c2bb2854fb593d16187275a81d",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/050-observations.npz": "9bb19426ab73116bee6c8d1ab72c025ed6cbd6ad15cfd8ef198433a4eb6f8f6b",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/050-physics.json": "8a71c4f8befa2dc16572d3c3644e2644cefcabe4e6c97000bcd6818258c269e6",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/050-record.json": "27a40cf23e8b1cbc964fac544f63ac7d81f0911895c73be0585edf2ce510212b",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/051-observations.npz": "62ccec9af85bfbdebd785370726006e254bb2fc26cfd956d79f2a2564d9f18c7",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/051-physics.json": "3560e54eec09c068b2a2a8d61594a7d8fd027c4841f92bb11d7fc929b220b415",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/051-record.json": "3ae10b4fe76f318479a8664684238c18715f8b6be32a5410c06083f7144db169",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/052-observations.npz": "95dba4ba439c6976fb288ae49d4197ebf444c6ebb22644951952daa92cb6acb7",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/052-physics.json": "8de63cfc64e2db9d3eacf2a3f755439deaf42e39e0686f60efd7a650e6550ca8",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/052-record.json": "34d23d89a28772c932cb9dab5b5d56f9f9bfbf295238e9117fe674ecd7effe3d",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/053-observations.npz": "b919656821f011a14e5e213491ed98fa4c8e96ba28132ffb62bbf05c160d2e96",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/053-physics.json": "92f77773c9e4dc36b534189e373127ac37b0aa71f3f6f8bfbbb2736f4226981a",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/053-record.json": "e121343b52ba01c2bcdc28071318f8fdef5ad90fe061cf40fca5767413ebe753",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/054-observations.npz": "e497d8cee2bd7de23e3b27669538ed5fd079920b16d7d9f3b74f8c72ff38d3cf",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/054-physics.json": "daa7d6d5ebefb207596b7df6003c0e1be4f12f29a414c6d68a4119cef0bfe26b",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/054-record.json": "3b437d9e82a125303faf31e68e6a04438aeb48d060f71393a2ad96e3e1b0203a",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/055-observations.npz": "117ae4abc48fb7cec7f56479726cb6a7a0abf84a2648078f4e87f429702ab6cf",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/055-physics.json": "c363d176abc97a2a136928d55d71922c7faac6311ccf816257c0d155e2cff6d7",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/055-record.json": "18bc7612be851f6c3159aa4afb1bca35030c0c5d5afe7ff90be358cec4cf0bae",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/056-observations.npz": "64c98cf4408a2d80f157ad10e2c86b3f06e6daf1159d295ebbbeee9bfb567315",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/056-physics.json": "d89eaaed5278e7f7ee747b83bf351cd98aed596bfe0c08eb249c5c2bc4289c32",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/056-record.json": "a7d3278ec641a094bc5a24afc20e715e19257d7922fd472be05ea671df10213a",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/057-observations.npz": "98a2e1c3755e45c4d0fd9a55b446fb1200cd3e4b4f99ca3f4f5a455b6b55cabc",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/057-physics.json": "655b1a9ce45099eed37b23632a398a1b44dc7ab062885778878d6d75b5c3daeb",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/057-record.json": "c530481ba82b7a101e14a0d9e0d2cfdb6421c474286b525ccd89cfbcb7f53c2e",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/058-observations.npz": "375bfb0f532c9493d1ee39c5ab49a757b96e707fbb1fb37afdf0969f44636d5f",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/058-physics.json": "7db286ee3cd22ab1346e8b97aa3407b937161e116da700d7af8d95fe81f8c5ec",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/058-record.json": "50a1a7bb223364b565040a25503b28de21704d967e40f370da46b20d651fc11d",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/059-observations.npz": "caf6ea035c701a85f58c2afa4d1b73fed807eb08eed64d3df011fae6835f4900",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/059-physics.json": "e20770bbe01f26586a286af416fdaa64478c68fe170e8e5c587f9f6ddbd39cb1",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/059-record.json": "4f48911c749fac71d1e5b30f159a0bc48736a9e088e489f3b09a1da399833ca4",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/gpu.json": "bd20e1dc3cc31f1b616c4fd8b42f8598a92fad21390c0f55d295d5b83d906e22",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/initial-gate.json": "a3cf9b861f71b52459d7d86a5cda9a74a0964d8e9b0f285a555166cbab45f2d6",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/progress.jsonl": "09e3ee4ea3df6eb4631daf29397039b1615ff1b14ee5c0e48b2e3a30567282bf",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/request-inputs.json": "1a3781185842a778631ff5bedfeabf6449e0f1398b4feb70a219a8bb6534e44c",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/request-observations.jsonl": "83f7cc4698a151bc1b5bee25ee23b0bef6a5d11dfbd97fdf171715c05abab64e",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/result.json": "c21bfcf3f9a4a670137f344e6ea70ec4b7820363927407b09b159099237fe650",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/transport-events.jsonl": "fdd8e8e99d7642cb64a0ac8a3326a0a162777c6d322977dc3e214fb96f51c6bb",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/worker.log": "d11d475ea4fa74c18b214fd1986fab644e03fd4fa46d14f9263adc55ff7aa980",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/3449404.ready.json": "ab50cde01ae1298f0adee3c435aba36c5c54c3110683bdebe51b417074505df4",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/3449404.stack.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/child.json": "39e58d7b552a84763f39ed75014e04e03814b8aa0455326e951c4a2e4ef7fbfe",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/exit.json": "41f08aa95deef4c28c96c6f049f63cc1fa2561bc1b7f225f5143354c6fd9d184",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/000-observations.npz": "63cce22da85f5ab9129d1b0f186efa319fc0aec4b0cd8e78f357ea9659c6cb53",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/000-physics.json": "cb737df60d59732eb6766b61890f3c53420b4cf61e6f1ceb37145525bfcb689f",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/000-record.json": "141af14e51edefdfc1ae34c5eefb477c2ebf5389243e433526ac769c75875cc7",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/001-observations.npz": "735eb5f28c29428d28710295ad0b3a55f1e7a12a74a0383b8d322564dfe15c3a",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/001-physics.json": "bcb7e64c709a08c031a59f6236bb2e979f79709f43baefe01f684c4f60560a5d",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/001-record.json": "4b1532dfaa18d330be61868a54cc31282a5ae0303e53afa5d6f2bc78df0a8ffe",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/002-observations.npz": "c0b1298e959c036eb90cc648db6b3ed48853d6d8dfdbe8f82028433392805ae3",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/002-physics.json": "239f7dc39c2802c2f8dc945fa91c402346e93b0f9b59a76b4041a815f9bea98a",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/002-record.json": "569de6b0b0743cae4757590645f8fc3a63f581d1e649f63b2ec60ca3512404b4",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/003-observations.npz": "d46777c5ed85f13f0bbd6deef9cab6287f545fefa98d4d94a574a4dc524cefc5",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/003-physics.json": "2e2077f84b81a7f8f74457e3b0d8e101dae3ed95a96c832966b01164a77a1644",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/003-record.json": "894c7d1aa4a5eedbca9cb80fa69637f3eb92416d532c5bf22872bf79f168d35b",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/004-observations.npz": "4c9ae0b9058f7e11e36e469c2587cab79eb21e193ecae05fb0acc06afd7f26ef",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/004-physics.json": "544d52050370e4440cfacbddc93d572730ba65163c211b6a851053fc22c7d450",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/004-record.json": "3b55aa789f07a49a42660ce29883fb735ef2caed8f51620faf92048c618db7f1",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/005-observations.npz": "61450273a0234cfba782c367b47dabcbdb3ff73d9b89e03f8e49dee770ccc75b",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/005-physics.json": "6907994bd117f405330fbee827f9603ad14ee6a86de6cdedd5777a605f1a098d",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/005-record.json": "9f2bb67031a698833bd5ab7a4ebb7d91015676c8d5bcf0c212787adfc5f46a99",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/006-observations.npz": "feb6bd59886f7f437f4b24f237bf3de48b7d16b3f884e098e7a49a3e518a7d84",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/006-physics.json": "23d2073b45d7ba9e737cf51da581c7b1813fe423b7cdc555f3aaa773d3af4423",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/006-record.json": "795de8f07cb9bd102bcd6aee560f3eee7d326141bde411861af550953b72f7d0",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/007-observations.npz": "bf7254d995dbd4be4731daf55a41645699ba3e365a0673288218f91a9edc913c",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/007-physics.json": "654f2430e75c4a1be4e1e3a12ec35d12c01aca51aa20fd8da9e02c1b808fbce9",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/007-record.json": "367d2020dbc12c11d686b33130daa27ed8d91bffb3488aec0493a967aa3fa7be",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/008-observations.npz": "641c497bea258d1dd339ad20749a870f14541c89cc79881bcb094ed209ad4e70",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/008-physics.json": "2fb6a9304cac8d723f94911572b0a1be6b8a03ec9590f7189cccd6edd372fd6b",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/008-record.json": "6abaf615a166445ad40b225abb041a0921d289e865433f5e7e40971c557856be",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/009-observations.npz": "39d59d9119ae92e42c12d66918fb631a4c086a6b711a03f3ad63b8750b960194",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/009-physics.json": "91c5d756ed90b889eebdaf096edca7fb67398379efc92def475ae0429fcb0725",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/009-record.json": "a9cdc0fa405898dc5b9e8624affd2d9b0f0bacd4e1e0beb85e486b2cc5375c69",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/010-observations.npz": "3a25abc5abc6303f7bf20725df37cc207b4f3f2c7abc0581b8d68253bedb5e56",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/010-physics.json": "62f31325cda195fe2c2b2f87eac5df2de509b9eaf6311d13f3933b5c8726ffc3",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/010-record.json": "13f4b01f56d08dce6714559636d8cd3792abf0446af628197763ca3ae5cbdc34",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/011-observations.npz": "d42f56f750f3df22e3f143ea451c3fcbfecbfdbd8addf4f6b986b45dcbabcf93",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/011-physics.json": "959db64d76ac33bf92149804b9da42723e43ccfa431b890e6086d695cec18887",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/011-record.json": "d5dff12d265f7317cd37726fde46d3971565e88c83796821cf363555779570cd",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/012-observations.npz": "1e41e42b115647b582f1739bf21e334bd39454bc4a58f3c129c84144c8c6452f",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/012-physics.json": "6b88b7dd80ed8ddbd920ae5aacb1e6b9e73d686b88d8899a49b37fe5f1a8fa68",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/012-record.json": "1bc232fc714d9957a93a56193e542d1378d3f66ee93adcda4f6cbac1e3e2dc9b",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/013-observations.npz": "57023d08086b6b6c2f4c972aca99025e8f2a7b965d53e36d9101bb32c3dd1f05",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/013-physics.json": "00ab7787198130b93350cb2b38e8fa937316c09e54986634cea7f66f778b80c9",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/013-record.json": "be425dc8ee19a56bb678b209f5c2aac167f3c42d8ec5702038586588adc8ec1b",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/014-observations.npz": "cb6c194578f2b08521a08a91e319e99ccaeec59d2b24a464e5ce1a7a02c0f2fb",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/014-physics.json": "66ca93ed5d8a5675b5950992195688ad788e149fca0584adfd06709f7c8b8ce8",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/014-record.json": "c7a4f82ee3f40f6b85495bb9a4f47e68130409813c230bb2cccaceba11c2ead8",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/015-observations.npz": "f2660c8cfabd556e625135edb72fac61e94e0629366209e7c7ce601c130794ad",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/015-physics.json": "853418ea34c843b96fd85f82eff6fbfbdc7eb827f63e4f83f3b6fa14663e8f60",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/015-record.json": "12e14113ce7aa27fe4ec99aa7acd3c241dbc44bac4dab1351f53ed6503eed936",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/016-observations.npz": "0b9d85c51cc581b4d58024f0e22a772cd065a9c156864d629862739ad07a8f3e",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/016-physics.json": "927431da36516c3ca04e2061662dc519dd71ea40c6738e6b4fb60b7fe91e8f10",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/016-record.json": "d0d2bf6d7bec4adb1d84bd38fefce3896fd262e694a14623630cf6b7dcf4be78",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/017-observations.npz": "f24e44e362aab78d1a91491d7e2d0e11b5c1c9188d701479fa3d4896eeefc6a7",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/017-physics.json": "435d84171d64d6f3cee576f4460c9fb63f024a8789ad96a0a024ea9b63fee99c",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/017-record.json": "dd7856201b4e05d0b92a7b35c8524702f2670b28692cda012c8b1196cdf9e3d1",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/018-observations.npz": "5c610287e6c710c9e0ff764139adfb4e554be6e73f5423ef2137da4958972aee",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/018-physics.json": "bcf5fcacac54e38bbfcb7b6396e5a46259963d583fb6fd59f611621a3fd64295",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/018-record.json": "f086f638888729a9e5e1bb05e589fec4efe7cc1a53e9abca8c21c385aa3c0f0e",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/019-observations.npz": "f67fb6fd063913119e7d84f13dfff4f063afe3739b173c12c1523715ddcc5530",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/019-physics.json": "2a5c342ed038a51aa47fabceee4c0218a99e602c09f5c4acd06ca3b7bc2c26ce",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/019-record.json": "5d9b9879a9b1c005e78fd4bf9a1de843b510b0a6833b38840383a623b1fab6fa",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/020-observations.npz": "3194d876641decc50467a19288fd0549ed151f6e79132ccae4bcec7e428ad731",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/020-physics.json": "6ed41421053625192c1bbd4fcd6d20a64220ff0353eb250e98be6e306e223eef",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/020-record.json": "add975cf588c3e92ad73ad3ef3b26626523223bca0af743661408a60ecb67485",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/021-observations.npz": "1dfd0090bb666df39a93149b5953f32f1a9f8673a07995489ad9a500c8bb3894",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/021-physics.json": "bf92095616f00bbdc142a8ed28fd3920a9113c650f30c606d0454d114b896cf0",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/021-record.json": "87d7ffea97ca0654175b5b0ff3d595624e9aaddd1e969abceb95b2466f17815c",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/022-observations.npz": "1039554a196a2302f4e6f05733fd5ba927ee2ee40555bdf9ad75756482bccaa6",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/022-physics.json": "72e4c5c1afeefb9498137eec2c832efce6c3bbb57b511c3e56169316e651a5a4",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/022-record.json": "f2ff9cd4a6feb388907a788fba1cde419d64e82717b80594656161e0bcf8af59",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/023-observations.npz": "e64a579da8fb28726a2ab386c003796e3abe905dd59af71242c46c9adff5a5d2",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/023-physics.json": "6069247e2ed0fbccbb8808e57d30c08b05d49db988182306111e33de7ad492ca",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/023-record.json": "7320b79c5a1c724aaa4845e5219d74b1cdf32f317d59796b7719ed64679bc169",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/024-observations.npz": "6df783ab4381273c216fbd981c321e33a424dc82a7f32e0c5f35a3948372be99",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/024-physics.json": "0574a40cdad89bbe2f8bd15655f98607bb82b5b79619ae0c23944afbbdef1984",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/024-record.json": "02f0389f14230d682660220b34adbf50701e1c77981e851ae785f51872812fd1",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/025-observations.npz": "8b281fb2a8e168dba594ace4b56193189bb5a72d3417378856d503efd2da5b8e",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/025-physics.json": "52210c3e4d260c949cfbdc305b3492c37a82d832d49fee173b5f55c81d076f58",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/025-record.json": "bc2ba15be8f8b6beca72f077e5b65f53c8384b9185862194a568cafb05da454b",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/026-observations.npz": "9bff894ee67144a169b137174f77692964ba26f7fa5ccb6af060a2e7bebfa51c",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/026-physics.json": "3d77c45bca5d30e2ce3b456561c146d3ded3210cb8067961c3eb6bb608568529",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/026-record.json": "c1d1e2adfebca3e5ce67002dae7f50b19beb2bd027904f20e3358e849ba9ec76",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/027-observations.npz": "054a4b69dbf42d26ffaa1c51c734079fcaa946f0706a6f270d496fdc7aef37f0",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/027-physics.json": "95c6f131b1337d37440faed72a4baf4112ec98b54d4eb670c8a34fd3c789dae8",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/027-record.json": "2f0b2dfaa04f8e51c3cb3522e6a2ba674a13603f88af76e9cb628bb887639c3d",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/028-observations.npz": "11c07df2f31183042f72ca44ec94ff4a31bfb49a0cedbf057a8e3d9f5358ccd3",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/028-physics.json": "30c0e79d636518d2a72799e2a14677582947980ece5875a2af8cc070a2fe2ca2",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/028-record.json": "06fd61f55962e4dad8c2509b90cc03a75a3d60ff428f215510f1b1884b5e439c",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/029-observations.npz": "d06707f6b015a4eab5abf924f8e66c6b75e6b338e594d19a469477a7b6865390",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/029-physics.json": "c21f53fa39ebe031f1370fe5da49cf392ceb6187739036fb4aa312b5be678a6a",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/029-record.json": "57782bd36b1a059ce4958563fa0c6cdc6dba9cf34df31f0b5ab26fe38cde38e1",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/030-observations.npz": "db3c0e50c0dc0bc676837e7bffcfeef157c0aef87e1d029ab6344358db294705",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/030-physics.json": "a155c02243b33e92643a8239f9a6bea4f63408fc6e6186ea5599a586de194a4e",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/030-record.json": "4918578f62d3168e05b09bf7b9cf6df1f8ca2f0ab1dd4314ed45422dea1fbeb7",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/031-observations.npz": "2c8d9899534b3954601ac45e2e7d6d1870dc66bebe4f2db726e1383332627ca2",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/031-physics.json": "1045b1fbe2a817c99a3d4ef76487686b933fbc24bb4b79f4d5afb35c5deacc0c",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/031-record.json": "6c92b58d0680f65e4aa9d6289f1474fb509b5eaed09a6cd93199860fff60e05f",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/032-observations.npz": "c8ec1da08629f3b440f8514891b05cf57a85cf81bf722f694bc773e802ad10ad",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/032-physics.json": "51faf481762cddc7c6f2f43d40ebe406359ee92d2578ed323f5270647e7d2acd",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/032-record.json": "2eeced1a757b691f167fbae3d9dd00b24210bb5d496689a37df35252593bb128",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/033-observations.npz": "986e96f0aa0f119da5b0df3646ad752305837972564f718b96cdbfc73cc524b5",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/033-physics.json": "58d5bba57cff63458b023e4c3ddedd0da360b3db7d92478adb4d9b33714b0dcd",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/033-record.json": "b082b8ca01b62ec011d70f0313f1dfb264db994ea5f3624b3448159290cf8415",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/034-observations.npz": "6587c360c230070b803fc400189c849525c9623cd4876befcba030710c7cd0c3",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/034-physics.json": "f3e4439e0d8e01f8bd73fa10641a0fc720a828e0379d1263a65a38eb35aa8414",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/034-record.json": "9c27189f453c2d059d257d0a91cb359874a02b28973b94e36c2954b9a43fd875",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/035-observations.npz": "32cbd744b579236eb1587d438361a29f9789ae9ccdd413d0e85b866af16fe0d2",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/035-physics.json": "5cf108d981ace11c98a5f85f93f5295c47ce9867e8c416b9d299d9f02f1c927c",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/035-record.json": "0c663f0b5dbbac9e84c8d9ed2dc2df60d94cf4573b926764b78d6b6f6ab8d168",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/036-observations.npz": "fb61aab3f71575e279354ae20201f3476fd8d187ae12de7ea09a78456ae15d0f",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/036-physics.json": "f31dcf1ef31f42452bf1f04026d80dae66e4ff80ec9a5a8c286fc4c2ba1c7e5f",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/036-record.json": "310edbb5306a9d2e480138ee1aa7c2e51179b171c2625c7971773ac650c0867f",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/037-observations.npz": "024b6a0ca9e4906a5bfd5be6ca0f07c766a45ad8486bbf5a601eb07212edd4df",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/037-physics.json": "1b1554ef046160e6fb35a27a56f5bd9537ac0984f19062082742912b2754ba42",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/037-record.json": "ae5df1a9c99abba8175af5403473e2e3b1a7cc7dfe27170a851f7ac88968e587",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/038-observations.npz": "4eb7ee8b3f3b1926585f5c28cd92f8ea6e5fe782ccd9dc960331ab411ae97c78",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/038-physics.json": "4f03fc891be3907e062ff42f62dbbe9b0f2df7d9475a26cf245e301507d1699d",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/038-record.json": "edcce9209d602da6c12caea581ace2615eb4f1fddae56165ab542fdef8de9a89",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/039-observations.npz": "b60b2b753eaa43a6c4f22b4d8e1c1f9c60acc86bbf9f7a7101e8640a0d75954c",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/039-physics.json": "e24489ee783ae9b1b2c5269598489494b96a6e08466f6aeacef61c25cbeed6e7",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/039-record.json": "91a07c7f5569f477eae97d7ef124bbba04e3775d81862e356f764143ca5ae882",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/040-observations.npz": "5b9c664feb449b054f3a608e92ab7fccd51b6607c6b4c6f17fccbc852b28b9fb",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/040-physics.json": "3c7dedcb5f3813844774a0452ef619e4949214e01e1a5ef04c695edd25da7051",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/040-record.json": "d78452c503ffbc2215c36efcbe73f625c38c771cda3d5220fde3f8917a81a199",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/041-observations.npz": "a0fa2aa1c1a365d34bee779c36b244ebfde5b5dd0a03abaec2625abc331c0661",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/041-physics.json": "ded5022712e6ff1f1106a75cd9a137c2bdf77135b4842d275998ab0e08323f9d",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/041-record.json": "6c0c566f603cfe1e8240eb27be1f38cf6943ec6bd32c2e6bbd451d61d5207cd5",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/042-observations.npz": "9d73572c121b5726d948c3352b927e00c5db52904bb57bafdff20c99079a1a35",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/042-physics.json": "6c45b4c217a1cd76f9cd931e3d1e57c4e9e71c9d63430cd09a1adabc992f4366",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/042-record.json": "80903ebb7c61607e6369cf9299f6624bca65a88b735163ea413a7e5dc5ae5089",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/043-observations.npz": "a539cfd039c14d2a542a027c223437323e4fa47a79d91bfe6292039740546504",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/043-physics.json": "e460a7b97692a6c82b8312c55dbd53b5f5da31afdbecbff6a237f8bfcd41340d",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/043-record.json": "9a3b0c0d521e8af33285a1dd83357721ff1db94623b744c62ac773ee1ae31f1d",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/044-observations.npz": "bafccfa31655fd1756d752a40faf53efa19fbdef5aba5fcb424702ca70fcd6ad",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/044-physics.json": "3cad252a923f7ef47a1fb3519bd07c4c9518dff94cdb732a090bbc433bf836a8",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/044-record.json": "e7b2262d88685bb45ce2de81e455d7b696f49408dc30ba7b3c2507940b71de58",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/045-observations.npz": "d77bda43f2a7620f5da660ff3821c82ad600b8546e99f25ed08382ea11c3a19e",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/045-physics.json": "ed2d6f9f35ee1d85fcc472552e2275bd2f2e884dc6ae9cb077dd9cf0430b9004",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/045-record.json": "b03126d3d0fae0dc737470d02bbd150d2eda584e6ff80bb90fadce3a4b716709",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/046-observations.npz": "045fb8e5f9adf378b0aba981596ece84c6c1b00f274d33396da7e6a4f4e552c2",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/046-physics.json": "ca64bad3f10af5c286f676a024e2d73193e370deaa2918448aa623999c7e046a",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/046-record.json": "afea58501da76ae3a57e0995f1c7715c6c9f9d0a03eabafa315186412caba5b3",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/047-observations.npz": "221186ac4422bf86ed37316bcf766222ae0c8d02a053306064692d73c27d0343",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/047-physics.json": "12ddac675f8b9ab86fff0e6376df296b412f1a035bea450d40e66244d4b0fc2e",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/047-record.json": "cc5b15fae82b163931ff87e5bd95e6f7f86ba36ee40e24b385a459ae9881f00e",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/048-observations.npz": "8837c616f6811ca28420f740f6c8e039a3856cffe5af8771dde275a844b65ae9",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/048-physics.json": "09c9e962cbc578dbfb724e22be4a19298035f86a03de9036976ac2e3fe981c16",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/048-record.json": "7c27922e49f846b06fc60eefb35262b0efd17d3593c3eb79dffe6b07f24da230",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/049-observations.npz": "22650043f9c96605175784a9e192ba6286fabfa5b12d7ec85d1860de3f071961",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/049-physics.json": "d1d964988cb49272f9005004308dc25a62e2267570cd496cae3297887049db95",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/049-record.json": "009839b6937e7bacc99cbf86d9985b6258cc52c2bb2854fb593d16187275a81d",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/050-observations.npz": "9bb19426ab73116bee6c8d1ab72c025ed6cbd6ad15cfd8ef198433a4eb6f8f6b",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/050-physics.json": "8a71c4f8befa2dc16572d3c3644e2644cefcabe4e6c97000bcd6818258c269e6",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/050-record.json": "27a40cf23e8b1cbc964fac544f63ac7d81f0911895c73be0585edf2ce510212b",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/051-observations.npz": "62ccec9af85bfbdebd785370726006e254bb2fc26cfd956d79f2a2564d9f18c7",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/051-physics.json": "3560e54eec09c068b2a2a8d61594a7d8fd027c4841f92bb11d7fc929b220b415",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/051-record.json": "3ae10b4fe76f318479a8664684238c18715f8b6be32a5410c06083f7144db169",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/052-observations.npz": "95dba4ba439c6976fb288ae49d4197ebf444c6ebb22644951952daa92cb6acb7",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/052-physics.json": "8de63cfc64e2db9d3eacf2a3f755439deaf42e39e0686f60efd7a650e6550ca8",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/052-record.json": "34d23d89a28772c932cb9dab5b5d56f9f9bfbf295238e9117fe674ecd7effe3d",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/053-observations.npz": "b919656821f011a14e5e213491ed98fa4c8e96ba28132ffb62bbf05c160d2e96",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/053-physics.json": "92f77773c9e4dc36b534189e373127ac37b0aa71f3f6f8bfbbb2736f4226981a",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/053-record.json": "e121343b52ba01c2bcdc28071318f8fdef5ad90fe061cf40fca5767413ebe753",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/054-observations.npz": "e497d8cee2bd7de23e3b27669538ed5fd079920b16d7d9f3b74f8c72ff38d3cf",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/054-physics.json": "daa7d6d5ebefb207596b7df6003c0e1be4f12f29a414c6d68a4119cef0bfe26b",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/054-record.json": "3b437d9e82a125303faf31e68e6a04438aeb48d060f71393a2ad96e3e1b0203a",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/055-observations.npz": "117ae4abc48fb7cec7f56479726cb6a7a0abf84a2648078f4e87f429702ab6cf",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/055-physics.json": "c363d176abc97a2a136928d55d71922c7faac6311ccf816257c0d155e2cff6d7",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/055-record.json": "18bc7612be851f6c3159aa4afb1bca35030c0c5d5afe7ff90be358cec4cf0bae",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/056-observations.npz": "64c98cf4408a2d80f157ad10e2c86b3f06e6daf1159d295ebbbeee9bfb567315",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/056-physics.json": "d89eaaed5278e7f7ee747b83bf351cd98aed596bfe0c08eb249c5c2bc4289c32",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/056-record.json": "a7d3278ec641a094bc5a24afc20e715e19257d7922fd472be05ea671df10213a",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/057-observations.npz": "98a2e1c3755e45c4d0fd9a55b446fb1200cd3e4b4f99ca3f4f5a455b6b55cabc",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/057-physics.json": "655b1a9ce45099eed37b23632a398a1b44dc7ab062885778878d6d75b5c3daeb",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/057-record.json": "c530481ba82b7a101e14a0d9e0d2cfdb6421c474286b525ccd89cfbcb7f53c2e",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/058-observations.npz": "375bfb0f532c9493d1ee39c5ab49a757b96e707fbb1fb37afdf0969f44636d5f",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/058-physics.json": "7db286ee3cd22ab1346e8b97aa3407b937161e116da700d7af8d95fe81f8c5ec",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/058-record.json": "50a1a7bb223364b565040a25503b28de21704d967e40f370da46b20d651fc11d",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/059-observations.npz": "caf6ea035c701a85f58c2afa4d1b73fed807eb08eed64d3df011fae6835f4900",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/059-physics.json": "e20770bbe01f26586a286af416fdaa64478c68fe170e8e5c587f9f6ddbd39cb1",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/059-record.json": "4f48911c749fac71d1e5b30f159a0bc48736a9e088e489f3b09a1da399833ca4",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/gpu.json": "bd20e1dc3cc31f1b616c4fd8b42f8598a92fad21390c0f55d295d5b83d906e22",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/initial-gate.json": "a3cf9b861f71b52459d7d86a5cda9a74a0964d8e9b0f285a555166cbab45f2d6",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/progress.jsonl": "09e3ee4ea3df6eb4631daf29397039b1615ff1b14ee5c0e48b2e3a30567282bf",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/request-inputs.json": "1a3781185842a778631ff5bedfeabf6449e0f1398b4feb70a219a8bb6534e44c",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/request-observations.jsonl": "83f7cc4698a151bc1b5bee25ee23b0bef6a5d11dfbd97fdf171715c05abab64e",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/result.json": "8ed67ac6a7019c23641da040473557a9c6f306ea2a13ea7703ab7a9464ba745f",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/transport-events.jsonl": "0c0e87e8ec991dddb2ba1d0fceaff55a9c422b0760b7b1c05c0d62037a7aa927",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/worker.log": "c12ac9085cc68325d7edf39fd3e0217dca5a1b0a2e4f809373ed8c8a7d5a8ac1",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/execution-summary.json": "2b3a3bf7256f935693dc5e88c615a24b4171f1949b356d0fbd4b24a65ad01aec",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/identity.json": "2ecd7ecc1d27b13a6020b84726e9a9fecb0397399ebff4fb45592e593ad14170",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/launch-v1/intent.json": "12fd4680d8a5db52a327b6d423745f1d083f92e75bcd22688974125ee7ad060b",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/launch-v1/lock": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/launch-v1/offqueue.json": "b08d0cf71c98931947d21167f070ef8ba673871646f874312573b0b18e41e091",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/launch-v1/receipt.json": "87a74da252bd0ac106a88b3cef8a646f62e2087ae358cb69a896278a65858787",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/launch-v1/submission-response.json": "fc7ba4ce44b98014494d151e0506de0cdfc4b981652dcca569ec930af154c7b2",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/launch-v1/supervision.jsonl": "b370ce9d0ae218ce237dd00dd5abdb6748e19b1eb9db2e85e5be96e39ac996ad"
+  },
+  "runtime_files_stat": {
+    "/shared/home/jianzhongchen/Projects/SWEEP-Bench/.tmp/dynamic-readback-59-v1/frames.py": [
+      8219,
+      1796709720000000000,
+      1796710258442759620,
+      1099683288838
+    ],
+    "/shared/home/jianzhongchen/Projects/SWEEP-Bench/.tmp/dynamic-readback-59-v1/launch_once.py": [
+      9786,
+      1796711168000000000,
+      1796711171689676100,
+      1099683852132
+    ],
+    "/shared/home/jianzhongchen/Projects/SWEEP-Bench/.tmp/dynamic-readback-59-v1/launcher-review.json": [
+      2466,
+      1796711230767638194,
+      1796711230767638194,
+      1099683860835
+    ],
+    "/shared/home/jianzhongchen/Projects/SWEEP-Bench/.tmp/dynamic-readback-59-v1/manifest.json": [
+      225826,
+      1796710574409191567,
+      1796710574409191567,
+      1099683788248
+    ],
+    "/shared/home/jianzhongchen/Projects/SWEEP-Bench/.tmp/dynamic-readback-59-v1/prefix_base.py": [
+      27415,
+      1796706715000000000,
+      1796710258526758140,
+      1099683288842
+    ],
+    "/shared/home/jianzhongchen/Projects/SWEEP-Bench/.tmp/dynamic-readback-59-v1/probe.py": [
+      7880,
+      1796693737000000000,
+      1796710258529758087,
+      1099683288844
+    ],
+    "/shared/home/jianzhongchen/Projects/SWEEP-Bench/.tmp/dynamic-readback-59-v1/readback.py": [
+      7145,
+      1796707706000000000,
+      1796710258531758052,
+      1099683288845
+    ],
+    "/shared/home/jianzhongchen/Projects/SWEEP-Bench/.tmp/dynamic-readback-59-v1/review.json": [
+      5393,
+      1796710965948291749,
+      1796710965948291749,
+      1099683834799
+    ],
+    "/shared/home/jianzhongchen/Projects/SWEEP-Bench/.tmp/dynamic-readback-59-v1/runner.py": [
+      21474,
+      1796710479000000000,
+      1796710482699807697,
+      1099683693957
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/comparison.json": [
+      14264,
+      1796711297647874790,
+      1796711297647874790,
+      1099683795359
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/3449824.ready.json": [
+      39,
+      1796711281730164628,
+      1796711281730164628,
+      1099683244327
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/3449824.stack.log": [
+      0,
+      1796711281730164628,
+      1796711281730164628,
+      1099683244326
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/child.json": [
+      91,
+      1796711281464169472,
+      1796711281464169472,
+      1099683244325
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/exit.json": [
+      80,
+      1796711296577894273,
+      1796711296577894273,
+      1099683795358
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/000-observations.npz": [
+      1095830,
+      1796711291865980070,
+      1796711291865980070,
+      1099683244336
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/000-physics.json": [
+      26139,
+      1796711291863980106,
+      1796711291863980106,
+      1099683244335
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/000-record.json": [
+      8769,
+      1796711291868980015,
+      1796711291868980015,
+      1099683244337
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/001-observations.npz": [
+      1095830,
+      1796711291952978486,
+      1796711291952978486,
+      1099683244341
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/001-physics.json": [
+      27462,
+      1796711291950978522,
+      1796711291950978522,
+      1099683244340
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/001-record.json": [
+      8769,
+      1796711291954978449,
+      1796711291954978449,
+      1099683244342
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/002-observations.npz": [
+      1095830,
+      1796711291992977758,
+      1796711291992977758,
+      1099683244344
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/002-physics.json": [
+      27453,
+      1796711291990977794,
+      1796711291990977794,
+      1099683244343
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/002-record.json": [
+      8769,
+      1796711291994977721,
+      1796711291994977721,
+      1099683244345
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/003-observations.npz": [
+      1095830,
+      1796711292036976956,
+      1796711292036976956,
+      1099683244347
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/003-physics.json": [
+      27443,
+      1796711292033977011,
+      1796711292033977011,
+      1099683244346
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/003-record.json": [
+      8769,
+      1796711292038976920,
+      1796711292038976920,
+      1099683244348
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/004-observations.npz": [
+      1095830,
+      1796711292081976137,
+      1796711292081976137,
+      1099683244350
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/004-physics.json": [
+      27445,
+      1796711292079976173,
+      1796711292079976173,
+      1099683244349
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/004-record.json": [
+      8769,
+      1796711292083976100,
+      1796711292083976100,
+      1099683244351
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/005-observations.npz": [
+      1095830,
+      1796711292128975281,
+      1796711292128975281,
+      1099683244353
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/005-physics.json": [
+      27444,
+      1796711292126975318,
+      1796711292126975318,
+      1099683244352
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/005-record.json": [
+      8769,
+      1796711292130975245,
+      1796711292130975245,
+      1099683244354
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/006-observations.npz": [
+      1095830,
+      1796711292176974407,
+      1796711292176974407,
+      1099683244356
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/006-physics.json": [
+      27451,
+      1796711292173974462,
+      1796711292173974462,
+      1099683244355
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/006-record.json": [
+      8769,
+      1796711292178974371,
+      1796711292178974371,
+      1099683244357
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/007-observations.npz": [
+      1095830,
+      1796711292227973478,
+      1796711292227973478,
+      1099683244359
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/007-physics.json": [
+      27464,
+      1796711292225973515,
+      1796711292225973515,
+      1099683244358
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/007-record.json": [
+      8769,
+      1796711292229973442,
+      1796711292229973442,
+      1099683244360
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/008-observations.npz": [
+      1095830,
+      1796711292276972586,
+      1796711292276972586,
+      1099683244362
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/008-physics.json": [
+      27459,
+      1796711292273972641,
+      1796711292273972641,
+      1099683244361
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/008-record.json": [
+      8769,
+      1796711292278972550,
+      1796711292278972550,
+      1099683244363
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/009-observations.npz": [
+      1095830,
+      1796711292327971658,
+      1796711292327971658,
+      1099683244365
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/009-physics.json": [
+      26689,
+      1796711292325971694,
+      1796711292325971694,
+      1099683244364
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/009-record.json": [
+      8769,
+      1796711292329971621,
+      1796711292329971621,
+      1099683244366
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/010-observations.npz": [
+      1095830,
+      1796711292370970875,
+      1796711292370970875,
+      1099683244368
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/010-physics.json": [
+      26696,
+      1796711292368970911,
+      1796711292368970911,
+      1099683244367
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/010-record.json": [
+      8770,
+      1796711292372970838,
+      1796711292372970838,
+      1099683244369
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/011-observations.npz": [
+      1095830,
+      1796711292440969600,
+      1796711292440969600,
+      1099683244371
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/011-physics.json": [
+      26687,
+      1796711292438969637,
+      1796711292438969637,
+      1099683244370
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/011-record.json": [
+      8770,
+      1796711292442969564,
+      1796711292442969564,
+      1099683244372
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/012-observations.npz": [
+      1095830,
+      1796711292487968744,
+      1796711292487968744,
+      1099683244374
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/012-physics.json": [
+      26692,
+      1796711292484968799,
+      1796711292484968799,
+      1099683244373
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/012-record.json": [
+      8770,
+      1796711292489968708,
+      1796711292489968708,
+      1099683244375
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/013-observations.npz": [
+      1095830,
+      1796711292533967907,
+      1796711292533967907,
+      1099683244377
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/013-physics.json": [
+      26694,
+      1796711292531967943,
+      1796711292531967943,
+      1099683244376
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/013-record.json": [
+      8770,
+      1796711292536967852,
+      1796711292536967852,
+      1099683244378
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/014-observations.npz": [
+      1095830,
+      1796711292584966978,
+      1796711292584966978,
+      1099683244380
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/014-physics.json": [
+      26692,
+      1796711292581967033,
+      1796711292581967033,
+      1099683244379
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/014-record.json": [
+      8770,
+      1796711292586966942,
+      1796711292586966942,
+      1099683244381
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/015-observations.npz": [
+      1095830,
+      1796711292632966104,
+      1796711292632966104,
+      1099683244383
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/015-physics.json": [
+      26687,
+      1796711292630966141,
+      1796711292630966141,
+      1099683244382
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/015-record.json": [
+      8770,
+      1796711292634966068,
+      1796711292634966068,
+      1099683244384
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/016-observations.npz": [
+      1095830,
+      1796711292680965230,
+      1796711292680965230,
+      1099683244386
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/016-physics.json": [
+      26693,
+      1796711292678965267,
+      1796711292678965267,
+      1099683244385
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/016-record.json": [
+      8770,
+      1796711292683965176,
+      1796711292683965176,
+      1099683244387
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/017-observations.npz": [
+      1095830,
+      1796711292865961862,
+      1796711292865961862,
+      1099683244389
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/017-physics.json": [
+      26688,
+      1796711292862961916,
+      1796711292862961916,
+      1099683244388
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/017-record.json": [
+      8770,
+      1796711292867961825,
+      1796711292867961825,
+      1099683244390
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/018-observations.npz": [
+      1095830,
+      1796711292909961061,
+      1796711292909961061,
+      1099683244392
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/018-physics.json": [
+      26690,
+      1796711292907961097,
+      1796711292907961097,
+      1099683244391
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/018-record.json": [
+      8770,
+      1796711292911961024,
+      1796711292911961024,
+      1099683244393
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/019-observations.npz": [
+      1095830,
+      1796711292956960205,
+      1796711292956960205,
+      1099683244395
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/019-physics.json": [
+      26691,
+      1796711292953960259,
+      1796711292953960259,
+      1099683244394
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/019-record.json": [
+      8770,
+      1796711292958960168,
+      1796711292958960168,
+      1099683244396
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/020-observations.npz": [
+      1095830,
+      1796711293007959276,
+      1796711293007959276,
+      1099683244398
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/020-physics.json": [
+      26673,
+      1796711293004959331,
+      1796711293004959331,
+      1099683244397
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/020-record.json": [
+      8770,
+      1796711293009959240,
+      1796711293009959240,
+      1099683244399
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/021-observations.npz": [
+      1095830,
+      1796711293084957874,
+      1796711293084957874,
+      1099683244401
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/021-physics.json": [
+      26688,
+      1796711293082957910,
+      1796711293082957910,
+      1099683244400
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/021-record.json": [
+      8770,
+      1796711293087957819,
+      1796711293087957819,
+      1099683244402
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/022-observations.npz": [
+      1095830,
+      1796711293132957000,
+      1796711293132957000,
+      1099683244404
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/022-physics.json": [
+      26696,
+      1796711293129957055,
+      1796711293129957055,
+      1099683244403
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/022-record.json": [
+      8770,
+      1796711293134956964,
+      1796711293134956964,
+      1099683244405
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/023-observations.npz": [
+      1095830,
+      1796711293179956144,
+      1796711293179956144,
+      1099683244407
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/023-physics.json": [
+      26565,
+      1796711293176956199,
+      1796711293176956199,
+      1099683244406
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/023-record.json": [
+      8770,
+      1796711293181956108,
+      1796711293181956108,
+      1099683244408
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/024-observations.npz": [
+      1095830,
+      1796711293223955343,
+      1796711293223955343,
+      1099683244410
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/024-physics.json": [
+      26583,
+      1796711293221955380,
+      1796711293221955380,
+      1099683244409
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/024-record.json": [
+      8770,
+      1796711293226955288,
+      1796711293226955288,
+      1099683244411
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/025-observations.npz": [
+      1095830,
+      1796711293274954415,
+      1796711293274954415,
+      1099683244413
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/025-physics.json": [
+      26585,
+      1796711293272954451,
+      1796711293272954451,
+      1099683244412
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/025-record.json": [
+      8770,
+      1796711293276954378,
+      1796711293276954378,
+      1099683244414
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/026-observations.npz": [
+      1095830,
+      1796711293335953304,
+      1796711293335953304,
+      1099683244416
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/026-physics.json": [
+      26583,
+      1796711293332953358,
+      1796711293332953358,
+      1099683244415
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/026-record.json": [
+      8770,
+      1796711293338953249,
+      1796711293338953249,
+      1099683244417
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/027-observations.npz": [
+      1095830,
+      1796711293382952448,
+      1796711293382952448,
+      1099683244419
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/027-physics.json": [
+      26589,
+      1796711293379952503,
+      1796711293379952503,
+      1099683244418
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/027-record.json": [
+      8770,
+      1796711293384952412,
+      1796711293384952412,
+      1099683244420
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/028-observations.npz": [
+      1095830,
+      1796711293435951483,
+      1796711293435951483,
+      1099683244422
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/028-physics.json": [
+      26593,
+      1796711293431951556,
+      1796711293431951556,
+      1099683244421
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/028-record.json": [
+      8770,
+      1796711293437951447,
+      1796711293437951447,
+      1099683244423
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/029-observations.npz": [
+      1095830,
+      1796711293481950645,
+      1796711293481950645,
+      1099683244425
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/029-physics.json": [
+      26592,
+      1796711293479950682,
+      1796711293479950682,
+      1099683244424
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/029-record.json": [
+      8770,
+      1796711293483950609,
+      1796711293483950609,
+      1099683244426
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/030-observations.npz": [
+      1095830,
+      1796711293530949753,
+      1796711293530949753,
+      1099683244428
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/030-physics.json": [
+      26581,
+      1796711293528949790,
+      1796711293528949790,
+      1099683244427
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/030-record.json": [
+      8770,
+      1796711293532949717,
+      1796711293532949717,
+      1099683244429
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/031-observations.npz": [
+      1095830,
+      1796711293608948333,
+      1796711293608948333,
+      1099683244431
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/031-physics.json": [
+      26583,
+      1796711293606948369,
+      1796711293606948369,
+      1099683244430
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/031-record.json": [
+      8770,
+      1796711293610948297,
+      1796711293610948297,
+      1099683244432
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/032-observations.npz": [
+      1095830,
+      1796711293655947477,
+      1796711293655947477,
+      1099683244434
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/032-physics.json": [
+      26588,
+      1796711293653947514,
+      1796711293653947514,
+      1099683244433
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/032-record.json": [
+      8770,
+      1796711293657947441,
+      1796711293657947441,
+      1099683244435
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/033-observations.npz": [
+      1095830,
+      1796711293702946621,
+      1796711293702946621,
+      1099683244437
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/033-physics.json": [
+      26585,
+      1796711293700946658,
+      1796711293700946658,
+      1099683244436
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/033-record.json": [
+      8770,
+      1796711293706946549,
+      1796711293706946549,
+      1099683244438
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/034-observations.npz": [
+      1095830,
+      1796711293749945766,
+      1796711293749945766,
+      1099683244440
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/034-physics.json": [
+      26582,
+      1796711293747945802,
+      1796711293747945802,
+      1099683244439
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/034-record.json": [
+      8770,
+      1796711293751945729,
+      1796711293751945729,
+      1099683244441
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/035-observations.npz": [
+      1095830,
+      1796711293800944837,
+      1796711293800944837,
+      1099683244443
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/035-physics.json": [
+      26592,
+      1796711293798944873,
+      1796711293798944873,
+      1099683244442
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/035-record.json": [
+      8770,
+      1796711293803944782,
+      1796711293803944782,
+      1099683244444
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/036-observations.npz": [
+      1095830,
+      1796711293847943981,
+      1796711293847943981,
+      1099683244446
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/036-physics.json": [
+      26590,
+      1796711293845944018,
+      1796711293845944018,
+      1099683244445
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/036-record.json": [
+      8770,
+      1796711293849943945,
+      1796711293849943945,
+      1099683244447
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/037-observations.npz": [
+      1095830,
+      1796711294064940030,
+      1796711294064940030,
+      1099683244449
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/037-physics.json": [
+      26586,
+      1796711294061940085,
+      1796711294061940085,
+      1099683244448
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/037-record.json": [
+      8770,
+      1796711294067939975,
+      1796711294067939975,
+      1099683244450
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/038-observations.npz": [
+      1095830,
+      1796711294114939120,
+      1796711294114939120,
+      1099683244452
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/038-physics.json": [
+      26573,
+      1796711294112939156,
+      1796711294112939156,
+      1099683244451
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/038-record.json": [
+      8770,
+      1796711294116939083,
+      1796711294116939083,
+      1099683244453
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/039-observations.npz": [
+      1095830,
+      1796711294156938355,
+      1796711294156938355,
+      1099683244455
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/039-physics.json": [
+      26583,
+      1796711294153938410,
+      1796711294153938410,
+      1099683244454
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/039-record.json": [
+      8770,
+      1796711294158938318,
+      1796711294158938318,
+      1099683244456
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/040-observations.npz": [
+      1095830,
+      1796711294201937535,
+      1796711294201937535,
+      1099683244458
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/040-physics.json": [
+      26588,
+      1796711294199937572,
+      1796711294199937572,
+      1099683244457
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/040-record.json": [
+      8770,
+      1796711294203937499,
+      1796711294203937499,
+      1099683244459
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/041-observations.npz": [
+      1095830,
+      1796711294286935988,
+      1796711294286935988,
+      1099683244461
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/041-physics.json": [
+      26594,
+      1796711294284936024,
+      1796711294284936024,
+      1099683244460
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/041-record.json": [
+      8770,
+      1796711294289935933,
+      1796711294289935933,
+      1099683244462
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/042-observations.npz": [
+      1095830,
+      1796711294359934659,
+      1796711294359934659,
+      1099683244464
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/042-physics.json": [
+      26594,
+      1796711294356934713,
+      1796711294356934713,
+      1099683244463
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/042-record.json": [
+      8770,
+      1796711294361934622,
+      1796711294361934622,
+      1099683244465
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/043-observations.npz": [
+      1095830,
+      1796711294408933766,
+      1796711294408933766,
+      1099683244467
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/043-physics.json": [
+      26585,
+      1796711294406933803,
+      1796711294406933803,
+      1099683244466
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/043-record.json": [
+      8770,
+      1796711294410933730,
+      1796711294410933730,
+      1099683244468
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/044-observations.npz": [
+      1095830,
+      1796711294461932801,
+      1796711294461932801,
+      1099683244470
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/044-physics.json": [
+      26582,
+      1796711294458932856,
+      1796711294458932856,
+      1099683244469
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/044-record.json": [
+      8770,
+      1796711294463932765,
+      1796711294463932765,
+      1099683244471
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/045-observations.npz": [
+      1095830,
+      1796711294534931472,
+      1796711294534931472,
+      1099683244473
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/045-physics.json": [
+      26592,
+      1796711294532931509,
+      1796711294532931509,
+      1099683244472
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/045-record.json": [
+      8770,
+      1796711294537931418,
+      1796711294537931418,
+      1099683244474
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/046-observations.npz": [
+      1095830,
+      1796711294584930562,
+      1796711294584930562,
+      1099683244476
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/046-physics.json": [
+      26590,
+      1796711294581930616,
+      1796711294581930616,
+      1099683244475
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/046-record.json": [
+      8770,
+      1796711294586930525,
+      1796711294586930525,
+      1099683244477
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/047-observations.npz": [
+      1095830,
+      1796711294633929669,
+      1796711294633929669,
+      1099683244479
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/047-physics.json": [
+      26587,
+      1796711294631929706,
+      1796711294631929706,
+      1099683244478
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/047-record.json": [
+      8770,
+      1796711294636929615,
+      1796711294636929615,
+      1099683244480
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/048-observations.npz": [
+      1095830,
+      1796711294700928450,
+      1796711294700928450,
+      1099683244482
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/048-physics.json": [
+      26583,
+      1796711294697928504,
+      1796711294697928504,
+      1099683244481
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/048-record.json": [
+      8770,
+      1796711294702928413,
+      1796711294702928413,
+      1099683244483
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/049-observations.npz": [
+      1095830,
+      1796711294750927539,
+      1796711294750927539,
+      1099683244485
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/049-physics.json": [
+      26584,
+      1796711294747927594,
+      1796711294747927594,
+      1099683244484
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/049-record.json": [
+      8770,
+      1796711294753927485,
+      1796711294753927485,
+      1099683244486
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/050-observations.npz": [
+      1095830,
+      1796711294811926428,
+      1796711294811926428,
+      1099683244488
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/050-physics.json": [
+      26590,
+      1796711294809926465,
+      1796711294809926465,
+      1099683244487
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/050-record.json": [
+      8770,
+      1796711294813926392,
+      1796711294813926392,
+      1099683244489
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/051-observations.npz": [
+      1095830,
+      1796711294945923989,
+      1796711294945923989,
+      1099683244491
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/051-physics.json": [
+      26587,
+      1796711294943924025,
+      1796711294943924025,
+      1099683244490
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/051-record.json": [
+      8770,
+      1796711294948923934,
+      1796711294948923934,
+      1099683244492
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/052-observations.npz": [
+      1095830,
+      1796711294994923096,
+      1796711294994923096,
+      1099683244494
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/052-physics.json": [
+      26592,
+      1796711294991923151,
+      1796711294991923151,
+      1099683244493
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/052-record.json": [
+      8770,
+      1796711295096921239,
+      1796711295096921239,
+      1099683244495
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/053-observations.npz": [
+      1095830,
+      1796711295145920347,
+      1796711295145920347,
+      1099683244497
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/053-physics.json": [
+      26585,
+      1796711295142920402,
+      1796711295142920402,
+      1099683244496
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/053-record.json": [
+      8770,
+      1796711295148920292,
+      1796711295148920292,
+      1099683244498
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/054-observations.npz": [
+      1095830,
+      1796711295191919509,
+      1796711295191919509,
+      1099683244500
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/054-physics.json": [
+      26587,
+      1796711295188919564,
+      1796711295188919564,
+      1099683244499
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/054-record.json": [
+      8770,
+      1796711295194919455,
+      1796711295194919455,
+      1099683244501
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/055-observations.npz": [
+      1095830,
+      1796711295242918581,
+      1796711295242918581,
+      1099683795341
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/055-physics.json": [
+      26587,
+      1796711295239918635,
+      1796711295239918635,
+      1099683244502
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/055-record.json": [
+      8770,
+      1796711295245918526,
+      1796711295245918526,
+      1099683795342
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/056-observations.npz": [
+      1095830,
+      1796711295295917616,
+      1796711295295917616,
+      1099683795344
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/056-physics.json": [
+      26600,
+      1796711295292917670,
+      1796711295292917670,
+      1099683795343
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/056-record.json": [
+      8770,
+      1796711295299917543,
+      1796711295299917543,
+      1099683795345
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/057-observations.npz": [
+      1095830,
+      1796711295350916614,
+      1796711295350916614,
+      1099683795347
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/057-physics.json": [
+      26598,
+      1796711295346916687,
+      1796711295346916687,
+      1099683795346
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/057-record.json": [
+      8770,
+      1796711295354916541,
+      1796711295354916541,
+      1099683795348
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/058-observations.npz": [
+      1095830,
+      1796711295406915595,
+      1796711295406915595,
+      1099683795350
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/058-physics.json": [
+      26582,
+      1796711295403915649,
+      1796711295403915649,
+      1099683795349
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/058-record.json": [
+      8770,
+      1796711295411915504,
+      1796711295411915504,
+      1099683795351
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/059-observations.npz": [
+      1095830,
+      1796711295459914630,
+      1796711295459914630,
+      1099683795354
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/059-physics.json": [
+      26583,
+      1796711295456914684,
+      1796711295456914684,
+      1099683795353
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/frames/059-record.json": [
+      8770,
+      1796711295461914593,
+      1796711295461914593,
+      1099683795355
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/gpu.json": [
+      132,
+      1796711286294081526,
+      1796711286294081526,
+      1099683244330
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/initial-gate.json": [
+      127,
+      1796711291846980416,
+      1796711291846980416,
+      1099683244333
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/progress.jsonl": [
+      50509,
+      1796711295461914593,
+      1796711295461914593,
+      1099683244338
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/request-inputs.json": [
+      3802,
+      1796711295470914429,
+      1796711295470914429,
+      1099683795356
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/request-observations.jsonl": [
+      3002,
+      1796711294849925737,
+      1796711294849925737,
+      1099683244339
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/result.json": [
+      18777,
+      1796711295483914193,
+      1796711295483914193,
+      1099683795357
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/transport-events.jsonl": [
+      1016060,
+      1796711295448914830,
+      1796711295448914830,
+      1099683244331
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cpu_owned_to_cuda/worker.log": [
+      4760,
+      1796711289499023169,
+      1796711289499023169,
+      1099683244324
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/3449404.ready.json": [
+      39,
+      1796711265648457453,
+      1796711265648457453,
+      1099683244129
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/3449404.stack.log": [
+      0,
+      1796711265647457471,
+      1796711265647457471,
+      1099683244128
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/child.json": [
+      91,
+      1796711265382462297,
+      1796711265382462297,
+      1099683244127
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/exit.json": [
+      79,
+      1796711281451169709,
+      1796711281451169709,
+      1099683244322
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/000-observations.npz": [
+      1095830,
+      1796711277847235331,
+      1796711277847235331,
+      1099683244138
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/000-physics.json": [
+      26139,
+      1796711277845235367,
+      1796711277845235367,
+      1099683244137
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/000-record.json": [
+      8769,
+      1796711277849235295,
+      1796711277849235295,
+      1099683244139
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/001-observations.npz": [
+      1095830,
+      1796711277893234493,
+      1796711277893234493,
+      1099683244143
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/001-physics.json": [
+      27462,
+      1796711277892234512,
+      1796711277892234512,
+      1099683244142
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/001-record.json": [
+      8769,
+      1796711277895234457,
+      1796711277895234457,
+      1099683244144
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/002-observations.npz": [
+      1095830,
+      1796711277916234075,
+      1796711277916234075,
+      1099683244146
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/002-physics.json": [
+      27453,
+      1796711277915234093,
+      1796711277915234093,
+      1099683244145
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/002-record.json": [
+      8769,
+      1796711277918234038,
+      1796711277918234038,
+      1099683244147
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/003-observations.npz": [
+      1095830,
+      1796711277939233656,
+      1796711277939233656,
+      1099683244149
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/003-physics.json": [
+      27443,
+      1796711277937233692,
+      1796711277937233692,
+      1099683244148
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/003-record.json": [
+      8769,
+      1796711277940233638,
+      1796711277940233638,
+      1099683244150
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/004-observations.npz": [
+      1095830,
+      1796711277961233255,
+      1796711277961233255,
+      1099683244152
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/004-physics.json": [
+      27445,
+      1796711277960233273,
+      1796711277960233273,
+      1099683244151
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/004-record.json": [
+      8769,
+      1796711277963233219,
+      1796711277963233219,
+      1099683244153
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/005-observations.npz": [
+      1095830,
+      1796711277984232836,
+      1796711277984232836,
+      1099683244155
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/005-physics.json": [
+      27444,
+      1796711277983232855,
+      1796711277983232855,
+      1099683244154
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/005-record.json": [
+      8769,
+      1796711277986232800,
+      1796711277986232800,
+      1099683244156
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/006-observations.npz": [
+      1095830,
+      1796711278007232418,
+      1796711278007232418,
+      1099683244158
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/006-physics.json": [
+      27451,
+      1796711278005232454,
+      1796711278005232454,
+      1099683244157
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/006-record.json": [
+      8769,
+      1796711278008232399,
+      1796711278008232399,
+      1099683244159
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/007-observations.npz": [
+      1095830,
+      1796711278031231981,
+      1796711278031231981,
+      1099683244161
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/007-physics.json": [
+      27464,
+      1796711278030231999,
+      1796711278030231999,
+      1099683244160
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/007-record.json": [
+      8769,
+      1796711278032231963,
+      1796711278032231963,
+      1099683244162
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/008-observations.npz": [
+      1095830,
+      1796711278062231416,
+      1796711278062231416,
+      1099683244164
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/008-physics.json": [
+      27459,
+      1796711278059231471,
+      1796711278059231471,
+      1099683244163
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/008-record.json": [
+      8769,
+      1796711278064231380,
+      1796711278064231380,
+      1099683244165
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/009-observations.npz": [
+      1095830,
+      1796711278096230797,
+      1796711278096230797,
+      1099683244167
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/009-physics.json": [
+      26689,
+      1796711278094230834,
+      1796711278094230834,
+      1099683244166
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/009-record.json": [
+      8769,
+      1796711278099230743,
+      1796711278099230743,
+      1099683244168
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/010-observations.npz": [
+      1095830,
+      1796711278132230142,
+      1796711278132230142,
+      1099683244170
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/010-physics.json": [
+      26696,
+      1796711278129230196,
+      1796711278129230196,
+      1099683244169
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/010-record.json": [
+      8770,
+      1796711278135230087,
+      1796711278135230087,
+      1099683244171
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/011-observations.npz": [
+      1095830,
+      1796711278191229067,
+      1796711278191229067,
+      1099683244173
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/011-physics.json": [
+      26687,
+      1796711278188229122,
+      1796711278188229122,
+      1099683244172
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/011-record.json": [
+      8770,
+      1796711278193229031,
+      1796711278193229031,
+      1099683244174
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/012-observations.npz": [
+      1095830,
+      1796711278226228430,
+      1796711278226228430,
+      1099683244176
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/012-physics.json": [
+      26692,
+      1796711278224228466,
+      1796711278224228466,
+      1099683244175
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/012-record.json": [
+      8770,
+      1796711278227228412,
+      1796711278227228412,
+      1099683244177
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/013-observations.npz": [
+      1095830,
+      1796711278248228029,
+      1796711278248228029,
+      1099683244179
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/013-physics.json": [
+      26694,
+      1796711278247228048,
+      1796711278247228048,
+      1099683244178
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/013-record.json": [
+      8770,
+      1796711278249228011,
+      1796711278249228011,
+      1099683244180
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/014-observations.npz": [
+      1095830,
+      1796711278271227611,
+      1796711278271227611,
+      1099683244182
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/014-physics.json": [
+      26692,
+      1796711278269227647,
+      1796711278269227647,
+      1099683244181
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/014-record.json": [
+      8770,
+      1796711278272227593,
+      1796711278272227593,
+      1099683244183
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/015-observations.npz": [
+      1095830,
+      1796711278293227210,
+      1796711278293227210,
+      1099683244185
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/015-physics.json": [
+      26687,
+      1796711278292227228,
+      1796711278292227228,
+      1099683244184
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/015-record.json": [
+      8770,
+      1796711278295227174,
+      1796711278295227174,
+      1099683244186
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/016-observations.npz": [
+      1095830,
+      1796711278315226810,
+      1796711278315226810,
+      1099683244188
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/016-physics.json": [
+      26693,
+      1796711278314226828,
+      1796711278314226828,
+      1099683244187
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/016-record.json": [
+      8770,
+      1796711278317226773,
+      1796711278317226773,
+      1099683244189
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/017-observations.npz": [
+      1095830,
+      1796711278338226391,
+      1796711278338226391,
+      1099683244191
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/017-physics.json": [
+      26688,
+      1796711278336226427,
+      1796711278336226427,
+      1099683244190
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/017-record.json": [
+      8770,
+      1796711278339226373,
+      1796711278339226373,
+      1099683244192
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/018-observations.npz": [
+      1095830,
+      1796711278369225826,
+      1796711278369225826,
+      1099683244194
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/018-physics.json": [
+      26690,
+      1796711278366225881,
+      1796711278366225881,
+      1099683244193
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/018-record.json": [
+      8770,
+      1796711278371225790,
+      1796711278371225790,
+      1099683244195
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/019-observations.npz": [
+      1095830,
+      1796711278402225226,
+      1796711278402225226,
+      1099683244197
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/019-physics.json": [
+      26691,
+      1796711278400225262,
+      1796711278400225262,
+      1099683244196
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/019-record.json": [
+      8770,
+      1796711278404225189,
+      1796711278404225189,
+      1099683244198
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/020-observations.npz": [
+      1095830,
+      1796711278436224606,
+      1796711278436224606,
+      1099683244200
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/020-physics.json": [
+      26673,
+      1796711278433224661,
+      1796711278433224661,
+      1099683244199
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/020-record.json": [
+      8770,
+      1796711278438224570,
+      1796711278438224570,
+      1099683244201
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/021-observations.npz": [
+      1095830,
+      1796711278500223441,
+      1796711278500223441,
+      1099683244203
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/021-physics.json": [
+      26688,
+      1796711278498223477,
+      1796711278498223477,
+      1099683244202
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/021-record.json": [
+      8770,
+      1796711278502223405,
+      1796711278502223405,
+      1099683244204
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/022-observations.npz": [
+      1095830,
+      1796711278534222822,
+      1796711278534222822,
+      1099683244206
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/022-physics.json": [
+      26696,
+      1796711278532222858,
+      1796711278532222858,
+      1099683244205
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/022-record.json": [
+      8770,
+      1796711278536222786,
+      1796711278536222786,
+      1099683244207
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/023-observations.npz": [
+      1095830,
+      1796711278567222221,
+      1796711278567222221,
+      1099683244209
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/023-physics.json": [
+      26565,
+      1796711278565222258,
+      1796711278565222258,
+      1099683244208
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/023-record.json": [
+      8770,
+      1796711278569222185,
+      1796711278569222185,
+      1099683244210
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/024-observations.npz": [
+      1095830,
+      1796711278725219344,
+      1796711278725219344,
+      1099683244212
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/024-physics.json": [
+      26583,
+      1796711278721219417,
+      1796711278721219417,
+      1099683244211
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/024-record.json": [
+      8770,
+      1796711278730219253,
+      1796711278730219253,
+      1099683244213
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/025-observations.npz": [
+      1095830,
+      1796711278761218689,
+      1796711278761218689,
+      1099683244215
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/025-physics.json": [
+      26585,
+      1796711278759218725,
+      1796711278759218725,
+      1099683244214
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/025-record.json": [
+      8770,
+      1796711278763218652,
+      1796711278763218652,
+      1099683244216
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/026-observations.npz": [
+      1095830,
+      1796711278794218088,
+      1796711278794218088,
+      1099683244218
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/026-physics.json": [
+      26583,
+      1796711278792218124,
+      1796711278792218124,
+      1099683244217
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/026-record.json": [
+      8770,
+      1796711278796218051,
+      1796711278796218051,
+      1099683244219
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/027-observations.npz": [
+      1095830,
+      1796711278826217505,
+      1796711278826217505,
+      1099683244221
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/027-physics.json": [
+      26589,
+      1796711278824217542,
+      1796711278824217542,
+      1099683244220
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/027-record.json": [
+      8770,
+      1796711278828217469,
+      1796711278828217469,
+      1099683244222
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/028-observations.npz": [
+      1095830,
+      1796711278850217068,
+      1796711278850217068,
+      1099683244224
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/028-physics.json": [
+      26593,
+      1796711278848217105,
+      1796711278848217105,
+      1099683244223
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/028-record.json": [
+      8770,
+      1796711278851217050,
+      1796711278851217050,
+      1099683244225
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/029-observations.npz": [
+      1095830,
+      1796711278874216631,
+      1796711278874216631,
+      1099683244227
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/029-physics.json": [
+      26592,
+      1796711278873216649,
+      1796711278873216649,
+      1099683244226
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/029-record.json": [
+      8770,
+      1796711278875216613,
+      1796711278875216613,
+      1099683244228
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/030-observations.npz": [
+      1095830,
+      1796711278896216231,
+      1796711278896216231,
+      1099683244230
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/030-physics.json": [
+      26581,
+      1796711278895216249,
+      1796711278895216249,
+      1099683244229
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/030-record.json": [
+      8770,
+      1796711278898216194,
+      1796711278898216194,
+      1099683244231
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/031-observations.npz": [
+      1095830,
+      1796711278935215520,
+      1796711278935215520,
+      1099683244233
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/031-physics.json": [
+      26583,
+      1796711278934215539,
+      1796711278934215539,
+      1099683244232
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/031-record.json": [
+      8770,
+      1796711278937215484,
+      1796711278937215484,
+      1099683244234
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/032-observations.npz": [
+      1095830,
+      1796711278959215083,
+      1796711278959215083,
+      1099683244236
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/032-physics.json": [
+      26588,
+      1796711278957215120,
+      1796711278957215120,
+      1099683244235
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/032-record.json": [
+      8770,
+      1796711278960215065,
+      1796711278960215065,
+      1099683244237
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/033-observations.npz": [
+      1095830,
+      1796711278981214683,
+      1796711278981214683,
+      1099683244239
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/033-physics.json": [
+      26585,
+      1796711278980214701,
+      1796711278980214701,
+      1099683244238
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/033-record.json": [
+      8770,
+      1796711278983214646,
+      1796711278983214646,
+      1099683244240
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/034-observations.npz": [
+      1095830,
+      1796711279004214264,
+      1796711279004214264,
+      1099683244242
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/034-physics.json": [
+      26582,
+      1796711279002214300,
+      1796711279002214300,
+      1099683244241
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/034-record.json": [
+      8770,
+      1796711279005214246,
+      1796711279005214246,
+      1099683244243
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/035-observations.npz": [
+      1095830,
+      1796711279027213845,
+      1796711279027213845,
+      1099683244245
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/035-physics.json": [
+      26592,
+      1796711279025213882,
+      1796711279025213882,
+      1099683244244
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/035-record.json": [
+      8770,
+      1796711279028213827,
+      1796711279028213827,
+      1099683244246
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/036-observations.npz": [
+      1095830,
+      1796711279050213427,
+      1796711279050213427,
+      1099683244248
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/036-physics.json": [
+      26590,
+      1796711279048213463,
+      1796711279048213463,
+      1099683244247
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/036-record.json": [
+      8770,
+      1796711279051213408,
+      1796711279051213408,
+      1099683244249
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/037-observations.npz": [
+      1095830,
+      1796711279074212990,
+      1796711279074212990,
+      1099683244251
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/037-physics.json": [
+      26586,
+      1796711279073213008,
+      1796711279073213008,
+      1099683244250
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/037-record.json": [
+      8770,
+      1796711279076212953,
+      1796711279076212953,
+      1099683244252
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/038-observations.npz": [
+      1095830,
+      1796711279100212516,
+      1796711279100212516,
+      1099683244254
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/038-physics.json": [
+      26573,
+      1796711279098212553,
+      1796711279098212553,
+      1099683244253
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/038-record.json": [
+      8770,
+      1796711279102212480,
+      1796711279102212480,
+      1099683244255
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/039-observations.npz": [
+      1095830,
+      1796711279122212115,
+      1796711279122212115,
+      1099683244257
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/039-physics.json": [
+      26583,
+      1796711279121212134,
+      1796711279121212134,
+      1099683244256
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/039-record.json": [
+      8770,
+      1796711279124212079,
+      1796711279124212079,
+      1099683244258
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/040-observations.npz": [
+      1095830,
+      1796711279145211697,
+      1796711279145211697,
+      1099683244260
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/040-physics.json": [
+      26588,
+      1796711279144211715,
+      1796711279144211715,
+      1099683244259
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/040-record.json": [
+      8770,
+      1796711279146211679,
+      1796711279146211679,
+      1099683244261
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/041-observations.npz": [
+      1095830,
+      1796711279193210823,
+      1796711279193210823,
+      1099683244263
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/041-physics.json": [
+      26594,
+      1796711279192210841,
+      1796711279192210841,
+      1099683244262
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/041-record.json": [
+      8770,
+      1796711279195210786,
+      1796711279195210786,
+      1099683244264
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/042-observations.npz": [
+      1095830,
+      1796711279223210276,
+      1796711279223210276,
+      1099683244266
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/042-physics.json": [
+      26594,
+      1796711279221210313,
+      1796711279221210313,
+      1099683244265
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/042-record.json": [
+      8770,
+      1796711279224210258,
+      1796711279224210258,
+      1099683244267
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/043-observations.npz": [
+      1095830,
+      1796711279270209421,
+      1796711279270209421,
+      1099683244269
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/043-physics.json": [
+      26585,
+      1796711279268209457,
+      1796711279268209457,
+      1099683244268
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/043-record.json": [
+      8770,
+      1796711279271209403,
+      1796711279271209403,
+      1099683244270
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/044-observations.npz": [
+      1095830,
+      1796711279295208966,
+      1796711279295208966,
+      1099683244272
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/044-physics.json": [
+      26582,
+      1796711279293209002,
+      1796711279293209002,
+      1099683244271
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/044-record.json": [
+      8770,
+      1796711279296208947,
+      1796711279296208947,
+      1099683244273
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/045-observations.npz": [
+      1095830,
+      1796711279318208547,
+      1796711279318208547,
+      1099683244275
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/045-physics.json": [
+      26592,
+      1796711279317208565,
+      1796711279317208565,
+      1099683244274
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/045-record.json": [
+      8770,
+      1796711279320208510,
+      1796711279320208510,
+      1099683244276
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/046-observations.npz": [
+      1095830,
+      1796711279364207709,
+      1796711279364207709,
+      1099683244278
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/046-physics.json": [
+      26590,
+      1796711279362207746,
+      1796711279362207746,
+      1099683244277
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/046-record.json": [
+      8770,
+      1796711279365207691,
+      1796711279365207691,
+      1099683244279
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/047-observations.npz": [
+      1095830,
+      1796711279386207309,
+      1796711279386207309,
+      1099683244281
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/047-physics.json": [
+      26587,
+      1796711279385207327,
+      1796711279385207327,
+      1099683244280
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/047-record.json": [
+      8770,
+      1796711279388207272,
+      1796711279388207272,
+      1099683244282
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/048-observations.npz": [
+      1095830,
+      1796711279408206908,
+      1796711279408206908,
+      1099683244284
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/048-physics.json": [
+      26583,
+      1796711279407206926,
+      1796711279407206926,
+      1099683244283
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/048-record.json": [
+      8770,
+      1796711279410206872,
+      1796711279410206872,
+      1099683244285
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/049-observations.npz": [
+      1095830,
+      1796711279443206271,
+      1796711279443206271,
+      1099683244287
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/049-physics.json": [
+      26584,
+      1796711279442206289,
+      1796711279442206289,
+      1099683244286
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/049-record.json": [
+      8770,
+      1796711279445206234,
+      1796711279445206234,
+      1099683244288
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/050-observations.npz": [
+      1095830,
+      1796711279467205834,
+      1796711279467205834,
+      1099683244290
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/050-physics.json": [
+      26590,
+      1796711279466205852,
+      1796711279466205852,
+      1099683244289
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/050-record.json": [
+      8770,
+      1796711279469205797,
+      1796711279469205797,
+      1099683244291
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/051-observations.npz": [
+      1095830,
+      1796711279534204614,
+      1796711279534204614,
+      1099683244293
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/051-physics.json": [
+      26587,
+      1796711279533204632,
+      1796711279533204632,
+      1099683244292
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/051-record.json": [
+      8770,
+      1796711279536204577,
+      1796711279536204577,
+      1099683244294
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/052-observations.npz": [
+      1095830,
+      1796711279565204049,
+      1796711279565204049,
+      1099683244296
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/052-physics.json": [
+      26592,
+      1796711279562204104,
+      1796711279562204104,
+      1099683244295
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/052-record.json": [
+      8770,
+      1796711279567204013,
+      1796711279567204013,
+      1099683244297
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/053-observations.npz": [
+      1095830,
+      1796711279605203321,
+      1796711279605203321,
+      1099683244299
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/053-physics.json": [
+      26585,
+      1796711279603203357,
+      1796711279603203357,
+      1099683244298
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/053-record.json": [
+      8770,
+      1796711279606203303,
+      1796711279606203303,
+      1099683244300
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/054-observations.npz": [
+      1095830,
+      1796711279635202775,
+      1796711279635202775,
+      1099683244302
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/054-physics.json": [
+      26587,
+      1796711279634202793,
+      1796711279634202793,
+      1099683244301
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/054-record.json": [
+      8770,
+      1796711279636202756,
+      1796711279636202756,
+      1099683244303
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/055-observations.npz": [
+      1095830,
+      1796711279658202356,
+      1796711279658202356,
+      1099683244305
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/055-physics.json": [
+      26587,
+      1796711279656202392,
+      1796711279656202392,
+      1099683244304
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/055-record.json": [
+      8770,
+      1796711279659202338,
+      1796711279659202338,
+      1099683244306
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/056-observations.npz": [
+      1095830,
+      1796711279814199515,
+      1796711279814199515,
+      1099683244308
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/056-physics.json": [
+      26600,
+      1796711279805199679,
+      1796711279805199679,
+      1099683244307
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/056-record.json": [
+      8770,
+      1796711279815199497,
+      1796711279815199497,
+      1099683244309
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/057-observations.npz": [
+      1095830,
+      1796711279838199078,
+      1796711279838199078,
+      1099683244311
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/057-physics.json": [
+      26598,
+      1796711279837199097,
+      1796711279837199097,
+      1099683244310
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/057-record.json": [
+      8770,
+      1796711279839199060,
+      1796711279839199060,
+      1099683244312
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/058-observations.npz": [
+      1095830,
+      1796711279869198514,
+      1796711279869198514,
+      1099683244314
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/058-physics.json": [
+      26582,
+      1796711279867198550,
+      1796711279867198550,
+      1099683244313
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/058-record.json": [
+      8770,
+      1796711279872198459,
+      1796711279872198459,
+      1099683244315
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/059-observations.npz": [
+      1095830,
+      1796711279934197330,
+      1796711279934197330,
+      1099683244317
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/059-physics.json": [
+      26583,
+      1796711279931197385,
+      1796711279931197385,
+      1099683244316
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/frames/059-record.json": [
+      8770,
+      1796711279936197294,
+      1796711279936197294,
+      1099683244318
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/gpu.json": [
+      132,
+      1796711271831344872,
+      1796711271831344872,
+      1099683244132
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/initial-gate.json": [
+      127,
+      1796711277830235641,
+      1796711277830235641,
+      1099683244135
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/progress.jsonl": [
+      50509,
+      1796711279937197276,
+      1796711279937197276,
+      1099683244140
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/request-inputs.json": [
+      3802,
+      1796711279938197258,
+      1796711279938197258,
+      1099683244319
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/request-observations.jsonl": [
+      3002,
+      1796711279484205524,
+      1796711279484205524,
+      1099683244141
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/result.json": [
+      18773,
+      1796711279992196274,
+      1796711279992196274,
+      1099683244320
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/transport-events.jsonl": [
+      415221,
+      1796711279904197877,
+      1796711279904197877,
+      1099683244133
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/cuda_original/worker.log": [
+      4760,
+      1796711275710274242,
+      1796711275710274242,
+      1099683244126
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/execution-summary.json": [
+      61547,
+      1796711390576830600,
+      1796711390576830600,
+      1099683886955
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/212186/identity.json": [
+      820,
+      1796711265359462715,
+      1796711265359462715,
+      1099683244124
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/launch-v1/intent.json": [
+      5935,
+      1796711264415047062,
+      1796711264415047062,
+      1099683865657
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/launch-v1/lock": [
+      0,
+      1796711263937055460,
+      1796711263937055460,
+      1099683865495
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/launch-v1/offqueue.json": [
+      235,
+      1796711324580990042,
+      1796711324580990042,
+      1099683877632
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/launch-v1/receipt.json": [
+      229,
+      1796711264443046570,
+      1796711264443046570,
+      1099683865667
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/launch-v1/submission-response.json": [
+      91,
+      1796711264436046693,
+      1796711264436046693,
+      1099683865665
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/dynamic-readback-59-v1/launch-v1/supervision.jsonl": [
+      158,
+      1796711324485991711,
+      1796711324485991711,
+      1099683865670
+    ]
+  },
+  "same_gpu_as_original_failure": false,
+  "same_gpu_between_arms": true,
+  "sampled_initial_physics_matches_original_reference": true,
+  "sampled_initial_two_RGB_images_pixel_exact_to_original_PNG": true,
+  "scheduler_accounting_raw": "212186|COMPLETED|0:0|node5|00:00:33|billing=117,cpu=8,gres/gpu=1,mem=64G,node=1\n212186.batch|COMPLETED|0:0|node5|00:00:33|cpu=8,gres/gpu=1,mem=64G,node=1\n212186.extern|COMPLETED|0:0|node5|00:00:33|billing=117,cpu=8,gres/gpu=1,mem=64G,node=1\n",
+  "schema": 1,
+  "scope": "Independent runtime compatibility audit of dynamic59 only; not reliability/native repair/formal completion",
+  "status": "passed",
+  "three_scheduler_locks_and_launcher_lock_free": true,
+  "time_utc": "2026-12-08T06:31:32.933430+00:00",
+  "totals": {
+    "arrays": 3120,
+    "frames": 120,
+    "npz_file_bytes": 131499600,
+    "numeric_payload_bytes": 130361280,
+    "paired_frames": 60,
+    "sensor_arrays": 1200
+  }
+}

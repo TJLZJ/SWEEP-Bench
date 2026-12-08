@@ -1,0 +1,18 @@
+{
+  "diagnostic_only": true,
+  "job": "212186",
+  "manifest_sha256": "eb24bb768f558f96904962e402c2cb0b04df1d53f56ddf2abfe0879f8166e59a",
+  "node": "node5",
+  "raw_reliability_or_policy_test": false,
+  "review_sha256": "22cb8c05825d5d6a7c260552d42f0c3a6c6d7832a544458b98df6afe2d32963a",
+  "worker_environment": {
+    "MKL_NUM_THREADS": "4",
+    "MS_ASSET_DIR": "/shared/public/jianzhongchen/SWEEP-Bench/assets/maniskill",
+    "OMP_NUM_THREADS": "4",
+    "PYTHONHASHSEED": "0",
+    "PYTHONPATH": "/shared/home/jianzhongchen/Projects/SWEEP-Bench:/shared/home/jianzhongchen/Projects/SWEEP-Bench/scripts/pi05",
+    "TMPDIR": "/shared/home/jianzhongchen/Projects/SWEEP-Bench/.tmp",
+    "TORCH_HOME": "/shared/home/jianzhongchen/.cache/torch",
+    "XDG_CACHE_HOME": "/shared/public/jianzhongchen/SWEEP-Bench/assets/cache"
+  }
+}

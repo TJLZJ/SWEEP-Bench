@@ -1,0 +1,497 @@
+{
+  "actions": 0,
+  "cameras": {
+    "hand_camera": {
+      "Color": {
+        "metadata": {
+          "device": "cuda:0",
+          "dtype": "torch.uint8",
+          "layout": "torch.strided",
+          "shape": [
+            1,
+            128,
+            128,
+            4
+          ],
+          "stride": [
+            65536,
+            512,
+            4,
+            1
+          ]
+        },
+        "modalities": [
+          "rgb"
+        ],
+        "sha256": "08c4ac67e770aac3d669c431bbcfa0cc109985fad027b2e5b5d21c54ed4a2bbe"
+      },
+      "PositionSegmentation": {
+        "metadata": {
+          "device": "cuda:0",
+          "dtype": "torch.int16",
+          "layout": "torch.strided",
+          "shape": [
+            1,
+            128,
+            128,
+            4
+          ],
+          "stride": [
+            65536,
+            512,
+            4,
+            1
+          ]
+        },
+        "modalities": [
+          "depth",
+          "position",
+          "segmentation"
+        ],
+        "sha256": "429fcd74002b6469434cecb86afaaf4bff29b46a42aed5786bc00b70f7d69ad5"
+      }
+    },
+    "head_camera": {
+      "Color": {
+        "metadata": {
+          "device": "cuda:0",
+          "dtype": "torch.float32",
+          "layout": "torch.strided",
+          "shape": [
+            1,
+            224,
+            224,
+            4
+          ],
+          "stride": [
+            200704,
+            896,
+            4,
+            1
+          ]
+        },
+        "modalities": [
+          "rgb"
+        ],
+        "sha256": "0944938989370ccee7c3fdd5383f62d5c5091c3df3e004db6692e9e2a6a57792"
+      },
+      "Position": {
+        "metadata": {
+          "device": "cuda:0",
+          "dtype": "torch.float32",
+          "layout": "torch.strided",
+          "shape": [
+            1,
+            224,
+            224,
+            4
+          ],
+          "stride": [
+            200704,
+            896,
+            4,
+            1
+          ]
+        },
+        "modalities": [
+          "depth",
+          "position"
+        ],
+        "sha256": "db8a010784e452f1e11e766e78e34a9957af39e79d6116a886f54383c6a5d898"
+      }
+    },
+    "side_camera_minus_y": {
+      "Color": {
+        "metadata": {
+          "device": "cuda:0",
+          "dtype": "torch.float32",
+          "layout": "torch.strided",
+          "shape": [
+            1,
+            224,
+            224,
+            4
+          ],
+          "stride": [
+            200704,
+            896,
+            4,
+            1
+          ]
+        },
+        "modalities": [
+          "rgb"
+        ],
+        "sha256": "d9538491021c55f741e0a3854ba8fd116d6d95383e5ab45226ae2c4b945be152"
+      },
+      "Position": {
+        "metadata": {
+          "device": "cuda:0",
+          "dtype": "torch.float32",
+          "layout": "torch.strided",
+          "shape": [
+            1,
+            224,
+            224,
+            4
+          ],
+          "stride": [
+            200704,
+            896,
+            4,
+            1
+          ]
+        },
+        "modalities": [
+          "depth",
+          "position"
+        ],
+        "sha256": "574873730f8276d0400b635828e472b18427138deb3535055836136555af5a27"
+      }
+    },
+    "side_camera_plus_y": {
+      "Color": {
+        "metadata": {
+          "device": "cuda:0",
+          "dtype": "torch.float32",
+          "layout": "torch.strided",
+          "shape": [
+            1,
+            224,
+            224,
+            4
+          ],
+          "stride": [
+            200704,
+            896,
+            4,
+            1
+          ]
+        },
+        "modalities": [
+          "rgb"
+        ],
+        "sha256": "ce88370d919b6d9c05bfa43590a347a8ba21b4a4825376b0e20b354d850fb7ee"
+      },
+      "Position": {
+        "metadata": {
+          "device": "cuda:0",
+          "dtype": "torch.float32",
+          "layout": "torch.strided",
+          "shape": [
+            1,
+            224,
+            224,
+            4
+          ],
+          "stride": [
+            200704,
+            896,
+            4,
+            1
+          ]
+        },
+        "modalities": [
+          "depth",
+          "position"
+        ],
+        "sha256": "ddeec6986d90e09c0a1a1bb0d301c4d0ad8f441b42ff2e68dadacea2cc6c5718"
+      }
+    },
+    "wrist_camera": {
+      "Color": {
+        "metadata": {
+          "device": "cuda:0",
+          "dtype": "torch.float32",
+          "layout": "torch.strided",
+          "shape": [
+            1,
+            224,
+            224,
+            4
+          ],
+          "stride": [
+            200704,
+            896,
+            4,
+            1
+          ]
+        },
+        "modalities": [
+          "rgb"
+        ],
+        "sha256": "229fabd5847830fc9541e0493b3a75118302c0bbf60a585464e0ea459d0dbaaf"
+      },
+      "Position": {
+        "metadata": {
+          "device": "cuda:0",
+          "dtype": "torch.float32",
+          "layout": "torch.strided",
+          "shape": [
+            1,
+            224,
+            224,
+            4
+          ],
+          "stride": [
+            200704,
+            896,
+            4,
+            1
+          ]
+        },
+        "modalities": [
+          "depth",
+          "position"
+        ],
+        "sha256": "766afdd0da992bb2a20828e3a03268f9d3c43a28805b0a69c79859c6a7ba7626"
+      }
+    }
+  },
+  "events_verified": 40,
+  "formal_result": false,
+  "gpu": {
+    "cuda_device": "cuda:0",
+    "pci": "0000:98:00.0",
+    "uuid": "ff7d13ac-eefe-afd4-15c8-6c5f23c4feb9"
+  },
+  "initial_state_sha256": "f052c7d987e9435f8863d7a982cc848ad5ed1773847439b62570650011833e21",
+  "job_id": "212155",
+  "launcher_review_sha256": "dc79e9028b16300743fb01fb6fb246ff48b5b5d0c515e6759980f3edf6dbff93",
+  "limitations": [
+    "Only seed30028 reset-frame readback compatibility observed; no dynamic actions, model residency, failure reproduction or reliability claim.",
+    "Raw arrays and live physics snapshots were not persisted; independent audit checks SHA-bound runtime comparator records, full original/candidate metadata and digests, event order and successful code-bound assertions, not a fresh pixel/physics replay.",
+    "Close/reap inferred from bound runner finally env.close plus supervisor cleanup/wait and COMPLETED job/batch/extern; no direct compute-node /proc inspection.",
+    "Duplicate readbacks and synchronous CPU copies alter synchronization and wall time; shared Vulkan waits remain.",
+    "Formal state remains210 persisted routes and separate230 partial sidecar; four missing formal cells and original retry budgets unchanged."
+  ],
+  "manifest_sha256": "81b30f143211a1ba602c2259b6c91a2bdfd300310c3631a4c1d6f88fc83bfe55",
+  "owned_active_queue_raw": "",
+  "physics_unchanged_runtime_assertion": true,
+  "policy_loaded": false,
+  "raw_texture_comparisons": 10,
+  "reviewer_script_sha256": "2593318e93c12891c8aea8567feb3ef3fdb893949b121cc11f4417ab2cfab685",
+  "root_cause_fixed": false,
+  "runner_review_sha256": "abe5411e0919d24bf8de0e538a7b9ee3f4482d3d1ba6b2c6bf435671f5597cb7",
+  "runtime_files_sha256": {
+    "/shared/home/jianzhongchen/Projects/SWEEP-Bench/.tmp/cpu-readback-compat-v1/launch_once.py": "3baadde8f754455701831986691f433167510bb81929533cca9cc7e0078b46ac",
+    "/shared/home/jianzhongchen/Projects/SWEEP-Bench/.tmp/cpu-readback-compat-v1/launcher-review.json": "dc79e9028b16300743fb01fb6fb246ff48b5b5d0c515e6759980f3edf6dbff93",
+    "/shared/home/jianzhongchen/Projects/SWEEP-Bench/.tmp/cpu-readback-compat-v1/manifest.json": "81b30f143211a1ba602c2259b6c91a2bdfd300310c3631a4c1d6f88fc83bfe55",
+    "/shared/home/jianzhongchen/Projects/SWEEP-Bench/.tmp/cpu-readback-compat-v1/readback.py": "6549f03dcf76ca2dc49402a37c2776a8af9d5cd44e7b984db9b1c9ba35a33ca7",
+    "/shared/home/jianzhongchen/Projects/SWEEP-Bench/.tmp/cpu-readback-compat-v1/review.json": "abe5411e0919d24bf8de0e538a7b9ee3f4482d3d1ba6b2c6bf435671f5597cb7",
+    "/shared/home/jianzhongchen/Projects/SWEEP-Bench/.tmp/cpu-readback-compat-v1/runner.py": "ddc18bff4305f06d088cca19dac746224893b41092b571f3517cc755c7303834",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/cpu-readback-compat-v1/212155/compatibility.json": "6933f49cfc87ac4740233054487625e68c8773d239720bb354dd0b552a10f28c",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/cpu-readback-compat-v1/212155/execution-summary.json": "5583a2fa01a9b62bfdf5e5563139bbea24b31017c56d366ef8d36d31ce5aa4d0",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/cpu-readback-compat-v1/212155/identity.json": "cab38ac30ae89751467cb09d5492676b91334d488e2175475270d5ee6c2f20d7",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/cpu-readback-compat-v1/212155/worker/3427521.ready.json": "cd7b93bc7b5ed99573a29bb919b553602304a1317dfc9461d4fcca8923281181",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/cpu-readback-compat-v1/212155/worker/3427521.stack.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/cpu-readback-compat-v1/212155/worker/camera-hand_camera.json": "9461f6533ca129ff0654a556c6957b7c4c4a155af4870b02028a2bccbccd3ab6",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/cpu-readback-compat-v1/212155/worker/camera-head_camera.json": "58598b4559ff8728c6e28ab7ebd91ef0d913148dded36bee4c939340cfe71198",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/cpu-readback-compat-v1/212155/worker/camera-side_camera_minus_y.json": "27360f54c1ea826fc15f36b8cbfee8bcbb6fbba2f5fe689cb3ca66434e3cdee7",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/cpu-readback-compat-v1/212155/worker/camera-side_camera_plus_y.json": "f8e4b57c7c00f8f216d5b432c855abebc5da9b57a0f974524f5ff3945370ef91",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/cpu-readback-compat-v1/212155/worker/camera-wrist_camera.json": "901d380cbfe614de86cf32bb5e1a0c8c20f89e4f69212fee6588c855d3f12bf3",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/cpu-readback-compat-v1/212155/worker/events.jsonl": "1f8590576e0f656cf4e6be09f5cccc5d05810498158bbcdb1c24ba5e2d498c07",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/cpu-readback-compat-v1/212155/worker/exit.json": "760c4b0093f6240cfff61f0fe96305c24279bb8c7bd9bdef604878fad0d0c025",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/cpu-readback-compat-v1/212155/worker/gpu.json": "60a643177e68d91c232d4cac875945b7b64db47a2e416a142c55668702ae7887",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/cpu-readback-compat-v1/212155/worker/initial-gate.json": "482933db2144248b225d76ddd5d26a96f5e522c9f90f7b04776d063d79ee9d81",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/cpu-readback-compat-v1/212155/worker/progress.jsonl": "08db8e44200b510c4c858c5d321b8f1112e7fdb5b4343d3cf841be29ce6c6f57",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/cpu-readback-compat-v1/212155/worker/result.json": "fd1f19755bf1f5d4db1595dfab6e34412d0d5795cb4f43709700016efbd41847",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/cpu-readback-compat-v1/212155/worker/worker.log": "adb5b39a21b8df14b9c9d1ef074102cb73f06478029277a739eb03072093b010",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/cpu-readback-compat-v1/launch-v1/intent.json": "938e2fa7d17094eae69d847e2d2204c61aabc2d745d3d7bbe7ac9d755a5231a4",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/cpu-readback-compat-v1/launch-v1/lock": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/cpu-readback-compat-v1/launch-v1/offqueue.json": "e7b0e6a177d99cf1715e522a0e8d14daf601e3f801e12826c59ac176ff16edc4",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/cpu-readback-compat-v1/launch-v1/receipt.json": "604c9906d26f0de563170f5885ba181d1761323cb74a01e5a105bf071dac213c",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/cpu-readback-compat-v1/launch-v1/submission-response.json": "8c8ac75b709f037e10ccd4083ebf0a1e8ae56d1d6d2d7ba764e90ac86a026081",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/cpu-readback-compat-v1/launch-v1/supervision.jsonl": "67a3363b4c7bec28734fa238789e9a5f5df52df770524ea85159a4e3c36d0dcf",
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/state.json": "be7f5f35ff11722352f62312fed6debb474b884d82c6a8b2444f412cb69e3a58"
+  },
+  "runtime_files_stat": {
+    "/shared/home/jianzhongchen/Projects/SWEEP-Bench/.tmp/cpu-readback-compat-v1/launch_once.py": [
+      9767,
+      1796708623528493293,
+      1796708623528493293,
+      1099683230829
+    ],
+    "/shared/home/jianzhongchen/Projects/SWEEP-Bench/.tmp/cpu-readback-compat-v1/launcher-review.json": [
+      2170,
+      1796708702628102824,
+      1796708702628102824,
+      1099683233678
+    ],
+    "/shared/home/jianzhongchen/Projects/SWEEP-Bench/.tmp/cpu-readback-compat-v1/manifest.json": [
+      178214,
+      1796708334959565963,
+      1796708334959565963,
+      1099683219528
+    ],
+    "/shared/home/jianzhongchen/Projects/SWEEP-Bench/.tmp/cpu-readback-compat-v1/readback.py": [
+      7145,
+      1796707706000000000,
+      1796707925222768609,
+      1099683205076
+    ],
+    "/shared/home/jianzhongchen/Projects/SWEEP-Bench/.tmp/cpu-readback-compat-v1/review.json": [
+      3867,
+      1796708419160085827,
+      1796708419160085827,
+      1099683221796
+    ],
+    "/shared/home/jianzhongchen/Projects/SWEEP-Bench/.tmp/cpu-readback-compat-v1/runner.py": [
+      13107,
+      1796708332956601173,
+      1796708332956601173,
+      1099683205077
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/cpu-readback-compat-v1/212155/compatibility.json": [
+      160,
+      1796708877795163322,
+      1796708877795163322,
+      1099683224441
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/cpu-readback-compat-v1/212155/execution-summary.json": [
+      9097,
+      1796708945327837107,
+      1796708945327837107,
+      1099683242838
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/cpu-readback-compat-v1/212155/identity.json": [
+      888,
+      1796708866718393198,
+      1796708866718393198,
+      1099683224422
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/cpu-readback-compat-v1/212155/worker/3427521.ready.json": [
+      69,
+      1796708866987387615,
+      1796708866987387615,
+      1099683224426
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/cpu-readback-compat-v1/212155/worker/3427521.stack.log": [
+      0,
+      1796708866985387657,
+      1796708866985387657,
+      1099683224425
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/cpu-readback-compat-v1/212155/worker/camera-hand_camera.json": [
+      7068,
+      1796708875820204308,
+      1796708875820204308,
+      1099683224438
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/cpu-readback-compat-v1/212155/worker/camera-head_camera.json": [
+      7769,
+      1796708875706206674,
+      1796708875706206674,
+      1099683224434
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/cpu-readback-compat-v1/212155/worker/camera-side_camera_minus_y.json": [
+      7769,
+      1796708875768205387,
+      1796708875768205387,
+      1099683224436
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/cpu-readback-compat-v1/212155/worker/camera-side_camera_plus_y.json": [
+      7769,
+      1796708875736206052,
+      1796708875736206052,
+      1099683224435
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/cpu-readback-compat-v1/212155/worker/camera-wrist_camera.json": [
+      7769,
+      1796708875798204765,
+      1796708875798204765,
+      1099683224437
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/cpu-readback-compat-v1/212155/worker/events.jsonl": [
+      5638,
+      1796708875816204391,
+      1796708875816204391,
+      1099683224432
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/cpu-readback-compat-v1/212155/worker/exit.json": [
+      48,
+      1796708877783163571,
+      1796708877783163571,
+      1099683224440
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/cpu-readback-compat-v1/212155/worker/gpu.json": [
+      104,
+      1796708870714310271,
+      1796708870714310271,
+      1099683224429
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/cpu-readback-compat-v1/212155/worker/initial-gate.json": [
+      135,
+      1796708875671207400,
+      1796708875671207400,
+      1099683224431
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/cpu-readback-compat-v1/212155/worker/progress.jsonl": [
+      281,
+      1796708875830204101,
+      1796708875830204101,
+      1099683224433
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/cpu-readback-compat-v1/212155/worker/result.json": [
+      488,
+      1796708875833204039,
+      1796708875833204039,
+      1099683224439
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/cpu-readback-compat-v1/212155/worker/worker.log": [
+      4699,
+      1796708873377255007,
+      1796708873377255007,
+      1099683224424
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/cpu-readback-compat-v1/launch-v1/intent.json": [
+      5877,
+      1796708865280243609,
+      1796708865280243609,
+      1099683239007
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/cpu-readback-compat-v1/launch-v1/lock": [
+      0,
+      1796708864827251572,
+      1796708864827251572,
+      1099683238994
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/cpu-readback-compat-v1/launch-v1/offqueue.json": [
+      235,
+      1796708895441713409,
+      1796708895441713409,
+      1099683240798
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/cpu-readback-compat-v1/launch-v1/receipt.json": [
+      229,
+      1796708865314243011,
+      1796708865314243011,
+      1099683239010
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/cpu-readback-compat-v1/launch-v1/submission-response.json": [
+      91,
+      1796708865302243222,
+      1796708865302243222,
+      1099683239008
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/cpu-readback-compat-v1/launch-v1/supervision.jsonl": [
+      99,
+      1796708895347715061,
+      1796708895347715061,
+      1099683239011
+    ],
+    "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/state.json": [
+      3621488,
+      1796702779750434630,
+      1796702779775434188,
+      1099682949891
+    ]
+  },
+  "scheduler_accounting_raw": "212155|COMPLETED|0:0|node5|00:00:12|billing=117,cpu=8,gres/gpu=1,mem=64G,node=1\n212155.batch|COMPLETED|0:0|node5|00:00:12|cpu=8,gres/gpu=1,mem=64G,node=1\n212155.extern|COMPLETED|0:0|node5|00:00:12|billing=117,cpu=8,gres/gpu=1,mem=64G,node=1\n",
+  "schema": 1,
+  "scope": "Independent runtime evidence audit of one reset frame only; not native repair or formal completion",
+  "status": "passed",
+  "three_scheduler_locks_and_launcher_lock_free": true,
+  "time_utc": "2026-12-08T05:49:45.264320+00:00",
+  "transformed_modality_comparisons": 16
+}

@@ -1,0 +1,553 @@
+{
+  "action_results_exact": true,
+  "actual_capture_and_texture_order_exact": true,
+  "all_60_physics_and_full_rgbd_exact": true,
+  "codes": {
+    "cpu_owned_to_cuda": 0,
+    "cuda_original": 0
+  },
+  "diagnostic_only": true,
+  "formal_result": false,
+  "frame_comparisons": [
+    {
+      "all_array_bits_equal": true,
+      "camera_key_order_equal": true,
+      "passed": true,
+      "sensor_metadata_and_hashes_equal": true,
+      "step": 0,
+      "typed_physics_equal": true
+    },
+    {
+      "all_array_bits_equal": true,
+      "camera_key_order_equal": true,
+      "passed": true,
+      "sensor_metadata_and_hashes_equal": true,
+      "step": 1,
+      "typed_physics_equal": true
+    },
+    {
+      "all_array_bits_equal": true,
+      "camera_key_order_equal": true,
+      "passed": true,
+      "sensor_metadata_and_hashes_equal": true,
+      "step": 2,
+      "typed_physics_equal": true
+    },
+    {
+      "all_array_bits_equal": true,
+      "camera_key_order_equal": true,
+      "passed": true,
+      "sensor_metadata_and_hashes_equal": true,
+      "step": 3,
+      "typed_physics_equal": true
+    },
+    {
+      "all_array_bits_equal": true,
+      "camera_key_order_equal": true,
+      "passed": true,
+      "sensor_metadata_and_hashes_equal": true,
+      "step": 4,
+      "typed_physics_equal": true
+    },
+    {
+      "all_array_bits_equal": true,
+      "camera_key_order_equal": true,
+      "passed": true,
+      "sensor_metadata_and_hashes_equal": true,
+      "step": 5,
+      "typed_physics_equal": true
+    },
+    {
+      "all_array_bits_equal": true,
+      "camera_key_order_equal": true,
+      "passed": true,
+      "sensor_metadata_and_hashes_equal": true,
+      "step": 6,
+      "typed_physics_equal": true
+    },
+    {
+      "all_array_bits_equal": true,
+      "camera_key_order_equal": true,
+      "passed": true,
+      "sensor_metadata_and_hashes_equal": true,
+      "step": 7,
+      "typed_physics_equal": true
+    },
+    {
+      "all_array_bits_equal": true,
+      "camera_key_order_equal": true,
+      "passed": true,
+      "sensor_metadata_and_hashes_equal": true,
+      "step": 8,
+      "typed_physics_equal": true
+    },
+    {
+      "all_array_bits_equal": true,
+      "camera_key_order_equal": true,
+      "passed": true,
+      "sensor_metadata_and_hashes_equal": true,
+      "step": 9,
+      "typed_physics_equal": true
+    },
+    {
+      "all_array_bits_equal": true,
+      "camera_key_order_equal": true,
+      "passed": true,
+      "sensor_metadata_and_hashes_equal": true,
+      "step": 10,
+      "typed_physics_equal": true
+    },
+    {
+      "all_array_bits_equal": true,
+      "camera_key_order_equal": true,
+      "passed": true,
+      "sensor_metadata_and_hashes_equal": true,
+      "step": 11,
+      "typed_physics_equal": true
+    },
+    {
+      "all_array_bits_equal": true,
+      "camera_key_order_equal": true,
+      "passed": true,
+      "sensor_metadata_and_hashes_equal": true,
+      "step": 12,
+      "typed_physics_equal": true
+    },
+    {
+      "all_array_bits_equal": true,
+      "camera_key_order_equal": true,
+      "passed": true,
+      "sensor_metadata_and_hashes_equal": true,
+      "step": 13,
+      "typed_physics_equal": true
+    },
+    {
+      "all_array_bits_equal": true,
+      "camera_key_order_equal": true,
+      "passed": true,
+      "sensor_metadata_and_hashes_equal": true,
+      "step": 14,
+      "typed_physics_equal": true
+    },
+    {
+      "all_array_bits_equal": true,
+      "camera_key_order_equal": true,
+      "passed": true,
+      "sensor_metadata_and_hashes_equal": true,
+      "step": 15,
+      "typed_physics_equal": true
+    },
+    {
+      "all_array_bits_equal": true,
+      "camera_key_order_equal": true,
+      "passed": true,
+      "sensor_metadata_and_hashes_equal": true,
+      "step": 16,
+      "typed_physics_equal": true
+    },
+    {
+      "all_array_bits_equal": true,
+      "camera_key_order_equal": true,
+      "passed": true,
+      "sensor_metadata_and_hashes_equal": true,
+      "step": 17,
+      "typed_physics_equal": true
+    },
+    {
+      "all_array_bits_equal": true,
+      "camera_key_order_equal": true,
+      "passed": true,
+      "sensor_metadata_and_hashes_equal": true,
+      "step": 18,
+      "typed_physics_equal": true
+    },
+    {
+      "all_array_bits_equal": true,
+      "camera_key_order_equal": true,
+      "passed": true,
+      "sensor_metadata_and_hashes_equal": true,
+      "step": 19,
+      "typed_physics_equal": true
+    },
+    {
+      "all_array_bits_equal": true,
+      "camera_key_order_equal": true,
+      "passed": true,
+      "sensor_metadata_and_hashes_equal": true,
+      "step": 20,
+      "typed_physics_equal": true
+    },
+    {
+      "all_array_bits_equal": true,
+      "camera_key_order_equal": true,
+      "passed": true,
+      "sensor_metadata_and_hashes_equal": true,
+      "step": 21,
+      "typed_physics_equal": true
+    },
+    {
+      "all_array_bits_equal": true,
+      "camera_key_order_equal": true,
+      "passed": true,
+      "sensor_metadata_and_hashes_equal": true,
+      "step": 22,
+      "typed_physics_equal": true
+    },
+    {
+      "all_array_bits_equal": true,
+      "camera_key_order_equal": true,
+      "passed": true,
+      "sensor_metadata_and_hashes_equal": true,
+      "step": 23,
+      "typed_physics_equal": true
+    },
+    {
+      "all_array_bits_equal": true,
+      "camera_key_order_equal": true,
+      "passed": true,
+      "sensor_metadata_and_hashes_equal": true,
+      "step": 24,
+      "typed_physics_equal": true
+    },
+    {
+      "all_array_bits_equal": true,
+      "camera_key_order_equal": true,
+      "passed": true,
+      "sensor_metadata_and_hashes_equal": true,
+      "step": 25,
+      "typed_physics_equal": true
+    },
+    {
+      "all_array_bits_equal": true,
+      "camera_key_order_equal": true,
+      "passed": true,
+      "sensor_metadata_and_hashes_equal": true,
+      "step": 26,
+      "typed_physics_equal": true
+    },
+    {
+      "all_array_bits_equal": true,
+      "camera_key_order_equal": true,
+      "passed": true,
+      "sensor_metadata_and_hashes_equal": true,
+      "step": 27,
+      "typed_physics_equal": true
+    },
+    {
+      "all_array_bits_equal": true,
+      "camera_key_order_equal": true,
+      "passed": true,
+      "sensor_metadata_and_hashes_equal": true,
+      "step": 28,
+      "typed_physics_equal": true
+    },
+    {
+      "all_array_bits_equal": true,
+      "camera_key_order_equal": true,
+      "passed": true,
+      "sensor_metadata_and_hashes_equal": true,
+      "step": 29,
+      "typed_physics_equal": true
+    },
+    {
+      "all_array_bits_equal": true,
+      "camera_key_order_equal": true,
+      "passed": true,
+      "sensor_metadata_and_hashes_equal": true,
+      "step": 30,
+      "typed_physics_equal": true
+    },
+    {
+      "all_array_bits_equal": true,
+      "camera_key_order_equal": true,
+      "passed": true,
+      "sensor_metadata_and_hashes_equal": true,
+      "step": 31,
+      "typed_physics_equal": true
+    },
+    {
+      "all_array_bits_equal": true,
+      "camera_key_order_equal": true,
+      "passed": true,
+      "sensor_metadata_and_hashes_equal": true,
+      "step": 32,
+      "typed_physics_equal": true
+    },
+    {
+      "all_array_bits_equal": true,
+      "camera_key_order_equal": true,
+      "passed": true,
+      "sensor_metadata_and_hashes_equal": true,
+      "step": 33,
+      "typed_physics_equal": true
+    },
+    {
+      "all_array_bits_equal": true,
+      "camera_key_order_equal": true,
+      "passed": true,
+      "sensor_metadata_and_hashes_equal": true,
+      "step": 34,
+      "typed_physics_equal": true
+    },
+    {
+      "all_array_bits_equal": true,
+      "camera_key_order_equal": true,
+      "passed": true,
+      "sensor_metadata_and_hashes_equal": true,
+      "step": 35,
+      "typed_physics_equal": true
+    },
+    {
+      "all_array_bits_equal": true,
+      "camera_key_order_equal": true,
+      "passed": true,
+      "sensor_metadata_and_hashes_equal": true,
+      "step": 36,
+      "typed_physics_equal": true
+    },
+    {
+      "all_array_bits_equal": true,
+      "camera_key_order_equal": true,
+      "passed": true,
+      "sensor_metadata_and_hashes_equal": true,
+      "step": 37,
+      "typed_physics_equal": true
+    },
+    {
+      "all_array_bits_equal": true,
+      "camera_key_order_equal": true,
+      "passed": true,
+      "sensor_metadata_and_hashes_equal": true,
+      "step": 38,
+      "typed_physics_equal": true
+    },
+    {
+      "all_array_bits_equal": true,
+      "camera_key_order_equal": true,
+      "passed": true,
+      "sensor_metadata_and_hashes_equal": true,
+      "step": 39,
+      "typed_physics_equal": true
+    },
+    {
+      "all_array_bits_equal": true,
+      "camera_key_order_equal": true,
+      "passed": true,
+      "sensor_metadata_and_hashes_equal": true,
+      "step": 40,
+      "typed_physics_equal": true
+    },
+    {
+      "all_array_bits_equal": true,
+      "camera_key_order_equal": true,
+      "passed": true,
+      "sensor_metadata_and_hashes_equal": true,
+      "step": 41,
+      "typed_physics_equal": true
+    },
+    {
+      "all_array_bits_equal": true,
+      "camera_key_order_equal": true,
+      "passed": true,
+      "sensor_metadata_and_hashes_equal": true,
+      "step": 42,
+      "typed_physics_equal": true
+    },
+    {
+      "all_array_bits_equal": true,
+      "camera_key_order_equal": true,
+      "passed": true,
+      "sensor_metadata_and_hashes_equal": true,
+      "step": 43,
+      "typed_physics_equal": true
+    },
+    {
+      "all_array_bits_equal": true,
+      "camera_key_order_equal": true,
+      "passed": true,
+      "sensor_metadata_and_hashes_equal": true,
+      "step": 44,
+      "typed_physics_equal": true
+    },
+    {
+      "all_array_bits_equal": true,
+      "camera_key_order_equal": true,
+      "passed": true,
+      "sensor_metadata_and_hashes_equal": true,
+      "step": 45,
+      "typed_physics_equal": true
+    },
+    {
+      "all_array_bits_equal": true,
+      "camera_key_order_equal": true,
+      "passed": true,
+      "sensor_metadata_and_hashes_equal": true,
+      "step": 46,
+      "typed_physics_equal": true
+    },
+    {
+      "all_array_bits_equal": true,
+      "camera_key_order_equal": true,
+      "passed": true,
+      "sensor_metadata_and_hashes_equal": true,
+      "step": 47,
+      "typed_physics_equal": true
+    },
+    {
+      "all_array_bits_equal": true,
+      "camera_key_order_equal": true,
+      "passed": true,
+      "sensor_metadata_and_hashes_equal": true,
+      "step": 48,
+      "typed_physics_equal": true
+    },
+    {
+      "all_array_bits_equal": true,
+      "camera_key_order_equal": true,
+      "passed": true,
+      "sensor_metadata_and_hashes_equal": true,
+      "step": 49,
+      "typed_physics_equal": true
+    },
+    {
+      "all_array_bits_equal": true,
+      "camera_key_order_equal": true,
+      "passed": true,
+      "sensor_metadata_and_hashes_equal": true,
+      "step": 50,
+      "typed_physics_equal": true
+    },
+    {
+      "all_array_bits_equal": true,
+      "camera_key_order_equal": true,
+      "passed": true,
+      "sensor_metadata_and_hashes_equal": true,
+      "step": 51,
+      "typed_physics_equal": true
+    },
+    {
+      "all_array_bits_equal": true,
+      "camera_key_order_equal": true,
+      "passed": true,
+      "sensor_metadata_and_hashes_equal": true,
+      "step": 52,
+      "typed_physics_equal": true
+    },
+    {
+      "all_array_bits_equal": true,
+      "camera_key_order_equal": true,
+      "passed": true,
+      "sensor_metadata_and_hashes_equal": true,
+      "step": 53,
+      "typed_physics_equal": true
+    },
+    {
+      "all_array_bits_equal": true,
+      "camera_key_order_equal": true,
+      "passed": true,
+      "sensor_metadata_and_hashes_equal": true,
+      "step": 54,
+      "typed_physics_equal": true
+    },
+    {
+      "all_array_bits_equal": true,
+      "camera_key_order_equal": true,
+      "passed": true,
+      "sensor_metadata_and_hashes_equal": true,
+      "step": 55,
+      "typed_physics_equal": true
+    },
+    {
+      "all_array_bits_equal": true,
+      "camera_key_order_equal": true,
+      "passed": true,
+      "sensor_metadata_and_hashes_equal": true,
+      "step": 56,
+      "typed_physics_equal": true
+    },
+    {
+      "all_array_bits_equal": true,
+      "camera_key_order_equal": true,
+      "passed": true,
+      "sensor_metadata_and_hashes_equal": true,
+      "step": 57,
+      "typed_physics_equal": true
+    },
+    {
+      "all_array_bits_equal": true,
+      "camera_key_order_equal": true,
+      "passed": true,
+      "sensor_metadata_and_hashes_equal": true,
+      "step": 58,
+      "typed_physics_equal": true
+    },
+    {
+      "all_array_bits_equal": true,
+      "camera_key_order_equal": true,
+      "passed": true,
+      "sensor_metadata_and_hashes_equal": true,
+      "step": 59,
+      "typed_physics_equal": true
+    }
+  ],
+  "full_original_history_verified": false,
+  "gpu": {
+    "cpu_owned_to_cuda": {
+      "hashseed": "0",
+      "pci": "0000:5a:00.0",
+      "render_tensor_device": "cuda:0",
+      "uuid": "7289f12d-4e21-7c55-1816-aedcaeb7b3e9"
+    },
+    "cuda_original": {
+      "hashseed": "0",
+      "pci": "0000:5a:00.0",
+      "render_tensor_device": "cuda:0",
+      "uuid": "7289f12d-4e21-7c55-1816-aedcaeb7b3e9"
+    }
+  },
+  "interpretation": "fixed_trajectory_transport_compatible_limited_original_coverage",
+  "original_rgb_comparison": {
+    "cpu_owned_to_cuda": {
+      "all_original_requests_verified": false,
+      "known_requests": 1,
+      "matched_request_ids": [
+        0
+      ],
+      "matched_requests": 1,
+      "mismatched_request_ids": [],
+      "mismatched_requests": 0,
+      "total_requests": 6,
+      "unknown_request_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "unknown_requests": 5
+    },
+    "cuda_original": {
+      "all_original_requests_verified": false,
+      "known_requests": 1,
+      "matched_request_ids": [
+        0
+      ],
+      "matched_requests": 1,
+      "mismatched_request_ids": [],
+      "mismatched_requests": 0,
+      "total_requests": 6,
+      "unknown_request_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "unknown_requests": 5
+    }
+  },
+  "passed": true,
+  "request_inputs_exact": true,
+  "root_cause_fixed": false,
+  "wall_latency_comparable": false
+}

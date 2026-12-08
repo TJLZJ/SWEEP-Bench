@@ -1,0 +1,149 @@
+[
+  {
+    "original_rgb_comparison": {
+      "observation_step": 0,
+      "per_image": {
+        "fixed_cam": true,
+        "wrist_cam": true
+      },
+      "request_id": 0,
+      "status": "matched"
+    },
+    "proprio": [
+      0.0181181151419878,
+      -0.7432591915130615,
+      0.008702555671334267,
+      -2.346012592315674,
+      -0.0354112945497036,
+      1.5640466213226318,
+      0.7550843954086304,
+      0.057500001043081284
+    ],
+    "request_id": 0,
+    "rgb_sha256": {
+      "fixed_cam": "2a53564563c55026aaf4fcaaf785d3ae452b9ad7111384333035df235f6f7549",
+      "wrist_cam": "5a5207de5bcbe1410b0986beef114d9b45f759caeb632f17f793191481a50670"
+    },
+    "step": 0
+  },
+  {
+    "original_rgb_comparison": {
+      "observation_step": 10,
+      "per_image": null,
+      "request_id": 1,
+      "status": "unknown"
+    },
+    "proprio": [
+      -0.015778999775648117,
+      -0.349359393119812,
+      0.22680334746837616,
+      -2.3692023754119873,
+      0.06835240125656128,
+      1.9886597394943237,
+      1.3663467168807983,
+      0.0850580558180809
+    ],
+    "request_id": 1,
+    "rgb_sha256": {
+      "fixed_cam": "8ad9516514b0d7dd2411f5e5e1f31511ef81c5247adfa8e70d498fc08f745de5",
+      "wrist_cam": "1d2acf2c07a59cc8bf293273f73e275dfbf34399fb585a9331d7258bc4f7ac78"
+    },
+    "step": 10
+  },
+  {
+    "original_rgb_comparison": {
+      "observation_step": 20,
+      "per_image": null,
+      "request_id": 2,
+      "status": "unknown"
+    },
+    "proprio": [
+      0.011280611157417297,
+      0.1431938111782074,
+      0.3490268290042877,
+      -1.881354808807373,
+      -0.03876974806189537,
+      1.9645766019821167,
+      1.9922455549240112,
+      0.08515097945928574
+    ],
+    "request_id": 2,
+    "rgb_sha256": {
+      "fixed_cam": "25259c70fb680646a7e884ec188e0acb23052295d221bb1fc343020b5234ba66",
+      "wrist_cam": "7698050ee1243d6280a7c8bc2134c38c36dc922815f62d18f0c73f00bc84cfea"
+    },
+    "step": 20
+  },
+  {
+    "original_rgb_comparison": {
+      "observation_step": 30,
+      "per_image": null,
+      "request_id": 3,
+      "status": "unknown"
+    },
+    "proprio": [
+      0.26870235800743103,
+      0.5830550789833069,
+      0.3486166298389435,
+      -1.283973217010498,
+      -0.15140698850154877,
+      1.7939180135726929,
+      2.64041805267334,
+      0.08511709421873093
+    ],
+    "request_id": 3,
+    "rgb_sha256": {
+      "fixed_cam": "c95e34b4688a8cd048747cd54daf6bd40f0bb4f42a9010cd3d61f7add21adbfd",
+      "wrist_cam": "1b0e33233f024bd0a929862452d144dcb3c0e1f19c41426c584a4673056b083a"
+    },
+    "step": 30
+  },
+  {
+    "original_rgb_comparison": {
+      "observation_step": 40,
+      "per_image": null,
+      "request_id": 4,
+      "status": "unknown"
+    },
+    "proprio": [
+      0.29179999232292175,
+      0.5893523693084717,
+      0.2844257056713104,
+      -1.2407405376434326,
+      -0.14287833869457245,
+      1.802490234375,
+      2.8290927410125732,
+      0.08513342589139938
+    ],
+    "request_id": 4,
+    "rgb_sha256": {
+      "fixed_cam": "0607c20102f637432e2162a9b9daad8bc5c827779fc7dec493a8e489c94a6cfd",
+      "wrist_cam": "bbdef80934b5151a9f33bbbae6af1aca71f58f7d9ccf02b6e00afd4e36f27d35"
+    },
+    "step": 40
+  },
+  {
+    "original_rgb_comparison": {
+      "observation_step": 50,
+      "per_image": null,
+      "request_id": 5,
+      "status": "unknown"
+    },
+    "proprio": [
+      0.24725118279457092,
+      0.5129271745681763,
+      0.2706821858882904,
+      -1.3864459991455078,
+      -0.12244047969579697,
+      1.8767253160476685,
+      2.839972972869873,
+      0.08517535030841827
+    ],
+    "request_id": 5,
+    "rgb_sha256": {
+      "fixed_cam": "a109282ac3c2a33124001ee6327552eee5c01e87ec6a3602c816f4422d5f8985",
+      "wrist_cam": "7144af1976cb069989e9415137bb32d8623e5628109fc0a3f213d81b44c3b366"
+    },
+    "step": 50
+  }
+]

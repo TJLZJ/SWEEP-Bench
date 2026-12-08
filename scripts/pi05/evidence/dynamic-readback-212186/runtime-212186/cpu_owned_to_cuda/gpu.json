@@ -1,0 +1,6 @@
+{
+  "hashseed": "0",
+  "pci": "0000:5a:00.0",
+  "render_tensor_device": "cuda:0",
+  "uuid": "7289f12d-4e21-7c55-1816-aedcaeb7b3e9"
+}
