@@ -1,0 +1,5 @@
+{"camera": "head_camera", "comparison_passed": true}
+{"camera": "side_camera_plus_y", "comparison_passed": true}
+{"camera": "side_camera_minus_y", "comparison_passed": true}
+{"camera": "wrist_camera", "comparison_passed": true}
+{"camera": "hand_camera", "comparison_passed": true}

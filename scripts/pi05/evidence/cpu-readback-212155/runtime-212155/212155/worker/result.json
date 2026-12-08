@@ -1,0 +1,14 @@
+{
+  "actions": 0,
+  "cameras": 5,
+  "diagnostic_only": true,
+  "formal_result": false,
+  "limits": "One reset frame; duplicate readbacks and CPU copies change synchronization/wall time. No claim about dynamic frames, reliability, task SR, policy latency, or native-failure repair.",
+  "passed": true,
+  "physics_unchanged": true,
+  "policy_loaded": false,
+  "root_cause_fixed": false,
+  "same_frame_only": true,
+  "scope": "one_reset_frame_all_five_cameras_no_actions",
+  "textures": 10
+}

@@ -1,0 +1,18 @@
+{
+  "diagnostic_only": true,
+  "hashseed": "0, explicit diagnostic configuration; original unknown",
+  "job": "212155",
+  "manifest_sha256": "81b30f143211a1ba602c2259b6c91a2bdfd300310c3631a4c1d6f88fc83bfe55",
+  "review_sha256": "abe5411e0919d24bf8de0e538a7b9ee3f4482d3d1ba6b2c6bf435671f5597cb7",
+  "scope": "one_reset_frame_all_five_cameras_no_actions",
+  "worker_environment": {
+    "MKL_NUM_THREADS": "4",
+    "MS_ASSET_DIR": "/shared/public/jianzhongchen/SWEEP-Bench/assets/maniskill",
+    "OMP_NUM_THREADS": "4",
+    "PYTHONHASHSEED": "0",
+    "PYTHONPATH": "/shared/home/jianzhongchen/Projects/SWEEP-Bench:/shared/home/jianzhongchen/Projects/SWEEP-Bench/scripts/pi05",
+    "TMPDIR": "/shared/home/jianzhongchen/Projects/SWEEP-Bench/.tmp",
+    "TORCH_HOME": "/shared/home/jianzhongchen/.cache/torch",
+    "XDG_CACHE_HOME": "/shared/public/jianzhongchen/SWEEP-Bench/assets/cache"
+  }
+}

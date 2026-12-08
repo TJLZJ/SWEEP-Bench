@@ -1,0 +1,168 @@
+{
+  "argv": [
+    "sbatch",
+    "--partition=gpu",
+    "--parsable",
+    "--job-name=sweep-cpu-readback-oneframe-v1",
+    "--nodelist=node5",
+    "--gres=gpu:1",
+    "--cpus-per-task=8",
+    "--mem=64G",
+    "--time=00:45:00",
+    "--no-requeue",
+    "--chdir=/shared/home/jianzhongchen/Projects/SWEEP-Bench",
+    "--output=/shared/public/jianzhongchen/SWEEP-Bench/pi05/diagnostics/cpu-readback-compat-v1/%j.slurm.log",
+    "--comment=diagnostic-only one reset frame seed30028; five cameras ten textures; no formal retry",
+    "--wrap=exec env PYTHONHASHSEED=0 /shared/home/jianzhongchen/Projects/SWEEP-Bench/.venv/bin/python /shared/home/jianzhongchen/Projects/SWEEP-Bench/.tmp/cpu-readback-compat-v1/runner.py run --manifest /shared/home/jianzhongchen/Projects/SWEEP-Bench/.tmp/cpu-readback-compat-v1/manifest.json --digest 81b30f143211a1ba602c2259b6c91a2bdfd300310c3631a4c1d6f88fc83bfe55 --review-sha abe5411e0919d24bf8de0e538a7b9ee3f4482d3d1ba6b2c6bf435671f5597cb7"
+  ],
+  "diagnostic_only": true,
+  "gate": "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/diagnostic-slot-after-batch2.json",
+  "gate_sha256": "dd7cdf0205c69b4e35f4be5c3629558329e667387fc8ac51638d44dcd3b3616e",
+  "launcher_review_sha256": "dc79e9028b16300743fb01fb6fb246ff48b5b5d0c515e6759980f3edf6dbff93",
+  "launcher_sha256": "3baadde8f754455701831986691f433167510bb81929533cca9cc7e0078b46ac",
+  "live_gate": {
+    "array_accounting": "211976_21|COMPLETED|0:0|node5\n211976_32|FAILED|75:0|node5\n211976_33|FAILED|75:0|node5\n211976_42|COMPLETED|0:0|node5\n211976_73|FAILED|1:0|node5\n211976_77|COMPLETED|0:0|node4\n211976_79|COMPLETED|0:0|node4\n211976_84|COMPLETED|0:0|node4\n211976_89|COMPLETED|0:0|node5\n211976_107|COMPLETED|0:0|node5\n211976_109|COMPLETED|0:0|node4\n211976_135|COMPLETED|0:0|node5\n211976_142|COMPLETED|0:0|node4\n211976_144|COMPLETED|0:0|node4\n211976_148|COMPLETED|0:0|node5\n211976_161|COMPLETED|0:0|node5\n211976_171|COMPLETED|0:0|node4\n211976_184|COMPLETED|0:0|node5\n211976_189|COMPLETED|0:0|node5\n211976_192|COMPLETED|0:0|node5\n211976_206|COMPLETED|0:0|node4\n211976_213|COMPLETED|0:0|node4\n211976_217|COMPLETED|0:0|node5\n211976_221|FAILED|75:0|node5\n",
+    "cells": {
+      "21": {
+        "exitcode": "0:0",
+        "node": "node5",
+        "state": "COMPLETED"
+      },
+      "32": {
+        "exitcode": "75:0",
+        "node": "node5",
+        "state": "FAILED"
+      },
+      "33": {
+        "exitcode": "75:0",
+        "node": "node5",
+        "state": "FAILED"
+      },
+      "42": {
+        "exitcode": "0:0",
+        "node": "node5",
+        "state": "COMPLETED"
+      },
+      "73": {
+        "exitcode": "1:0",
+        "node": "node5",
+        "state": "FAILED"
+      },
+      "77": {
+        "exitcode": "0:0",
+        "node": "node4",
+        "state": "COMPLETED"
+      },
+      "79": {
+        "exitcode": "0:0",
+        "node": "node4",
+        "state": "COMPLETED"
+      },
+      "84": {
+        "exitcode": "0:0",
+        "node": "node4",
+        "state": "COMPLETED"
+      },
+      "89": {
+        "exitcode": "0:0",
+        "node": "node5",
+        "state": "COMPLETED"
+      },
+      "107": {
+        "exitcode": "0:0",
+        "node": "node5",
+        "state": "COMPLETED"
+      },
+      "109": {
+        "exitcode": "0:0",
+        "node": "node4",
+        "state": "COMPLETED"
+      },
+      "135": {
+        "exitcode": "0:0",
+        "node": "node5",
+        "state": "COMPLETED"
+      },
+      "142": {
+        "exitcode": "0:0",
+        "node": "node4",
+        "state": "COMPLETED"
+      },
+      "144": {
+        "exitcode": "0:0",
+        "node": "node4",
+        "state": "COMPLETED"
+      },
+      "148": {
+        "exitcode": "0:0",
+        "node": "node5",
+        "state": "COMPLETED"
+      },
+      "161": {
+        "exitcode": "0:0",
+        "node": "node5",
+        "state": "COMPLETED"
+      },
+      "171": {
+        "exitcode": "0:0",
+        "node": "node4",
+        "state": "COMPLETED"
+      },
+      "184": {
+        "exitcode": "0:0",
+        "node": "node5",
+        "state": "COMPLETED"
+      },
+      "189": {
+        "exitcode": "0:0",
+        "node": "node5",
+        "state": "COMPLETED"
+      },
+      "192": {
+        "exitcode": "0:0",
+        "node": "node5",
+        "state": "COMPLETED"
+      },
+      "206": {
+        "exitcode": "0:0",
+        "node": "node4",
+        "state": "COMPLETED"
+      },
+      "213": {
+        "exitcode": "0:0",
+        "node": "node4",
+        "state": "COMPLETED"
+      },
+      "217": {
+        "exitcode": "0:0",
+        "node": "node5",
+        "state": "COMPLETED"
+      },
+      "221": {
+        "exitcode": "75:0",
+        "node": "node5",
+        "state": "FAILED"
+      }
+    },
+    "completed_overrides": {
+      "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/capacity8/194482/intent.json": {
+        "intent_sha256": "2a40ccef6c8d7777a9d29208407230707d03507fbfd192b1a05d87b913c9267f",
+        "result_sha256": "ab386fb620733410dd862a764b9f976db5882c9618445cecd20896f101f3418a"
+      },
+      "/shared/public/jianzhongchen/SWEEP-Bench/pi05/formal/33a4a5a33a5da343/recovery-v1/capacity8/211976/intent.json": {
+        "intent_sha256": "6d2cdfa2eda8aff7d31eada447b3de34b3c1f40dc9400583998b07b7d91105af",
+        "result_sha256": "796c5b47eec3ec869237e9ef00cbc5550567101113508317795f4a9198d3fa59"
+      }
+    },
+    "observer_state_sha256": "074af9d2b6456354aaef43dad05d051232ac6bd86733f63f9ffac8bc708f2856",
+    "own_queue": "",
+    "prior_diagnostic_accounting": {
+      "212084": "212084|FAILED|1:0|node5\n",
+      "212127": "212127|COMPLETED|0:0|node5\n"
+    }
+  },
+  "manifest_sha256": "81b30f143211a1ba602c2259b6c91a2bdfd300310c3631a4c1d6f88fc83bfe55",
+  "review_sha256": "abe5411e0919d24bf8de0e538a7b9ee3f4482d3d1ba6b2c6bf435671f5597cb7",
+  "root_authorized": true,
+  "time": 1796708865.2797232
+}

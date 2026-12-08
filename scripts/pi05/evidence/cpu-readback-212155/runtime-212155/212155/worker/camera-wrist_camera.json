@@ -1,0 +1,307 @@
+{
+  "passed": true,
+  "raw": {
+    "Color": {
+      "bytes_equal": true,
+      "candidate": {
+        "data_sha256": "229fabd5847830fc9541e0493b3a75118302c0bbf60a585464e0ea459d0dbaaf",
+        "metadata": {
+          "device": "cuda:0",
+          "dtype": "torch.float32",
+          "layout": "torch.strided",
+          "shape": [
+            1,
+            224,
+            224,
+            4
+          ],
+          "stride": [
+            200704,
+            896,
+            4,
+            1
+          ]
+        },
+        "nonfinite": {
+          "nan": {
+            "count": 0,
+            "mask_sha256": "ba0ee4b797b99449ebc7396d09562a0f64ec8795eabf62376fe36e289fb0f3c8"
+          },
+          "negative_inf": {
+            "count": 0,
+            "mask_sha256": "ba0ee4b797b99449ebc7396d09562a0f64ec8795eabf62376fe36e289fb0f3c8"
+          },
+          "positive_inf": {
+            "count": 0,
+            "mask_sha256": "ba0ee4b797b99449ebc7396d09562a0f64ec8795eabf62376fe36e289fb0f3c8"
+          }
+        }
+      },
+      "metadata_equal": true,
+      "nonfinite_equal": true,
+      "original": {
+        "data_sha256": "229fabd5847830fc9541e0493b3a75118302c0bbf60a585464e0ea459d0dbaaf",
+        "metadata": {
+          "device": "cuda:0",
+          "dtype": "torch.float32",
+          "layout": "torch.strided",
+          "shape": [
+            1,
+            224,
+            224,
+            4
+          ],
+          "stride": [
+            200704,
+            896,
+            4,
+            1
+          ]
+        },
+        "nonfinite": {
+          "nan": {
+            "count": 0,
+            "mask_sha256": "ba0ee4b797b99449ebc7396d09562a0f64ec8795eabf62376fe36e289fb0f3c8"
+          },
+          "negative_inf": {
+            "count": 0,
+            "mask_sha256": "ba0ee4b797b99449ebc7396d09562a0f64ec8795eabf62376fe36e289fb0f3c8"
+          },
+          "positive_inf": {
+            "count": 0,
+            "mask_sha256": "ba0ee4b797b99449ebc7396d09562a0f64ec8795eabf62376fe36e289fb0f3c8"
+          }
+        }
+      },
+      "passed": true
+    },
+    "Position": {
+      "bytes_equal": true,
+      "candidate": {
+        "data_sha256": "766afdd0da992bb2a20828e3a03268f9d3c43a28805b0a69c79859c6a7ba7626",
+        "metadata": {
+          "device": "cuda:0",
+          "dtype": "torch.float32",
+          "layout": "torch.strided",
+          "shape": [
+            1,
+            224,
+            224,
+            4
+          ],
+          "stride": [
+            200704,
+            896,
+            4,
+            1
+          ]
+        },
+        "nonfinite": {
+          "nan": {
+            "count": 0,
+            "mask_sha256": "ba0ee4b797b99449ebc7396d09562a0f64ec8795eabf62376fe36e289fb0f3c8"
+          },
+          "negative_inf": {
+            "count": 0,
+            "mask_sha256": "ba0ee4b797b99449ebc7396d09562a0f64ec8795eabf62376fe36e289fb0f3c8"
+          },
+          "positive_inf": {
+            "count": 0,
+            "mask_sha256": "ba0ee4b797b99449ebc7396d09562a0f64ec8795eabf62376fe36e289fb0f3c8"
+          }
+        }
+      },
+      "metadata_equal": true,
+      "nonfinite_equal": true,
+      "original": {
+        "data_sha256": "766afdd0da992bb2a20828e3a03268f9d3c43a28805b0a69c79859c6a7ba7626",
+        "metadata": {
+          "device": "cuda:0",
+          "dtype": "torch.float32",
+          "layout": "torch.strided",
+          "shape": [
+            1,
+            224,
+            224,
+            4
+          ],
+          "stride": [
+            200704,
+            896,
+            4,
+            1
+          ]
+        },
+        "nonfinite": {
+          "nan": {
+            "count": 0,
+            "mask_sha256": "ba0ee4b797b99449ebc7396d09562a0f64ec8795eabf62376fe36e289fb0f3c8"
+          },
+          "negative_inf": {
+            "count": 0,
+            "mask_sha256": "ba0ee4b797b99449ebc7396d09562a0f64ec8795eabf62376fe36e289fb0f3c8"
+          },
+          "positive_inf": {
+            "count": 0,
+            "mask_sha256": "ba0ee4b797b99449ebc7396d09562a0f64ec8795eabf62376fe36e289fb0f3c8"
+          }
+        }
+      },
+      "passed": true
+    }
+  },
+  "texture_order": [
+    "Position",
+    "Color"
+  ],
+  "transformed": {
+    "Color": {
+      "rgb": {
+        "bytes_equal": true,
+        "candidate": {
+          "data_sha256": "5a5207de5bcbe1410b0986beef114d9b45f759caeb632f17f793191481a50670",
+          "metadata": {
+            "device": "cuda:0",
+            "dtype": "torch.uint8",
+            "layout": "torch.strided",
+            "shape": [
+              1,
+              224,
+              224,
+              3
+            ],
+            "stride": [
+              150528,
+              672,
+              3,
+              1
+            ]
+          },
+          "nonfinite": {}
+        },
+        "metadata_equal": true,
+        "nonfinite_equal": true,
+        "original": {
+          "data_sha256": "5a5207de5bcbe1410b0986beef114d9b45f759caeb632f17f793191481a50670",
+          "metadata": {
+            "device": "cuda:0",
+            "dtype": "torch.uint8",
+            "layout": "torch.strided",
+            "shape": [
+              1,
+              224,
+              224,
+              3
+            ],
+            "stride": [
+              150528,
+              672,
+              3,
+              1
+            ]
+          },
+          "nonfinite": {}
+        },
+        "passed": true
+      }
+    },
+    "Position": {
+      "depth": {
+        "bytes_equal": true,
+        "candidate": {
+          "data_sha256": "83335b5252688db1e4db5bb839ff5a8a7ec42f043bd3376e4b18f70ac357f7c7",
+          "metadata": {
+            "device": "cuda:0",
+            "dtype": "torch.int16",
+            "layout": "torch.strided",
+            "shape": [
+              1,
+              224,
+              224,
+              1
+            ],
+            "stride": [
+              50176,
+              224,
+              1,
+              1
+            ]
+          },
+          "nonfinite": {}
+        },
+        "metadata_equal": true,
+        "nonfinite_equal": true,
+        "original": {
+          "data_sha256": "83335b5252688db1e4db5bb839ff5a8a7ec42f043bd3376e4b18f70ac357f7c7",
+          "metadata": {
+            "device": "cuda:0",
+            "dtype": "torch.int16",
+            "layout": "torch.strided",
+            "shape": [
+              1,
+              224,
+              224,
+              1
+            ],
+            "stride": [
+              50176,
+              224,
+              1,
+              1
+            ]
+          },
+          "nonfinite": {}
+        },
+        "passed": true
+      },
+      "position": {
+        "bytes_equal": true,
+        "candidate": {
+          "data_sha256": "507cb019fec25771dbb8f90ed79c85f480270657799da4a3e189d024fe1e9f7d",
+          "metadata": {
+            "device": "cuda:0",
+            "dtype": "torch.int16",
+            "layout": "torch.strided",
+            "shape": [
+              1,
+              224,
+              224,
+              3
+            ],
+            "stride": [
+              150528,
+              672,
+              3,
+              1
+            ]
+          },
+          "nonfinite": {}
+        },
+        "metadata_equal": true,
+        "nonfinite_equal": true,
+        "original": {
+          "data_sha256": "507cb019fec25771dbb8f90ed79c85f480270657799da4a3e189d024fe1e9f7d",
+          "metadata": {
+            "device": "cuda:0",
+            "dtype": "torch.int16",
+            "layout": "torch.strided",
+            "shape": [
+              1,
+              224,
+              224,
+              3
+            ],
+            "stride": [
+              150528,
+              672,
+              3,
+              1
+            ]
+          },
+          "nonfinite": {}
+        },
+        "passed": true
+      }
+    }
+  }
+}

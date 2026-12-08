@@ -1,0 +1,50 @@
+{
+  "independent_cpu_tests": {
+    "passed": 10,
+    "seconds": 1.024,
+    "submissions": "mock only"
+  },
+  "launcher_sha256": "3baadde8f754455701831986691f433167510bb81929533cca9cc7e0078b46ac",
+  "limitations": [
+    "Readiness review does not assert GPU compatibility or native-failure repair.",
+    "Supervisor stop or one-hour observation limit preserves the Slurm job; it does not cancel it or report it completed.",
+    "Actual launcher repeats source/gate/queue/accounting/lock checks immediately before submission."
+  ],
+  "live_preflight": {
+    "array_id": "211976",
+    "capacity_completed_override_arrays": [
+      "194482",
+      "211976"
+    ],
+    "capacity_observer_paused": true,
+    "exact_terminal_children": 24,
+    "gate_evidence_files_sha_verified": true,
+    "gate_sha256": "dd7cdf0205c69b4e35f4be5c3629558329e667387fc8ac51638d44dcd3b3616e",
+    "new_intent_absent": true,
+    "owned_default_queue_empty": true,
+    "prior_jobs": {
+      "212084": "FAILED 1:0",
+      "212127": "COMPLETED 0:0"
+    },
+    "runtime_manifest_and_runner_review_verified": true,
+    "three_existing_scheduler_locks_acquired_then_released": true
+  },
+  "manifest_sha256": "81b30f143211a1ba602c2259b6c91a2bdfd300310c3631a4c1d6f88fc83bfe55",
+  "runner_review_sha256": "abe5411e0919d24bf8de0e538a7b9ee3f4482d3d1ba6b2c6bf435671f5597cb7",
+  "schema": 1,
+  "scope": "One root-authorized standalone GPU same-frame compatibility diagnostic launcher only; no formal retries",
+  "status": "passed",
+  "tests_sha256": "20fd79c438143572b7022d26591b54fca02178eeeb88e77d5fa3b99670188530",
+  "time_utc": "2026-12-08T05:44:59.693726+00:00",
+  "verification": {
+    "cancel_before_submit_zero_mutation": true,
+    "durable_intent_response_receipt_binding": true,
+    "exact_node5_gpu1_cpu8_mem64G_time45min_no_requeue": true,
+    "no_formal_state_or_budget_mutation": true,
+    "offqueue_requires_exact_terminal_accounting_and_default_queue_absence": true,
+    "query_fault_waits_without_resubmit": true,
+    "three_locks_held_until_durable_receipt": true,
+    "timeout_socket_or_ambiguous_submit_fail_closed_no_retry": true,
+    "unique_isolated_launch_v1_and_job_output": true
+  }
+}

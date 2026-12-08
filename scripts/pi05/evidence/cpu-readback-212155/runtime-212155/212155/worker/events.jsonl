@@ -1,0 +1,40 @@
+{"monotonic_ns": 992540638875226, "camera": "head_camera", "operation": "cuda_get_picture", "phase": "enter", "texture": ["Position", "Color"]}
+{"monotonic_ns": 992540641088762, "camera": "head_camera", "operation": "cuda_get_picture", "phase": "returned", "texture": ["Position", "Color"]}
+{"monotonic_ns": 992540641189689, "camera": "head_camera", "operation": "cpu_get_picture", "phase": "enter", "texture": "Position"}
+{"monotonic_ns": 992540642510860, "camera": "head_camera", "operation": "cpu_get_picture", "phase": "returned", "texture": "Position"}
+{"monotonic_ns": 992540642795442, "camera": "head_camera", "operation": "cpu_owned_to_cuda", "phase": "returned", "texture": "Position"}
+{"monotonic_ns": 992540642813356, "camera": "head_camera", "operation": "cpu_get_picture", "phase": "enter", "texture": "Color"}
+{"monotonic_ns": 992540644113023, "camera": "head_camera", "operation": "cpu_get_picture", "phase": "returned", "texture": "Color"}
+{"monotonic_ns": 992540644343264, "camera": "head_camera", "operation": "cpu_owned_to_cuda", "phase": "returned", "texture": "Color"}
+{"monotonic_ns": 992540669204716, "camera": "side_camera_plus_y", "operation": "cuda_get_picture", "phase": "enter", "texture": ["Position", "Color"]}
+{"monotonic_ns": 992540671725665, "camera": "side_camera_plus_y", "operation": "cuda_get_picture", "phase": "returned", "texture": ["Position", "Color"]}
+{"monotonic_ns": 992540671827464, "camera": "side_camera_plus_y", "operation": "cpu_get_picture", "phase": "enter", "texture": "Position"}
+{"monotonic_ns": 992540673132333, "camera": "side_camera_plus_y", "operation": "cpu_get_picture", "phase": "returned", "texture": "Position"}
+{"monotonic_ns": 992540673356927, "camera": "side_camera_plus_y", "operation": "cpu_owned_to_cuda", "phase": "returned", "texture": "Position"}
+{"monotonic_ns": 992540673374718, "camera": "side_camera_plus_y", "operation": "cpu_get_picture", "phase": "enter", "texture": "Color"}
+{"monotonic_ns": 992540674671437, "camera": "side_camera_plus_y", "operation": "cpu_get_picture", "phase": "returned", "texture": "Color"}
+{"monotonic_ns": 992540674895709, "camera": "side_camera_plus_y", "operation": "cpu_owned_to_cuda", "phase": "returned", "texture": "Color"}
+{"monotonic_ns": 992540700176705, "camera": "side_camera_minus_y", "operation": "cuda_get_picture", "phase": "enter", "texture": ["Position", "Color"]}
+{"monotonic_ns": 992540703127498, "camera": "side_camera_minus_y", "operation": "cuda_get_picture", "phase": "returned", "texture": ["Position", "Color"]}
+{"monotonic_ns": 992540703336738, "camera": "side_camera_minus_y", "operation": "cpu_get_picture", "phase": "enter", "texture": "Position"}
+{"monotonic_ns": 992540705148988, "camera": "side_camera_minus_y", "operation": "cpu_get_picture", "phase": "returned", "texture": "Position"}
+{"monotonic_ns": 992540705388068, "camera": "side_camera_minus_y", "operation": "cpu_owned_to_cuda", "phase": "returned", "texture": "Position"}
+{"monotonic_ns": 992540705405632, "camera": "side_camera_minus_y", "operation": "cpu_get_picture", "phase": "enter", "texture": "Color"}
+{"monotonic_ns": 992540706455267, "camera": "side_camera_minus_y", "operation": "cpu_get_picture", "phase": "returned", "texture": "Color"}
+{"monotonic_ns": 992540706635972, "camera": "side_camera_minus_y", "operation": "cpu_owned_to_cuda", "phase": "returned", "texture": "Color"}
+{"monotonic_ns": 992540732210639, "camera": "wrist_camera", "operation": "cuda_get_picture", "phase": "enter", "texture": ["Position", "Color"]}
+{"monotonic_ns": 992540734944579, "camera": "wrist_camera", "operation": "cuda_get_picture", "phase": "returned", "texture": ["Position", "Color"]}
+{"monotonic_ns": 992540735055025, "camera": "wrist_camera", "operation": "cpu_get_picture", "phase": "enter", "texture": "Position"}
+{"monotonic_ns": 992540736360991, "camera": "wrist_camera", "operation": "cpu_get_picture", "phase": "returned", "texture": "Position"}
+{"monotonic_ns": 992540736585691, "camera": "wrist_camera", "operation": "cpu_owned_to_cuda", "phase": "returned", "texture": "Position"}
+{"monotonic_ns": 992540736602901, "camera": "wrist_camera", "operation": "cpu_get_picture", "phase": "enter", "texture": "Color"}
+{"monotonic_ns": 992540737850696, "camera": "wrist_camera", "operation": "cpu_get_picture", "phase": "returned", "texture": "Color"}
+{"monotonic_ns": 992540738083859, "camera": "wrist_camera", "operation": "cpu_owned_to_cuda", "phase": "returned", "texture": "Color"}
+{"monotonic_ns": 992540763391608, "camera": "hand_camera", "operation": "cuda_get_picture", "phase": "enter", "texture": ["Color", "PositionSegmentation"]}
+{"monotonic_ns": 992540766144018, "camera": "hand_camera", "operation": "cuda_get_picture", "phase": "returned", "texture": ["Color", "PositionSegmentation"]}
+{"monotonic_ns": 992540766242893, "camera": "hand_camera", "operation": "cpu_get_picture", "phase": "enter", "texture": "Color"}
+{"monotonic_ns": 992540767325417, "camera": "hand_camera", "operation": "cpu_get_picture", "phase": "returned", "texture": "Color"}
+{"monotonic_ns": 992540767545526, "camera": "hand_camera", "operation": "cpu_owned_to_cuda", "phase": "returned", "texture": "Color"}
+{"monotonic_ns": 992540767560976, "camera": "hand_camera", "operation": "cpu_get_picture", "phase": "enter", "texture": "PositionSegmentation"}
+{"monotonic_ns": 992540768682099, "camera": "hand_camera", "operation": "cpu_get_picture", "phase": "returned", "texture": "PositionSegmentation"}
+{"monotonic_ns": 992540768836665, "camera": "hand_camera", "operation": "cpu_owned_to_cuda", "phase": "returned", "texture": "PositionSegmentation"}
